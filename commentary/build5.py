@@ -305,7 +305,7 @@ def render_card4(args):
     return str(out), frames
 
 
-LIMITS = {"F": ("źródło się zgadza", "the source agrees"), "T": ("z haczykiem", "with a catch"), "N": ("źródło mówi co innego", "the source says otherwise")}
+LIMITS = {"F": ("źródło się zgadza", "the source agrees"), "T": ("z zastrzeżeniem", "with fine print"), "N": ("źródło mówi co innego", "the source says otherwise")}
 
 
 def render_promise4(args):
@@ -326,7 +326,7 @@ def render_promise4(args):
     for k, p in enumerate(spec["pairs"]):
         if k in stamp_idx:
             continue
-        top = k >= 6
+        top = k >= 5
         texts[k] = v2.shadow_text(d.disp(p[li]), 72 if top else 86, 1450 if top else 1400, (255, 255, 255))
     stamps = {idx: v2.stamp_img(code, lang, 62) for code, idx in d.HOOK3_STAMPS}
     limits = {idx: v2.shadow_text(LIMITS[code][li], 54, 800, (255, 255, 255)) for code, idx in d.HOOK3_STAMPS}
@@ -349,7 +349,7 @@ def render_promise4(args):
         if k in texts:
             q = t - starts[k]
             s = 1.0 + 0.22 * max(0.0, 1 - q / 0.16) ** 2
-            v2.blend_c(frame, v2.scaled(texts[k], s), W / 2, 210 if k >= 6 else H / 2 - 20)
+            v2.blend_c(frame, v2.scaled(texts[k], s), W / 2, 210 if k >= 5 else H / 2 - 20)
         b.blend(frame, srct, W - srct.shape[1] - 40, 36)
         tg = tags[pid]
         b.blend(frame, tg, W - tg.shape[1] - 40, 36 + srct.shape[0] + 8)
