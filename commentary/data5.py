@@ -82,7 +82,7 @@ HOOK3 = [("Osiem miejsc z jednego filmu o najniebezpieczniejszych miejscach natu
          ("Z zastrzeżeniem: nieścisłe.", "Fine print: inexact."),
          ("Źródło mówi co innego: błędne.", "The source says otherwise: wrong."),
          ("Ile z ośmiu liczb się obroni?", "How many of the eight numbers hold up?"),
-         ("Zaczynamy od [[Danakilu||Danakilu]].", "We start with [[Danakil||[Danakil](/ˈdænəkɪl/)]].")]
+         ("Zaczynamy od [[Danakilu||Danakilu]].", "We start with [[Danakil||Dannakill]].")]
 HOOK3_STAMPS = [("F", 2), ("T", 3), ("N", 4)]
 PROMISE_BG = ["dan3", "skel3", "wash1", "sin1", "dv2", "ev2", "dan1"]
 
@@ -90,7 +90,7 @@ PROMISE_BG = ["dan3", "skel3", "wash1", "sin1", "dv2", "ev2", "dan1"]
 # a: lektor na fragmencie oryginału; b: lektor na zdjęciach; shots: (zdjęcie, [zdania b], klucz ruchu lub None)
 CH = [
  {"id": "dan", "n": 1, "name": {"pl": "Danakil (Etiopia)", "en": "Danakil (Ethiopia)"}, "verdict": "T",
-  "a": [("Pierwszy: [[Danakil||Danakil]].", "Our first stop: [[Danakil||[Danakil](/ˈdænəkɪl/)]]."),
+  "a": [("Pierwszy: [[Danakil||Danakil]].", "Our first stop: [[Danakil||Dannakill]]."),
         ("Film: najgorętsze miejsce na Ziemi.", "The video: the hottest place on Earth.")],
   "b": [("To [[Erta Ale||Erta Ale]]: jezioro lawy w Etiopii.", "Meet [[Erta Ale||[Erta Ale](/ˈɛɹtə ˈɑːleɪ/)]]: a lava lake in Ethiopia."),
         ("Film pokazuje żółte, zielone i rdzawe plamy na ziemi.", "Next, the video shows yellow, green and rust-coloured patches of ground."),
@@ -184,7 +184,7 @@ CH = [
   "b": [("Szczyt Everestu w dwa tysiące siedemnastym roku.", "Here is the summit of Everest in twenty seventeen."),
         ("Wikipedia: na szczycie ciśnienie tlenu to mniej niż jedna trzecia.", "Wikipedia says oxygen pressure at the summit is less than a third."),
         ("Strefa śmierci zaczyna się od [[8000 m||ośmiu tysięcy metrów]].", "The death zone begins at [[8,000 m||eight thousand metres]]."),
-        ("Widok na Everest z wioski [[Syangboche||Sjangboczi]].", "This is Everest, seen from the village of [[Syangboche||[Syangboche](/ˈʃɑːŋboʊtʃeɪ/)]]."),
+        ("Widok na Everest z wioski [[Syangboche||Sjangboczi]].", "This is Everest, seen from the village of [[Syangboche||Syangbochay]]."),
         ("Film podaje też minus sto dwadzieścia stopni Fahrenheita.", "Now the temperature: the video gives minus one hundred twenty degrees Fahrenheit."),
         ("I minus czterdzieści dziewięć Celsjusza.", "And in the same breath, minus forty-nine Celsius."),
         ("A minus sto dwadzieścia to minus osiemdziesiąt cztery.", "But minus one hundred twenty Fahrenheit is minus eighty-four Celsius."),
