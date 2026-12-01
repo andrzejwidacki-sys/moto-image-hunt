@@ -3,6 +3,8 @@ from common import *
 
 # lang_code Kokoro: a=en-US, e=es, h=hi. Polskiego Kokoro nie obsługuje.
 PLAN = {"en": ("a", ["af_heart", "am_michael"]), "es": ("e", ["ef_dora", "em_alex"]), "hi": ("h", ["hf_alpha", "hm_omega"])}
+import os
+_VF = [v.strip() for v in os.environ.get("KOKORO_VOICES", "").split(",") if v.strip()]
 rep = Report("kokoro")
 rep.note("unsupported", ["pl"])
 from kokoro import KPipeline
@@ -12,7 +14,7 @@ for key, lang in ORDER:
     if lang not in PLAN:
         continue
     code, voices = PLAN[lang]
-    for v in voices:
+    for v in [x for x in voices if not _VF or x in _VF]:
         if rep.over_budget():
             break
         with rep.item(key, lang, v) as it:
