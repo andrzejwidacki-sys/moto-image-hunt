@@ -103,7 +103,7 @@ def shadow_text(text, size, maxw, fill, path=b.FONT_B):
     f = b.font(path, size)
     d0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     lines = b.wrap(d0, text, f, maxw)
-    lh = int(size * 1.22)
+    lh = int(size * b.LH_SHADOW)
     w = int(max(d0.textlength(l, font=f) for l in lines)) + 60
     h = lh * len(lines) + 60
     sh_ = Image.new("RGBA", (w, h), (0, 0, 0, 0))

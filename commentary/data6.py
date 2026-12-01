@@ -72,10 +72,10 @@ FACTS = {
 }
 
 # ---------- zimny start ----------
-HOOK1 = [("Najsuchsze miejsce na Ziemi?", "The driest place on Earth?", "धरती की सबसे सूखी जगह?"),
+HOOK1 = [("Najbardziej suche miejsce na Ziemi?", "The driest place on Earth?", "धरती की सबसे सूखी जगह?"),
          ("Tak wideo opisuje pustynię Atakama.", "That is how the video describes the Atacama.", "वीडियो अटाकामा को ऐसे ही बताता है।"),
          ("A to jest ulewa nad Atakamą.", "And this is a downpour over the Atacama.", "और यह अटाकामा के ऊपर मूसलाधार बारिश है।"),
-         ("Wikipedia: najsuchsza pustynia poza biegunami.", "Wikipedia: the driest desert outside the poles.", "विकिपीडिया: ध्रुवों के बाहर सबसे सूखा रेगिस्तान।"),
+         ("Wikipedia: najbardziej sucha pustynia poza biegunami.", "Wikipedia: the driest desert outside the poles.", "विकिपीडिया: ध्रुवों के बाहर सबसे सूखा रेगिस्तान।"),
          ("Druga na świecie, nie pierwsza.", "Second in the world, not first.", "दुनिया में दूसरा, पहला नहीं।")]
 HOOK1_SHOTS = [("ata1", [0, 1], "ata1@h1"), ("ata1", [2], "ata1@h2"), ("ata3", [3, 4], None)]
 HOOK1_POPS = {0: ("najsuchsze?", "driest?", "सबसे सूखा?"), 2: ("ulewa", "downpour", "बारिश"), 4: ("nr 2, nie nr 1", "No. 2, not No. 1", "नंबर 2, नंबर 1 नहीं")}
@@ -283,14 +283,14 @@ CH = [
   "sources": ["https://www.wikiwand.com/en/Catatumbo_lightning", "https://www.mentalfloss.com/posts/catatumbo-lightning-storm-facts"]},
 
  {"id": "ata", "n": 13, "name": {"pl": "Atakama (Chile)", "en": "Atacama (Chile)", "hi": "अटाकामा (चिली)"}, "verdict": "T",
-  "a": [("Wideo: najsuchsze miejsce na planecie.", "The video: the driest place on the planet.", "वीडियो: ग्रह की सबसे सूखी जगह।")],
+  "a": [("Wideo: najbardziej suche miejsce na planecie.", "The video: the driest place on the planet.", "वीडियो: ग्रह की सबसे सूखी जगह।")],
   "b": [("Ulewa nad [[Atakamą||Atakamą]], zdjęcie obserwatorium ESO.", "A downpour over the [[Atacama||Atakahma]], photographed by the ESO observatory.", "[[अटाकामा||अटाकामा]] के ऊपर मूसलाधार बारिश, ईएसओ वेधशाला की तस्वीर।"),
         ("Wikipedia: możliwe, że przez setki lat nie spadł tu znaczący deszcz.", "Wikipedia: possibly no significant rain for hundreds of years.", "विकिपीडिया: संभव है सैकड़ों साल तक यहाँ कोई ख़ास बारिश नहीं हुई।"),
         ("NASA testowała tu przyrządy dla Marsa.", "NASA has tested instruments for Mars here.", "नासा ने यहाँ मंगल ग्रह के उपकरणों का परीक्षण किया है।"),
-        ("Wikipedia: najsuchsza pustynia poza biegunami.", "Wikipedia: the driest nonpolar desert in the world.", "विकिपीडिया: दुनिया का सबसे सूखा गैर-ध्रुवीय रेगिस्तान।"),
+        ("Wikipedia: najbardziej sucha pustynia poza biegunami.", "Wikipedia: the driest nonpolar desert in the world.", "विकिपीडिया: दुनिया का सबसे सूखा गैर-ध्रुवीय रेगिस्तान।"),
          ("Ale druga pod względem suchości w ogóle.", "But only second driest overall.", "लेकिन कुल मिलाकर दूसरी सबसे सूखी।"),
          ("Werdykt: nieścisłe.", "Verdict: inexact.", "फैसला: सटीक नहीं।"),
-         ("Moim zdaniem „najsuchsze” wymaga dopisku „poza biegunami”.", "My read: “driest” needs the footnote “outside the poles”.", "मेरी राय: सबसे सूखी के साथ ध्रुवों को छोड़कर जोड़ना चाहिए।")],
+         ("Moim zdaniem „najbardziej suche” wymaga dopisku „poza biegunami”.", "My read: “driest” needs the footnote “outside the poles”.", "मेरी राय: सबसे सूखी के साथ ध्रुवों को छोड़कर जोड़ना चाहिए।")],
   "shots": [("ata1", [0, 1], None), ("ata2", [2, 3], None), ("ata3", [4, 5, 6], None)],
   "vi": 5,
   "pops": {3: ("najsuchsza poza biegunami", "driest outside the poles", "ध्रुवों के बाहर सबसे सूखी"), 4: ("nr 2 w ogóle", "No. 2 overall", "कुल मिलाकर नंबर 2")},

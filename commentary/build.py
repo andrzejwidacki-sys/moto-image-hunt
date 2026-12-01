@@ -118,11 +118,15 @@ def wrap(draw, text, fnt, maxw):
     return lines
 
 
+LH = 1.3            # interlinia text_box (hindi: większa)
+LH_SHADOW = 1.22    # interlinia shadow_text w build2
+
+
 def text_box(text, size=40, maxw=1500, fill=(255, 255, 255), bg=(8, 10, 14, 170), pad=(28, 18), path=FONT_M, radius=14):
     f = font(path, size)
     d0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
     lines = wrap(d0, text, f, maxw)
-    lh = int(size * 1.3)
+    lh = int(size * LH)
     w = int(max(d0.textlength(l, font=f) for l in lines)) + 2 * pad[0]
     h = lh * len(lines) + 2 * pad[1]
     im = Image.new("RGBA", (w, h), (0, 0, 0, 0))
