@@ -9,6 +9,8 @@ on:
         default: "2400"
       per:
         default: "14"
+      any_aspect:
+        default: ""
       branch:
         default: "places-cands"
 permissions:
@@ -23,6 +25,7 @@ jobs:
           QUERIES: ${{ inputs.queries_json }}
           MIN_WIDTH: ${{ inputs.min_width }}
           PER: ${{ inputs.per }}
+          ANY_ASPECT: ${{ inputs.any_aspect }}
           OUT: cands-out
         run: python3 places/cands.py
       - name: Publish

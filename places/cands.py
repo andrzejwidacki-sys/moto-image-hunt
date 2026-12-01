@@ -41,7 +41,7 @@ for place, qs in Q.items():
         except Exception as e: print("FAIL", q, e); continue
         for r in sorted(rows, key=lambda r: r["index"]):
             if r["title"] in seen: continue
-            if r["w"] >= MINW and r["w"] > r["h"] * 1.15 and r["klass"] in ("CC0", "PD", "BY") and not r["restr"]: seen[r["title"]] = r
+            if r["w"] >= MINW and (r["w"] > r["h"] * 1.15 or os.environ.get("ANY_ASPECT")) and r["klass"] in ("CC0", "PD", "BY") and not r["restr"]: seen[r["title"]] = r
         print(place, q, len(rows), "-> kandydatów", len(seen), flush=True)
     pick = sorted(seen.values(), key=lambda r: ({"CC0": 0, "PD": 0, "BY": 1}[r["klass"]], r["index"]))[:PER]
     for i, r in enumerate(pick):
