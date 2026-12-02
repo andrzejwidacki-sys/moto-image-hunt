@@ -786,7 +786,7 @@ def cmd_docs():
                    mu="Music: Transformations 3 by HoliznaCC0 (CC0).", vo="Voice: synthetic (Piper / Kokoro).",
                    head=["Fifteen places from one video about the most dangerous places on Earth: from each I check one claim against sources and give it a stamp (confirmed / inexact / wrong). The verdicts are my judgement of the video's claim against the source.",
                          f"Original footage: \"{d.SRC['title']}\" by {d.SRC['author']} (CC BY) — {d.SRC['url']}"]),
-        "pl": dict(h1="Najsuchsze miejsce na Ziemi?", pr="Test: piętnaście twierdzeń, trzy stemple", end="Podsumowanie i Twój głos", src="Źródła:", ph="Zdjęcia (Wikimedia Commons):",
+        "pl": dict(h1="Najbardziej suche miejsce na Ziemi?", pr="Test: piętnaście twierdzeń, trzy stemple", end="Podsumowanie i Twój głos", src="Źródła:", ph="Zdjęcia (Wikimedia Commons):",
                    mu="Muzyka: Transformations 3, HoliznaCC0 (CC0).", vo="Lektor: mowa syntetyczna (Piper / Kokoro).",
                    head=["Piętnaście miejsc z jednego wideo o najniebezpieczniejszych miejscach Ziemi: z każdego sprawdzam jedno twierdzenie ze źródłami i daję stempel (potwierdzone / nieścisłe / błędne). Werdykty to moja ocena twierdzenia z wideo kontra źródło.",
                          f"Materiał źródłowy: „{d.SRC['title']}” — {d.SRC['author']} (CC BY) — {d.SRC['url']}"]),
