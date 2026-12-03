@@ -115,7 +115,7 @@ CH = [
          "But from the first of June to the thirtieth of September, kitesurfing is banned in the swimming areas."),
         ("Werdykt: nieścisłe.", "Verdict: inexact."),
         ("Moim zdaniem słowo „popularne” jest tu na wyrost.", "My read: “popular” is a stretch here.")],
-  "shots": [("win1", [0, 1], None), ("kit1", [2, 3, 4, 5], None)],
+  "shots": [("win1", [0, 1], None), ("kit1", [2, 3], None), ("kit1", [4, 5], "kit1~2")],
   "vi": 4,
   "pops": {1: ("windsurfing: otwarta woda", "windsurfing: open water"),
            3: ("kitesurfing: zakaz 1.06–30.09 w strefach kąpielowych", "kitesurfing: banned 1 Jun–30 Sep in swimming areas")},

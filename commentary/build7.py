@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Montaż komentarza v7 („Top Most Attractions Of Beautiful Barcelona Beach”, werdykty twierdzeń z opisu; PL/EN). Środowisko: SP, SRC,
-TTS7_PL, TTS7_EN (katalogi wav z kluczami v7..), MUSIC. Zdjęcia: $SP/hx/phall (prep6.py).
+TTS7_PL, TTS7_EN (katalogi wav z kluczami v7..), MUSIC. Zdjęcia: $SP/ph (prep7.py).
   build6.py plan LANG | render LANG | concat LANG | mix LANG | master LANG | docs
 Zasady jak v3: lektor od pierwszej klatki klipu, stały podpis źródła w rogu, stempel werdyktu w trakcie sceny
 (potem plakietka w rogu), licznik werdyktów w rogu, twarde cięcia."""
@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).parent))
 import build as b
-b.PH = b.SP / "hx" / "phall"          # zdjęcia tego filmu (przed importem build2)
+b.PH = b.SP / "ph"          # zdjęcia tego filmu (przed importem build2)
 import build2 as v2
 import data7 as d
 
@@ -728,51 +728,47 @@ def fmt_t(x):
 def cmd_docs():
     m = b.manifest()
     used = used_photos()
-    L = ["# Źródła i licencje / Credits and licences (v6, The 15 Most Dangerous Places on Earth)", "", "## Film oryginalny / Original video", "",
+    L = ["# Źródła i licencje / Credits and licences (v7, Top Most Attractions Of Beautiful Barcelona Beach)", "", "## Film oryginalny / Original video", "",
          f"- „{d.SRC['title']}” — {d.SRC['author']} — {d.SRC['url']}",
          f"- Licencja / Licence: {d.SRC['license']} (sprawdzona na stronie filmu / checked on the video page)",
          "- Użyte fragmenty / Excerpts used (s): " + ", ".join(f"{k} {a:.1f}–{e:.1f}" for k, (a, e) in d.WINDOWS.items()),
-         "- Uwaga / Note: w oryginale są ujęcia stockowe osób trzecich; prawa do nich nie są weryfikowalne z poziomu strony filmu. / The original contains third-party stock footage whose rights cannot be verified from the video page.", "",
+         "- Oryginał jest niemy (muzyka + znak wodny „Tuber Ls”); jego dźwięk jest całkowicie pominięty (licencja muzyki nieznana). Twierdzenia filmu to zdania z jego opisu na YouTube. / "
+         "The original has no narration (music + a “Tuber Ls” watermark); its sound is omitted entirely (music licence unknown). The “claims” are sentences from its YouTube description.",
+         "- Uwaga / Note: w oryginale mogą być ujęcia stockowe osób trzecich; prawa do nich nie są weryfikowalne z poziomu strony filmu. / The original may contain third-party stock footage whose rights cannot be verified from the video page.", "",
          "## Zdjęcia / Photos (Wikimedia Commons)", ""]
-    notes = {"oym1": "Wierchojańsk / Verkhoyansk, nie Ojmiakon / not Oymyakon", "oym2": "Wierchojańsk / Verkhoyansk", "oym3": "Wierchojańsk / Verkhoyansk",
-             "dar2": "1927", "dar3": "1927", "sen1": "satelita / satellite", "sen2": "satelita / satellite", "nat1": "satelita / satellite",
-             "cat2": "satelita / satellite", "cat3": "mapa / map"}
+    notes = {"aer1": "z samolotu / from an aircraft", "nic1": "dron / drone"}
     for pid in used:
         x = m[pid]
         lu = b.LIC_URL.get(x["license"], "") or x.get("license_url", "")
         L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']}"
                  + (f" [{notes[pid]}]" if pid in notes else ""))
     L += ["", "## Źródła faktów i werdykty / Fact sources and verdicts", "",
-          "Werdykt to moja ocena „twierdzenie wideo kontra źródło”. / A verdict is my judgement of the video's claim against the source.", ""]
+          "Werdykt to moja ocena „twierdzenie opisu kontra źródło”. To nie jest porada prawna. / A verdict is my judgement of the description's claim against the source. This is not legal advice.", ""]
     for ch in d.CH:
-        L.append(f"- **{ch['n']}. {ch['name']['en']} — {d.VERDICT[ch['verdict']]['en']}**: " + d.FACTS[ch["id"]])
+        L.append(f"- **{ch['n']}. {ch['name']['pl']} / {ch['name']['en']} — {d.VERDICT[ch['verdict']]['pl']} / {d.VERDICT[ch['verdict']]['en']}**: " + d.FACTS[ch["id"]])
         L.append("  " + ", ".join(ch["sources"]))
     L += ["", "## Zmiany / Changes",
           "- Zdjęcia: kadrowanie 16:9 (zdjęcia o innych proporcjach: całe zdjęcie na rozmytym tle), ruch kamery, nakładki (stempel, liczniki); bez korekty kolorów. / Photos: 16:9 crop (other aspect ratios: the whole photo on a blurred background), camera move, overlays (stamp, counters); no colour grading.",
-          "- Oryginał: fragmenty 4,5–7 s, dźwięk oryginału ściszony pod lektorem. / Original: 4.5–7 s excerpts, original sound lowered under the voice-over.", "",
+          "- Oryginał: fragmenty 5–6 s, bez dźwięku oryginału, z lektorem i podpisem źródła. / Original: 5–6 s excerpts, original sound omitted, with voice-over and source tag.", "",
           "## Dźwięk i czcionki / Sound and fonts",
           "- Muzyka / Music: „Transformations 3”, HoliznaCC0, CC0 1.0 — https://freemusicarchive.org/music/holiznacc0/transformations/transformations-3/",
-          "- Lektor PL: Piper pl_PL-gosia-medium. Lektor EN: Kokoro-82M, af_heart. Lektor HI: Kokoro-82M, hf_alpha (Apache-2.0). Mowa syntetyczna / synthetic speech.",
-          "- Czcionki / Fonts: Inter (OFL), Noto Sans Devanagari (OFL).",
+          "- Lektor PL: Piper pl_PL-gosia-medium. Lektor EN: Kokoro-82M, af_heart. Mowa syntetyczna / synthetic speech.",
+          "- Czcionki / Fonts: Inter (OFL).",
           "- Dźwięki planszy i stempla generowane w kodzie. / Card and stamp sounds generated in code.", ""]
-    out = WD4 / "CREDITS_v6.md"
+    out = WD4 / "CREDITS_v7.md"
     out.write_text("\n".join(L), encoding="utf-8")
     print("wrote", out)
     T = {
-        "en": dict(h1="The driest place on Earth?", pr="The test: fifteen claims, three stamps", end="The count and your vote", src="Sources:", ph="Photos (Wikimedia Commons):",
+        "en": dict(h1="Ten best beaches in Barcelona?", pr="The test: five sentences, three stamps", end="The count and your vote", src="Sources:", ph="Photos (Wikimedia Commons):",
                    mu="Music: Transformations 3 by HoliznaCC0 (CC0).", vo="Voice: synthetic (Piper / Kokoro).",
-                   head=["Fifteen places from one video about the most dangerous places on Earth: from each I check one claim against sources and give it a stamp (confirmed / inexact / wrong). The verdicts are my judgement of the video's claim against the source.",
-                         f"Original footage: \"{d.SRC['title']}\" by {d.SRC['author']} (CC BY) — {d.SRC['url']}"]),
-        "pl": dict(h1="Najbardziej suche miejsce na Ziemi?", pr="Test: piętnaście twierdzeń, trzy stemple", end="Podsumowanie i Twój głos", src="Źródła:", ph="Zdjęcia (Wikimedia Commons):",
+                   head=["Five sentences from the description of a video about Barcelona's beaches: I check each one against sources and give it a stamp (confirmed / inexact / wrong). The verdicts are my judgement of the description's claim against the source, not legal advice.",
+                         f"Original footage: \"{d.SRC['title']}\" by {d.SRC['author']} (CC BY) — {d.SRC['url']} (original sound omitted).", "", "Chapters:"]),
+        "pl": dict(h1="Dziesięć najlepszych plaż w Barcelonie?", pr="Test: pięć zdań, trzy stemple", end="Podsumowanie i Twój głos", src="Źródła:", ph="Zdjęcia (Wikimedia Commons):",
                    mu="Muzyka: Transformations 3, HoliznaCC0 (CC0).", vo="Lektor: mowa syntetyczna (Piper / Kokoro).",
-                   head=["Piętnaście miejsc z jednego wideo o najniebezpieczniejszych miejscach Ziemi: z każdego sprawdzam jedno twierdzenie ze źródłami i daję stempel (potwierdzone / nieścisłe / błędne). Werdykty to moja ocena twierdzenia z wideo kontra źródło.",
-                         f"Materiał źródłowy: „{d.SRC['title']}” — {d.SRC['author']} (CC BY) — {d.SRC['url']}"]),
-        "hi": dict(h1="धरती की सबसे सूखी जगह?", pr="परीक्षण: पंद्रह दावे, तीन मुहरें", end="गिनती और आपका वोट", src="स्रोत:", ph="तस्वीरें (विकिमीडिया कॉमन्स):",
-                   mu="संगीत: Transformations 3, HoliznaCC0 (CC0)।", vo="आवाज़: कृत्रिम वाणी (Kokoro)।",
-                   head=["धरती की सबसे ख़तरनाक जगहों पर बने एक वीडियो से पंद्रह जगहें: हर जगह का एक दावा मैं स्रोतों से जाँचता हूँ और मुहर लगाता हूँ (पुष्टि / सटीक नहीं / गलत)। फ़ैसले वीडियो के दावे बनाम स्रोत पर मेरी राय हैं।",
-                         f"मूल फ़ुटेज: \"{d.SRC['title']}\" — {d.SRC['author']} (CC BY) — {d.SRC['url']}"]),
+                   head=["Pięć zdań z opisu wideo o plażach Barcelony: każde sprawdzam w źródłach i daję stempel (potwierdzone / nieścisłe / błędne). Werdykty to moja ocena „twierdzenie opisu kontra źródło”, nie porada prawna.",
+                         f"Materiał źródłowy: „{d.SRC['title']}” — {d.SRC['author']} (CC BY) — {d.SRC['url']} (dźwięk oryginału pominięty).", "", "Rozdziały:"]),
     }
-    for lang in ("pl", "en", "hi"):
+    for lang in ("pl", "en"):
         try:
             st, total = scene_starts(lang)
         except Exception as e:
@@ -788,7 +784,7 @@ def cmd_docs():
         cred = ["", t_["src"]] + src_lines
         cred += ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used]
         cred += ["", t_["mu"], t_["vo"]]
-        txt = "\n".join(t_["head"] + [""] + lines + cred)
+        txt = "\n".join(t_["head"] + lines + cred)
         (WD4 / f"description_{lang}.txt").write_text(txt, encoding="utf-8")
         print("wrote description", lang, f"{total:.1f}s")
 
