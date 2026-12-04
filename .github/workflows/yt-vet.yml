@@ -1,0 +1,30 @@
+name: YouTube vet (licence + description of chosen videos)
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "Id filmów rozdzielone przecinkami"
+        default: "DIWdkH1Iq74"
+      branch:
+        description: "Gałąź wyjściowa"
+        default: "yt-vet"
+permissions:
+  contents: write
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 -m venv /tmp/yt && /tmp/yt/bin/pip install -q yt-dlp
+          /tmp/yt/bin/python yt/vet.py "${{ inputs.ids }}" vet-out || true
+      - name: Publish
+        if: always() && hashFiles('vet-out/vet.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd vet-out && git init -q -b "${{ inputs.branch }}"
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "yt-vet ${GITHUB_RUN_ID}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "${{ inputs.branch }}"
