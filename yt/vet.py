@@ -20,6 +20,18 @@ for vid in ids:
         o["description"] = i.get("description"); o["chapters"] = [(c.get("start_time"), c.get("title")) for c in (i.get("chapters") or [])]
         o["subtitles"] = sorted((i.get("subtitles") or {}).keys())[:10]; o["auto_captions"] = bool(i.get("automatic_captions"))
         o["risk_lines"] = [l.strip()[:220] for l in re.split(r"[\r\n]+", i.get("description") or "") if re.search(RISK, l)][:10]
-    except Exception as e: o["ytdlp_error"] = str(e)[:200]
+    except Exception as e:
+        o["ytdlp_error"] = str(e)[:100]
+        HOSTS = ["inv.nadeko.net", "invidious.nerdvpn.de", "yt.chocolatemoo53.com", "invidious.tiekoetter.com", "yewtu.be", "invidious.privacyredirect.com", "iv.melmac.space", "invidious.f5.si", "invidious.materialio.us", "inv.thepixora.com", "invidious.lunar.icu", "invidious.jing.rocks", "invidious.perennialte.ch", "yt.artemislena.eu", "invidious.protokolla.fi"]
+        for h in HOSTS:
+            try:
+                j = json.loads(urllib.request.urlopen(urllib.request.Request(f"https://{h}/api/v1/videos/{vid}?local=true", headers=UA), timeout=40).read().decode())
+            except Exception as e2: o.setdefault("inv_fail", []).append(h + ":" + str(e2)[:40]); continue
+            if "error" in j: o.setdefault("inv_fail", []).append(h + ":" + str(j["error"])[:40]); continue
+            o["inv_host"] = h
+            for k, kk in (("title", "title"), ("channel", "author"), ("duration", "lengthSeconds"), ("view_count", "viewCount"), ("like_count", "likeCount"), ("published", "published"), ("inv_license", "license"), ("genre", "genre"), ("description", "description")):
+                o[k] = j.get(kk)
+            o["risk_lines"] = [l.strip()[:220] for l in re.split(r"[\r\n]+", j.get("description") or "") if re.search(RISK, l)][:10]
+            break
     res.append(o); print(vid, o.get("license_row"), o.get("upload_date"), len(o.get("description") or ""), o.get("ytdlp_error", ""), flush=True)
 json.dump(res, open(f"{OUT}/vet.json", "w"), ensure_ascii=False, indent=1)
