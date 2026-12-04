@@ -33,5 +33,11 @@ for vid in ids:
                 o[k] = j.get(kk)
             o["risk_lines"] = [l.strip()[:220] for l in re.split(r"[\r\n]+", j.get("description") or "") if re.search(RISK, l)][:10]
             break
+    os.makedirs(f"{OUT}/thumbs", exist_ok=True); o["thumbs"] = []
+    for q in ("maxresdefault", "hq1", "hq2", "hq3", "hqdefault"):
+        try:
+            b = urllib.request.urlopen(urllib.request.Request(f"https://i.ytimg.com/vi/{vid}/{q}.jpg", headers=UA), timeout=25).read()
+            if len(b) > 2000: open(f"{OUT}/thumbs/{vid}_{q}.jpg", "wb").write(b); o["thumbs"].append(q)
+        except Exception: pass
     res.append(o); print(vid, o.get("license_row"), o.get("upload_date"), len(o.get("description") or ""), o.get("ytdlp_error", ""), flush=True)
 json.dump(res, open(f"{OUT}/vet.json", "w"), ensure_ascii=False, indent=1)
