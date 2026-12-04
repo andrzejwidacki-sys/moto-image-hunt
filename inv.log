@@ -1,0 +1,17 @@
+inv.nadeko.net API FAIL HTTP Error 403: Forbidden
+invidious.nerdvpn.de API FAIL HTTP Error 403: Forbidden
+yt.chocolatemoo53.com OK streams: [] adaptive: 30
+adaptive: [('139', 'audio/mp4; codecs="mp4a.40.5"', None, '3947924'), ('139', 'audio/mp4; codecs="mp4a.40.5"', None, '3948141'), ('140', 'audio/mp4; codecs="mp4a.40.2"', None, '10476100'), ('140', 'audio/mp4; codecs="mp4a.40.2"', None, '10476045'), ('249', 'audio/webm; codecs="opus"', None, '3991300'), ('249', 'audio/webm; codecs="opus"', None, '3948613'), ('250', 'audio/webm; codecs="opus"', None, '5310874'), ('250', 'audio/webm; codecs="opus"', None, '5259129'), ('251', 'audio/webm; codecs="opus"', None, '10539380'), ('251', 'audio/webm; codecs="opus"', None, '10463130'), ('160', 'video/mp4; codecs="avc1.4D400C', '144p', '4236387'), ('278', 'video/webm; codecs="vp9"', '144p', '4368985'), ('394', 'video/mp4; codecs="av01.0.00M.', '144p', '3026677'), ('133', 'video/mp4; codecs="avc1.4D4015', '240p', '9170189'), ('242', 'video/webm; codecs="vp9"', '240p', '5214308'), ('395', 'video/mp4; codecs="av01.0.00M.', '240p', '4659666'), ('134', 'video/mp4; codecs="avc1.4D401E', '360p', '16086554'), ('243', 'video/webm; codecs="vp9"', '360p', '8390525'), ('396', 'video/mp4; codecs="av01.0.01M.', '360p', '8496631'), ('135', 'video/mp4; codecs="avc1.4D401F', '480p', '24095241'), ('244', 'video/webm; codecs="vp9"', '480p', '11595139'), ('397', 'video/mp4; codecs="av01.0.04M.', '480p', '11933743'), ('136', 'video/mp4; codecs="avc1.64001F', '720p', '37973597'), ('247', 'video/webm; codecs="vp9"', '720p', '21702526'), ('398', 'video/mp4; codecs="av01.0.05M.', '720p', '19198735'), ('137', 'video/mp4; codecs="avc1.640028', '1080p', '65245245'), ('248', 'video/webm; codecs="vp9"', '1080p', '25657505'), ('399', 'video/mp4; codecs="av01.0.08M.', '1080p', '31621243'), ('271', 'video/webm; codecs="vp9"', '1440p', '121145414'), ('400', 'video/mp4; codecs="av01.0.12M.', '1440p', '69263532')]
+yt.chocolatemoo53.com ADAPTIVE FAIL HTTP Error 502: Bad Gateway
+invidious.tiekoetter.com API FAIL HTTP Error 403: Forbidden
+yewtu.be API FAIL HTTP Error 403: Forbidden
+invidious.privacyredirect.com API FAIL <urlopen error [Errno -5] No address associated with hostname>
+iv.melmac.space API FAIL <urlopen error [Errno 101] Network is unreachable>
+invidious.f5.si API FAIL HTTP Error 530: <none>
+invidious.materialio.us API FAIL HTTP Error 500: Internal Server Error
+inv.thepixora.com API FAIL HTTP Error 403: Forbidden
+invidious.lunar.icu API FAIL <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)>
+invidious.jing.rocks API FAIL <urlopen error [Errno -2] Name or service not known>
+invidious.perennialte.ch API FAIL HTTP Error 404: Not Found
+yt.artemislena.eu API FAIL <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1081)>
+invidious.protokolla.fi API FAIL Expecting value: line 2 column 1 (char 1)
