@@ -136,7 +136,7 @@ CH = [
   "shots": [("vol1", [0], None), ("kio1", [1, 2], None), ("chi1", [3, 4, 5], None)],
   "vi": 4,
   "pops": {0: ("2 boiska siatkówki", "2 volleyball courts"),
-           1: ("siatkówka · koszykówka · tenis stołowy · deskorolki", "volleyball · basketball · table tennis · skateboarding")},
+           1: ("siatkówka · koszykówka", "volleyball · basketball")},
   "apop": {0: ("opis: dużo do roboty", "description: plenty to do")},
   "sources": ["https://www.barcelona.cat/en/what-to-do-in-bcn/bathing-and-beaches/nova-icaria-beach",
               "https://www.barcelona.cat/en/what-to-do-in-bcn/bathing-and-beaches/mar-bella-beach",
