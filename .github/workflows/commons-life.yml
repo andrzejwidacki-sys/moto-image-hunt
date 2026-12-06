@@ -9,6 +9,8 @@ on:
         default: "life-cov"
       minw:
         default: "1200"
+      ns:
+        default: "5"
 permissions:
   contents: write
 jobs:
@@ -20,6 +22,7 @@ jobs:
       - env:
           PEOPLE: ${{ inputs.people }}
           MINW: ${{ inputs.minw }}
+          NS: ${{ inputs.ns }}
           OUT: life-out
         run: python3 people/life.py 2>&1 | tee life-out.log || true
       - name: Publish

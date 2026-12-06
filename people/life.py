@@ -108,7 +108,7 @@ for nm in PEOPLE:
         for k, lo, hi in BK:
             if lo <= a <= hi: b[k].append(f)
     p["undated_or_out_of_life"] = und
-    p["buckets"] = {k: dict(n=len(v), n_date=sum(1 for x in v if x["ysrc"] == "date"), n_photo=sum(1 for x in v if not x["poster"]), sample=[dict(ev=x["ev"], ysrc=x["ysrc"], poster=x["poster"], k=x["k"], title=x["title"], year=x["year"], age=x["age"], lic=x["lic"], artist=x["artist"], w=x["w"], h=x["h"], page=x["page"]) for x in sorted(v, key=lambda x: (x["poster"], x["ysrc"] != "date", x["ev"] != "depicts", -x["w"]))[:5]]) for k, v in b.items()}
+    p["buckets"] = {k: dict(n=len(v), n_date=sum(1 for x in v if x["ysrc"] == "date"), n_photo=sum(1 for x in v if not x["poster"]), sample=[dict(ev=x["ev"], ysrc=x["ysrc"], poster=x["poster"], k=x["k"], title=x["title"], year=x["year"], age=x["age"], lic=x["lic"], artist=x["artist"], w=x["w"], h=x["h"], page=x["page"]) for x in sorted(v, key=lambda x: (x["poster"], x["ysrc"] != "date", x["ev"] != "depicts", -x["w"]))[:int(os.environ.get("NS", "5"))]]) for k, v in b.items()}
     print("   ", p["files_total"], "plików;", len(ok), "użytecznych;", {k: v["n"] for k, v in p["buckets"].items()}, flush=True)
     out.append(p); json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
 json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
