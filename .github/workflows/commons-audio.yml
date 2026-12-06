@@ -1,0 +1,57 @@
+name: Commons audio (file + licence metadata)
+
+on:
+  workflow_dispatch:
+    inputs:
+      titles:
+        description: 'Tytuły plików Commons, oddzielone znakiem |  (np. File:Xxx.oga|File:Yyy.ogg)'
+        required: true
+      branch:
+        default: "commons-audio"
+
+permissions:
+  contents: write
+
+jobs:
+  dl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download
+        env:
+          TITLES: ${{ inputs.titles }}
+        run: |
+          mkdir -p audio-out
+          python3 - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          UA = {"User-Agent": "moto-image-hunt/1.0 (GitHub Actions; contact via repo)"}
+          def get(u):
+              return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=120).read()
+          out = []
+          for i, t in enumerate(os.environ["TITLES"].split("|")):
+              t = t.strip()
+              q = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "titles": t, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata|mediatype"})
+              page = next(iter(json.loads(get(q))["query"]["pages"].values()))
+              ii = page["imageinfo"][0]; em = ii.get("extmetadata", {})
+              fn = f"a{i:02d}." + ii["url"].rsplit(".", 1)[-1]
+              open("audio-out/" + fn, "wb").write(get(ii["url"]))
+              out.append({"file": fn, "title": t, "url": ii["url"], "page": ii.get("descriptionurl"), "size": ii.get("size"),
+                          "licence": em.get("LicenseShortName", {}).get("value"), "artist": em.get("Artist", {}).get("value"),
+                          "credit": em.get("Credit", {}).get("value"), "date": em.get("DateTimeOriginal", {}).get("value"),
+                          "description": em.get("ImageDescription", {}).get("value"), "usage": em.get("UsageTerms", {}).get("value")})
+          json.dump(out, open("audio-out/manifest.json", "w"), ensure_ascii=False, indent=1)
+          PY
+          for f in audio-out/a*.*; do ffprobe -v error -show_entries format=duration -of csv=p=0 "$f" | sed "s|^|$f duration |"; done
+      - name: Publish
+        if: always() && hashFiles('audio-out/manifest.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BR: ${{ inputs.branch }}
+        run: |
+          cd audio-out
+          git init -q -b "$BR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "audio ${GITHUB_RUN_ID}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BR"
