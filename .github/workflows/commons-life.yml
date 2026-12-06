@@ -1,0 +1,35 @@
+name: Commons life-stage coverage
+on:
+  workflow_dispatch:
+    inputs:
+      people:
+        description: 'JSON lista nazw (opcjonalnie "Nazwa|QID")'
+        required: true
+      branch:
+        default: "life-cov"
+      minw:
+        default: "1200"
+permissions:
+  contents: write
+jobs:
+  life:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          PEOPLE: ${{ inputs.people }}
+          MINW: ${{ inputs.minw }}
+          OUT: life-out
+        run: python3 people/life.py 2>&1 | tee life-out.log || true
+      - name: Publish
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BR: ${{ inputs.branch }}
+        run: |
+          mkdir -p life-out && cp life-out.log life-out/ 2>/dev/null || true
+          cd life-out && git init -q -b "$BR"
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "life ${GITHUB_RUN_ID}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BR"

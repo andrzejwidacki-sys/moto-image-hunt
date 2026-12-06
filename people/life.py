@@ -1,0 +1,94 @@
+"""Pokrycie zdjęciami z Wikimedia Commons (CC0 / PD / CC BY) na etapach życia osoby.
+Env: PEOPLE = JSON lista nazw (lub "Nazwa|QID"), OUT, MINW (domyślnie 1200), CAP (max plików na osobę)."""
+import json, os, re, time, urllib.parse, urllib.request
+OUT = os.environ.get("OUT", "life-out"); os.makedirs(OUT, exist_ok=True)
+UA = "life-coverage/1.0 (https://github.com/andrzejwidacki-sys/moto-image-hunt; licence-checked commentary video project)"
+PEOPLE = json.loads(os.environ["PEOPLE"]); MINW = int(os.environ.get("MINW", "1200")); CAP = int(os.environ.get("CAP", "700"))
+def get(url):
+    err = None
+    for i in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=90) as r: return json.loads(r.read())
+        except Exception as e: err = e; time.sleep(3 + 4 * i)
+    raise err
+def capi(**p): p.update(format="json", formatversion="2"); return get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
+def wapi(**p): p.update(format="json"); return get("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(p))
+def strip(h): return re.sub(r"<[^>]+>", "", h or "").strip()
+def klass(lic, url):
+    l = (lic or "").lower()
+    if "cc0" in l or "public domain dedication" in l or "publicdomain/zero" in (url or ""): return "CC0"
+    if "public domain" in l or l in ("pd", "pd-self") or l.startswith("pd-") or l.startswith("pdm"): return "PD"
+    if re.search(r"\bnc\b|non-?commercial|-nd\b| nd\b", l): return "NO"
+    if "cc by-sa" in l or "cc-by-sa" in l: return "BY-SA"
+    if "cc by" in l or "cc-by" in l: return "BY"
+    return "CHECK"
+def yr(s):
+    m = re.search(r"\b(1[89]\d\d|20[0-2]\d)\b", s or ""); return int(m.group(1)) if m else None
+def claim_year(c, pid):
+    try: return int(c["claims"][pid][0]["mainsnak"]["datavalue"]["value"]["time"][1:5])
+    except Exception: return None
+def resolve(nm):
+    q = None
+    if "|" in nm: nm, q = nm.split("|", 1)
+    if not q:
+        r = wapi(action="wbsearchentities", search=nm, language="en", type="item", limit=7)
+        for e in r.get("search", []):
+            if re.search(r"(?i)actor|actress|singer|musician|film|boxer|model|politician|queen|princess|entertainer|comedian|bodybuilder|director|athlete|rapper|dancer|monarch|icon", e.get("description", "")): q = e["id"]; break
+        q = q or (r["search"][0]["id"] if r.get("search") else None)
+    if not q: return None
+    e = wapi(action="wbgetentities", ids=q, props="claims|labels|descriptions", languages="en")["entities"][q]
+    cat = None
+    try: cat = e["claims"]["P373"][0]["mainsnak"]["datavalue"]["value"]
+    except Exception: pass
+    return dict(query=nm, qid=q, label=e["labels"].get("en", {}).get("value"), desc=e["descriptions"].get("en", {}).get("value"), birth=claim_year(e, "P569"), death=claim_year(e, "P570"), cat=cat)
+SKIP = re.compile(r"(?i)grave|statue|stamp|poster|memorial|museum|popular culture|impersonat|wax|tribute|album|discograph|book|video|concert|film|movie|television|tv |cover|signature|autograph|logo|monument|mural|sculpture|bust|plaque|street|house|home|portrait of|paintings?|drawings?|caricature|fan|tomb|funeral|cemetery|family|graceland|disc|record|single|song")
+def files_of(cat, cap):
+    seen = {}; todo = [(cat, 0)]; visited = set()
+    while todo and len(seen) < cap and len(visited) < 40:
+        c, d = todo.pop(0)
+        if c in visited: continue
+        visited.add(c); cont = {}
+        while len(seen) < cap:
+            try: r = capi(action="query", generator="categorymembers", gcmtitle="Category:" + c, gcmtype="file", gcmlimit=50, prop="imageinfo", iiprop="url|size|mime|extmetadata",
+                          iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|ImageDescription|DateTimeOriginal|DateTime|Restrictions", **cont)
+            except Exception as ex: print("  FAIL", c, ex); break
+            for pg in r.get("query", {}).get("pages", []) or []:
+                ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
+                if ii.get("mime", "") not in ("image/jpeg", "image/png", "image/tiff", "image/webp"): continue
+                lic = md.get("LicenseShortName", {}).get("value", ""); lu = md.get("LicenseUrl", {}).get("value", "")
+                seen[pg["title"]] = dict(title=pg["title"], w=ii.get("width", 0), h=ii.get("height", 0), lic=lic, k=klass(lic, lu), artist=strip(md.get("Artist", {}).get("value", ""))[:70],
+                    date=strip(md.get("DateTimeOriginal", {}).get("value", "") or md.get("DateTime", {}).get("value", ""))[:30], desc=strip(md.get("ImageDescription", {}).get("value", ""))[:140],
+                    restr=strip(md.get("Restrictions", {}).get("value", "")), page=ii.get("descriptionurl", ""), cat=c)
+            if "continue" in r: cont = r["continue"]
+            else: break
+        if d < 2:
+            try:
+                r = capi(action="query", list="categorymembers", cmtitle="Category:" + c, cmtype="subcat", cmlimit=60)
+                for m in r.get("query", {}).get("categorymembers", []):
+                    n = m["title"][9:]
+                    if not SKIP.search(n): todo.append((n, d + 1))
+            except Exception as ex: print("  FAIL subcat", c, ex)
+    return list(seen.values()), sorted(visited)
+BK = [("0-12", 0, 12), ("13-19", 13, 19), ("20-39", 20, 39), ("40-59", 40, 59), ("60+", 60, 200)]
+out = []
+for nm in PEOPLE:
+    try: p = resolve(nm)
+    except Exception as ex: print("RESOLVE FAIL", nm, ex); continue
+    if not p: print("NOT FOUND", nm); continue
+    print(f"== {nm} -> {p['qid']} {p['label']} | {p['desc']} | {p['birth']}-{p['death']} | cat={p['cat']}", flush=True)
+    if not p["cat"] or not p["birth"]: p["note"] = "brak kategorii lub daty urodzenia"; out.append(p); continue
+    fs, vis = files_of(p["cat"], CAP); p["files_total"] = len(fs); p["cats_visited"] = len(vis)
+    end = p["death"] or 2026; ok = [f for f in fs if f["k"] in ("CC0", "PD", "BY") and not f["restr"] and f["w"] >= MINW]
+    p["usable_licence_size"] = len(ok); p["unlicensed_or_other"] = sum(1 for f in fs if f["k"] not in ("CC0", "PD", "BY"))
+    b = {k: [] for k, _, _ in BK}; und = 0
+    for f in ok:
+        y = yr(f["date"]) or yr(f["desc"]) or yr(f["title"])
+        if not y or y < p["birth"] or y > end: und += 1; continue
+        a = y - p["birth"]; f["year"] = y; f["age"] = a
+        for k, lo, hi in BK:
+            if lo <= a <= hi: b[k].append(f)
+    p["undated_or_out_of_life"] = und
+    p["buckets"] = {k: dict(n=len(v), sample=[dict(title=x["title"], year=x["year"], age=x["age"], lic=x["lic"], artist=x["artist"], w=x["w"], h=x["h"], page=x["page"]) for x in sorted(v, key=lambda x: (x["k"] != "PD" and x["k"] != "CC0", -x["w"]))[:4]]) for k, v in b.items()}
+    print("   ", p["files_total"], "plików;", len(ok), "użytecznych;", {k: v["n"] for k, v in p["buckets"].items()}, flush=True)
+    out.append(p); json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
+json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
