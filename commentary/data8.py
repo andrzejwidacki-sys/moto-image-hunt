@@ -9,20 +9,35 @@ BORN = (1928, 4, 23)
 def disp(t): return re.sub(r"\[\[(.*?)\|\|(.*?)\]\]", r"\1", t)
 def spoken(t): return re.sub(r"\[\[(.*?)\|\|(.*?)\]\]", r"\2", t)
 
-# wiek na zdjęciu: pid -> (rok/data napis, wiek pl, wiek en) — dokładny tylko tam, gdzie data zdjęcia jest znana co do dnia/miesiąca
+# data i wiek na zdjęciu: pid -> (rok, miesiąc|None, dzień|None, przybliżone?, wiek, wiek przybliżony?)  — dokładnie tylko tam, gdzie Commons podaje datę
 AGE = {
-    "t01": ("1938", "ok. 10 lat", "about 10"), "t03": ("28.12.1934", "6 lat", "age 6"), "t04": ("1935", "ok. 7 lat", "about 7"),
-    "t07": ("1939", "ok. 11 lat", "about 11"), "t08": ("1935", "ok. 7 lat", "about 7"), "t09": ("1937", "ok. 9 lat", "about 9"),
-    "t12": ("1942", "ok. 14 lat", "about 14"), "t11": ("1945", "ok. 17 lat", "about 17"), "t10": ("11.09.1945", "17 lat", "age 17"),
-    "t15": ("V 1948", "20 lat", "age 20"), "t17": ("21.10.1948", "20 lat", "age 20"), "t20": ("25.03.1965", "36 lat", "age 36"),
-    "t19": ("18.09.1967", "39 lat", "age 39"), "t23": ("I 1977", "48 lat", "age 48"), "t24": ("20.07.1976", "48 lat", "age 48"),
-    "t25": ("8.10.1985", "57 lat", "age 57"), "t28": ("25.10.1990", "62 lata", "age 62"), "t30": ("25.10.1990", "62 lata", "age 62"),
-    "t29": ("25.10.1990", "62 lata", "age 62"),
+    "t01": (1938, None, None, True, 10, True), "t03": (1934, 12, 28, False, 6, False), "t04": (1935, None, None, True, 7, True),
+    "t07": (1939, None, None, True, 11, True), "t09": (1937, 1, 30, False, 8, False), "t12": (1942, None, None, True, 14, True),
+    "t11": (1945, None, None, True, 17, True), "t10": (1945, 9, 11, False, 17, False), "t15": (1948, 5, None, False, 20, False),
+    "t17": (1948, 10, 21, False, 20, False), "t20": (1965, 3, 25, False, 36, False), "t19": (1967, 9, 18, False, 39, False),
+    "t23": (1977, 1, None, False, 48, False), "t24": (1976, 7, 20, False, 48, False), "t25": (1985, 10, 8, False, 57, False),
+    "t28": (1990, 10, 25, False, 62, False), "t30": (1990, 10, 25, False, 62, False), "t29": (1990, 10, 25, False, 62, False),
 }
+MON = {"pl": ["", "stycznia", "lutego", "marca", "kwietnia", "maja", "czerwca", "lipca", "sierpnia", "września", "października", "listopada", "grudnia"],
+       "en": ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]}
+MON_NOM_PL = ["", "styczeń", "luty", "marzec", "kwiecień", "maj", "czerwiec", "lipiec", "sierpień", "wrzesień", "październik", "listopad", "grudzień"]
+
+def pl_years(n):
+    return "lat" if (n % 10 in (0, 1) or n % 10 >= 5 or 11 <= n % 100 <= 14) else "lata"
+
+def chip_text(pid, lang):
+    y, m, dd, apx, age, aapx = AGE[pid]
+    if lang == "pl":
+        date = ("ok. " if apx else "") + (f"{dd} {MON['pl'][m]} {y}" if dd else (f"{MON_NOM_PL[m]} {y}" if m else f"{y}"))
+        ag = ("ok. " if aapx else "") + f"{age} {pl_years(age)}"
+    else:
+        date = ("c. " if apx else "") + (f"{dd} {MON['en'][m]} {y}" if dd else (f"{MON['en'][m]} {y}" if m else f"{y}"))
+        ag = f"age {'about ' if aapx else ''}{age}"
+    return f"{date} · {ag}"
 
 # zdania: (pl, en); shots: (pid, [indeksy zdań], ruch)
 HOOK = [
-    ("Ta dziewczynka była największą gwiazdą kasową Hollywood.", "This little girl was Hollywood's biggest box-office star."),
+    ("Ta dziewczynka była największą atrakcją kasową Hollywood.", "This little girl was Hollywood's biggest box-office star."),
     ("Ta kobieta była ambasadorem Stanów Zjednoczonych.", "This woman was a United States ambassador."),
     ("To jedna i ta sama osoba.", "They are the same person."),
     ("Dzieli je ponad pięćdziesiąt lat.", "More than fifty years separate them."),
@@ -45,21 +60,21 @@ CH = [
     ("W tym samym roku spadła na piąte miejsce listy kasowej.", "That same year she dropped to number five on the box-office list."),
  ], shots=[("t01", [0, 1, 2], "in"), ("t03", [3, 4], "out"), ("t04", [5, 6], "in"), ("t09", [7, 8], "out"), ("t07", [9, 10], "in")]),
  dict(id="c2", n=2, name=("Nastolatka", "The teenager"), pairs=[
-    ("W [[1942||tysiąc dziewięćset czterdziestym drugim]] roku zagrała w filmie [[Miss Annie Rooney||Mis Eni Runi]].", "In [[1942||nineteen forty-two]] she starred in Miss Annie Rooney."),
-    ("W [[1945||tysiąc dziewięćset czterdziestym piątym]] zagrała w filmie [[Kiss and Tell||Kis end Tel]].", "In [[1945||nineteen forty-five]] she appeared in Kiss and Tell."),
-    ("[[19 września 1945||Dziewiętnastego września tysiąc dziewięćset czterdziestego piątego]] wyszła za mąż za [[Johna Agara||Dżona Agara]].", "On [[19 September 1945||the nineteenth of September, nineteen forty-five]] she married John Agar."),
+    ("W [[1942||tysiąc dziewięćset czterdziestym drugim]] roku wystąpiła w filmie [[Miss Annie Rooney||Mis Eni Runi]].", "In [[1942||nineteen forty-two]] she starred in Miss Annie Rooney."),
+    ("W [[1945||tysiąc dziewięćset czterdziestym piątym]] wystąpiła w filmie [[Kiss and Tell||Kis end Tel]].", "In [[1945||nineteen forty-five]] she appeared in Kiss and Tell."),
+    ("[[19 września 1945||Dziewiętnastego września tysiąc dziewięćset czterdziestego piątego]] wyszła za mąż za [[Johna Agara||Dżona Ejgara]].", "On [[19 September 1945||the nineteenth of September, nineteen forty-five]] she married John Agar."),
     ("Miała [[17 lat||siedemnaście lat]].", "She was [[17||seventeen]]."),
     ("To zdjęcie z matką zrobiono osiem dni przed ślubem.", "This photo with her mother was taken eight days before the wedding."),
  ], shots=[("t12", [0], "in"), ("t11", [1], "out"), ("t10", [2, 3, 4], "in")]),
  dict(id="c3", n=3, name=("Młoda dorosła", "The young adult"), pairs=[
-    ("W maju [[1948||tysiąc dziewięćset czterdziestego ósmego]] pozowała z córką [[Lindą Susan||Lindą Susan]].", "In May [[1948||nineteen forty-eight]] she posed with her daughter Linda Susan."),
+    ("W maju [[1948||tysiąc dziewięćset czterdziestego ósmego]] pozowała z córką [[Lindą Susan||Lindą Suzan]].", "In May [[1948||nineteen forty-eight]] she posed with her daughter Linda Susan."),
     ("Ostatni film fabularny nakręciła w [[1949||tysiąc dziewięćset czterdziestym dziewiątym]] roku.", "She made her last feature film in [[1949||nineteen forty-nine]]."),
     ("[[16 grudnia 1950||Szesnastego grudnia tysiąc dziewięćset pięćdziesiątego roku]] ogłosiła odejście z kina.", "On [[16 December 1950||the sixteenth of December, nineteen fifty]] she announced her retirement from films."),
     ("Miała [[22 lata||dwadzieścia dwa lata]].", "She was [[22||twenty-two]]."),
     ("Tego samego dnia wyszła za [[Charlesa Blacka||Czarlsa Bleka]].", "The same day she married Charles Black."),
-    ("W [[1965||tysiąc dziewięćset sześćdziesiątym piątym]] roku wylądowała na lotnisku Schiphol w Holandii.", "In [[1965||nineteen sixty-five]] she landed at Schiphol airport in the Netherlands."),
+    ("W [[1965||tysiąc dziewięćset sześćdziesiątym piątym]] roku wylądowała na lotnisku [[Schiphol||Skipol]] w Holandii.", "In [[1965||nineteen sixty-five]] she landed at [[Schiphol||Skiphol]] airport in the Netherlands."),
     ("W [[1967||tysiąc dziewięćset sześćdziesiątym siódmym]] roku kandydowała do Kongresu.", "In [[1967||nineteen sixty-seven]] she ran for Congress."),
-    ("Przegrała z [[Pete McCloskeyem||Pitem Makloskim]].", "She lost to Pete McCloskey."),
+    ("Przegrała te wybory.", "She lost the race to Pete McCloskey."),
  ], shots=[("t15", [0], "in"), ("t17", [1, 2, 3, 4], "out"), ("t20", [5], "in"), ("t19", [6, 7], "out")]),
  dict(id="c4", n=4, name=("Urzędniczka", "The public servant"), pairs=[
     ("W [[1972||tysiąc dziewięćset siedemdziesiątym drugim]] roku wykryto u niej raka piersi.", "In [[1972||nineteen seventy-two]] she was diagnosed with breast cancer."),
