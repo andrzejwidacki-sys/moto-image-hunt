@@ -66,7 +66,7 @@ CH = [
  dict(id="c2", n=2, name=("Nastolatka", "The teenager"), pairs=[
     ("W [[1942||tysiąc dziewięćset czterdziestym drugim]] roku wystąpiła w filmie [[Miss Annie Rooney||Mis Eni Runi]].", "In [[1942||nineteen forty-two]] she starred in Miss Annie Rooney."),
     ("W [[1945||tysiąc dziewięćset czterdziestym piątym]] wystąpiła w filmie [[Kiss and Tell||Kis end Tel]].", "In [[1945||nineteen forty-five]] she appeared in Kiss and Tell."),
-    ("[[19 września 1945||Dziewiętnastego września tysiąc dziewięćset czterdziestego piątego]] jej mężem został [[John Agar||Dżon Ejgar]].", "On [[19 September 1945||the nineteenth of September, nineteen forty-five]] she married John Agar."),
+    ("[[19 września 1945||Dziewiętnastego września tysiąc dziewięćset czterdziestego piątego]] jej mężem został [[John Agar||Dżon Agar]].", "On [[19 September 1945||the nineteenth of September, nineteen forty-five]] she married John Agar."),
     ("Miała [[17 lat||siedemnaście lat]].", "She was [[17||seventeen]]."),
     ("To zdjęcie z matką zrobiono osiem dni przed ślubem.", "This photo with her mother was taken eight days before the wedding."),
  ], shots=[("t12", [0], "in"), ("t11", [1], "out"), ("t10", [2], "in"), ("t10#2", [3, 4], "tin")]),
@@ -77,8 +77,8 @@ CH = [
     ("Miała [[22 lata||dwadzieścia dwa lata]].", "She was [[22||twenty-two]]."),
     ("Tego samego dnia jej mężem został [[Charles Black||Czarls Blek]].", "The same day she married Charles Black."),
     ("W [[1965||tysiąc dziewięćset sześćdziesiątym piątym]] roku wylądowała na lotnisku [[Schiphol||Skipol]] w Holandii.", "In [[1965||nineteen sixty-five]] she landed at Amsterdam airport in the Netherlands."),
-    ("W [[1967||tysiąc dziewięćset sześćdziesiątym siódmym]] roku kandydowała do Kongresu.", "In [[1967||nineteen sixty-seven]] she ran for Congress."),
-    ("Wybory przegrała.", "She lost the race to Pete McCloskey."),
+    ("W [[1967||tysiąc dziewięćset sześćdziesiątym siódmym]] roku kandydowała do amerykańskiego Kongresu.", "In [[1967||nineteen sixty-seven]] she ran for Congress."),
+    ("Nie wygrała.", "She lost the race to Pete McCloskey."),
  ], shots=[("t15", [0], "in"), ("t17", [1], "out"), ("t17#2", [2, 3], "tin"), ("t17#3", [4], "tout"), ("t20", [5], "in"), ("t19", [6, 7], "out")]),
  dict(id="c4", n=4, name=("Urzędniczka", "The public servant"), pairs=[
     ("W [[1972||tysiąc dziewięćset siedemdziesiątym drugim]] roku wykryto u niej nowotwór piersi.", "In [[1972||nineteen seventy-two]] she was diagnosed with breast cancer."),
@@ -94,7 +94,7 @@ CH = [
     ("Urząd pełniła do lipca [[1992||tysiąc dziewięćset dziewięćdziesiątego drugiego]] roku.", "She held the post until July [[1992||nineteen ninety-two]]."),
     ("Tak wyglądała w październiku [[1990||tysiąc dziewięćset dziewięćdziesiątego]] roku.", "This is how she looked in October [[1990||nineteen ninety]]."),
     ("Miała wtedy [[62 lata||sześćdziesiąt dwa lata]].", "She was [[62||sixty-two]] then."),
-    ("Zmarła [[10 lutego 2014||dziesiątego lutego dwa tysiące czternastego roku]] w [[Woodside||Łudsajt]] w Kalifornii.", "She died on [[10 February 2014||the tenth of February, twenty fourteen]] in Woodside, California."),
+    ("Zmarła [[10 lutego 2014||dziesiątego lutego dwa tysiące czternastego roku]] w Kalifornii.", "She died on [[10 February 2014||the tenth of February, twenty fourteen]] in Woodside, California."),
     ("Miała [[85 lat||osiemdziesiąt pięć lat]].", "She was [[85||eighty-five]]."),
  ], shots=[("t28", [0, 1], "in"), ("t29", [2], "out"), ("t30", [3, 4], "in"), ("t28#2", [5, 6], "tout")]),
 ]
