@@ -78,7 +78,7 @@ CH = [
     ("Tego samego dnia jej mężem został [[Charles Black||Czarls Blek]].", "The same day she married Charles Black."),
     ("W [[1965||tysiąc dziewięćset sześćdziesiątym piątym]] roku wylądowała na lotnisku [[Schiphol||Skipol]] w Holandii.", "In [[1965||nineteen sixty-five]] she landed at Amsterdam airport in the Netherlands."),
     ("W [[1967||tysiąc dziewięćset sześćdziesiątym siódmym]] roku kandydowała do amerykańskiego Kongresu.", "In [[1967||nineteen sixty-seven]] she ran for Congress."),
-    ("Nie wygrała.", "She lost the race to Pete McCloskey."),
+    ("Przegrała.", "She lost the race to Pete McCloskey."),
  ], shots=[("t15", [0], "in"), ("t17", [1], "out"), ("t17#2", [2, 3], "tin"), ("t17#3", [4], "tout"), ("t20", [5], "in"), ("t19", [6, 7], "out")]),
  dict(id="c4", n=4, name=("Urzędniczka", "The public servant"), pairs=[
     ("W [[1972||tysiąc dziewięćset siedemdziesiątym drugim]] roku wykryto u niej nowotwór piersi.", "In [[1972||nineteen seventy-two]] she was diagnosed with breast cancer."),
