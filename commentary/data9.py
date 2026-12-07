@@ -87,7 +87,7 @@ CH = [
     ("W [[1977||tysiąc dziewięćset siedemdziesiątym siódmym]] roku obchodziła srebrny jubileusz.", "In [[1977||nineteen seventy-seven]] she celebrated her Silver Jubilee."),
     ("W czerwcu [[1982||tysiąc dziewięćset osiemdziesiątego drugiego]] roku jeździła konno z prezydentem Reaganem w parku królewskiego zamku.", "In June [[1982||nineteen eighty-two]] she rode horses with President Reagan in the grounds of Windsor Castle."),
     ("W marcu [[1983||tysiąc dziewięćset osiemdziesiątego trzeciego]] roku Reagan słuchał jej przemówienia na przyjęciu na jej cześć.", "In March [[1983||nineteen eighty-three]] Reagan listened to her speech at a dinner in her honor."),
-    ("W maju [[1991||tysiąc dziewięćset dziewięćdziesiątego pierwszego]] roku jako pierwszy brytyjski monarcha przemawiała przed Kongresem Stanów Zjednoczonych.", "In May [[1991||nineteen ninety-one]] she became the first British monarch to address the United States Congress."),
+    ("W maju [[1991||tysiąc dziewięćset dziewięćdziesiątego pierwszego]] roku jako pierwsza brytyjska władczyni przemawiała przed Kongresem Stanów Zjednoczonych.", "In May [[1991||nineteen ninety-one]] she became the first British monarch to address the United States Congress."),
     ("Miała [[65 lat||sześćdziesiąt pięć lat]].", "She was [[65||sixty-five]]."),
  ], shots=[("q19", [0, 1], "in"), ("q19#2", [2], "tin"), ("q37", [3], "out"), ("q34", [4], "in"), ("q32", [5, 6], "out")]),
  dict(id="c5", n=5, name=("Starość", "Old age"), pairs=[
