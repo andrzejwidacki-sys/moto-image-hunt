@@ -44,7 +44,7 @@ HOOK = [
     ("Ta kobieta w mundurze to ta sama osoba.", "This woman in uniform is the same person."),
     ("Ta starsza pani w zielonym kapeluszu też.", "So is this elderly woman in the green hat."),
     ("Dzieli je ponad osiemdziesiąt lat.", "More than eighty years separate them."),
-    ("Oto pięć twarzy [[Elżbiety||Elżbiety]] Drugiej.", "Here are the five faces of Elizabeth II."),
+    ("Oto pięć twarzy [[Elżbiety||Elżbiety]] Drugiej.", "Here are the five faces of Elizabeth [[II||the Second]]."),
 ]
 HOOK_SHOTS = [("q02", [0], "in"), ("q09", [1], "in"), ("q24", [2], "in"), ("q02#2", [3], "tin"), ("q28", [4], "out")]
 
@@ -60,11 +60,11 @@ CH = [
     ("Miała wtedy [[10 lat||dziesięć lat]].", "She was [[10||ten]] then."),
  ], shots=[("q02", [0], "in"), ("q02#2", [1], "tin"), ("q00", [2], "in"), ("q03", [3], "out"), ("q05", [4], "in"), ("q05#2", [5], "tin"), ("q06", [6, 7], "out")]),
  dict(id="c2", n=2, name=("Młodość", "Youth"), pairs=[
-    ("W maju [[1944||tysiąc dziewięćset czterdziestego czwartego]] roku oglądała skoki spadochroniarzy.", "In May [[1944||nineteen forty-four]] she watched paratroopers jump during a visit to airborne forces."),
+    ("W maju [[1944||tysiąc dziewięćset czterdziestego czwartego]] roku oglądała pokaz skoków spadochronowych.", "In May [[1944||nineteen forty-four]] she watched paratroopers jump during a visit to airborne forces."),
     ("Miała [[18 lat||osiemnaście lat]].", "She was [[18||eighteen]]."),
     ("W lutym [[1945||tysiąc dziewięćset czterdziestego piątego]] roku została honorowym oficerem armii.", "In February [[1945||nineteen forty-five]] she became an honorary army officer."),
     ("Szkoliła się na kierowcę i mechanika.", "She trained as a driver and mechanic."),
-    ("[[20 listopada 1947||Dwudziestego listopada tysiąc dziewięćset czterdziestego siódmego roku]] wyszła za mąż za księcia Filipa.", "On [[20 November 1947||the twentieth of November, nineteen forty-seven]] she married Prince Philip."),
+    ("[[20 listopada 1947||Dwudziestego listopada tysiąc dziewięćset czterdziestego siódmego roku]] poślubiła księcia Filipa.", "On [[20 November 1947||the twentieth of November, nineteen forty-seven]] she married Prince Philip."),
     ("Miała [[21 lat||dwadzieścia jeden lat]].", "She was [[21||twenty-one]]."),
     ("[[14 listopada 1948||Czternastego listopada tysiąc dziewięćset czterdziestego ósmego roku]] urodził się jej syn Karol.", "On [[14 November 1948||the fourteenth of November, nineteen forty-eight]] her son Charles was born."),
     ("To zdjęcie powstało pięć dni później.", "This photo was taken five days later."),
@@ -85,7 +85,7 @@ CH = [
     ("W lipcu [[1976||tysiąc dziewięćset siedemdziesiątego szóstego]] roku prezydent Ford śmiał się z jej przemówienia.", "In July [[1976||nineteen seventy-six]] President Ford laughed at her speech."),
     ("Miała [[50 lat||pięćdziesiąt lat]].", "She was [[50||fifty]]."),
     ("W [[1977||tysiąc dziewięćset siedemdziesiątym siódmym]] roku obchodziła srebrny jubileusz.", "In [[1977||nineteen seventy-seven]] she celebrated her Silver Jubilee."),
-    ("W czerwcu [[1982||tysiąc dziewięćset osiemdziesiątego drugiego]] roku jeździła konno z prezydentem Reaganem w Windsorze.", "In June [[1982||nineteen eighty-two]] she rode horses with President Reagan at Windsor."),
+    ("W czerwcu [[1982||tysiąc dziewięćset osiemdziesiątego drugiego]] roku jeździła konno z prezydentem Reaganem w [[Windsorze||Windzorze]].", "In June [[1982||nineteen eighty-two]] she rode horses with President Reagan at Windsor."),
     ("W marcu [[1983||tysiąc dziewięćset osiemdziesiątego trzeciego]] roku Reagan słuchał jej przemówienia na przyjęciu na jej cześć.", "In March [[1983||nineteen eighty-three]] Reagan listened to her speech at a dinner in her honor."),
     ("W maju [[1991||tysiąc dziewięćset dziewięćdziesiątego pierwszego]] roku jako pierwszy brytyjski monarcha przemawiała przed Kongresem Stanów Zjednoczonych.", "In May [[1991||nineteen ninety-one]] she became the first British monarch to address the United States Congress."),
     ("Miała [[65 lat||sześćdziesiąt pięć lat]].", "She was [[65||sixty-five]]."),
@@ -96,7 +96,7 @@ CH = [
     ("W [[2015||dwa tysiące piętnastym]] roku pobiła rekord długości panowania królowej Wiktorii.", "In [[2015||twenty fifteen]] she broke Queen Victoria's record for the longest reign."),
     ("Miała [[89 lat||osiemdziesiąt dziewięć lat]].", "She was [[89||eighty-nine]]."),
     ("W kwietniu [[2021||dwa tysiące dwudziestego pierwszego]] roku zmarł jej mąż, książę Filip.", "In April [[2021||twenty twenty-one]] her husband, Prince Philip, died."),
-    ("W czerwcu tego roku przyjęła prezydenta Bidena w zamku Windsor.", "In June that year she received President Biden at Windsor Castle."),
+    ("W czerwcu tego roku przyjęła prezydenta Bidena w zamku [[Windsor||Windzor]].", "In June that year she received President Biden at Windsor Castle."),
     ("W październiku otworzyła nową kadencję szkockiego parlamentu.", "In October she attended the opening of a new session of the Scottish Parliament."),
     ("Miała [[95 lat||dziewięćdziesiąt pięć lat]].", "She was [[95||ninety-five]]."),
     ("[[8 września 2022||Ósmego września dwa tysiące dwudziestego drugiego roku]] zmarła w zamku Balmoral.", "On [[8 September 2022||the eighth of September, twenty twenty-two]] she died at Balmoral Castle."),
@@ -108,7 +108,7 @@ OUTRO = [
     ("Od niemowlęcia w łóżeczku do królowej, która panowała siedemdziesiąt lat.", "From a baby in a cot to a queen who reigned for seventy years."),
     ("Która z tych twarzy jest dla ciebie prawdziwą Elżbietą?", "Which of these faces is the real Elizabeth to you?"),
 ]
-OUTRO_SHOTS = [("q02", [0], "tout"), ("q29#3", [1], "tin")]
+OUTRO_SHOTS = [("q02", [0], "tout"), ("q26#2", [1], "tin")]
 LANGS = ("pl", "en")
 
 SOURCES = ["Britannica: Elizabeth II (britannica.com/biography/Elizabeth-II)", "New World Encyclopedia: Elizabeth II of the United Kingdom (newworldencyclopedia.org/entry/Elizabeth_II_of_the_United_Kingdom)",
