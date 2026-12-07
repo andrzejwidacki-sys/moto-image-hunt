@@ -27,24 +27,41 @@ NAMES = {"t01": "Harry Warnecke / Lee Jennings Elkins", "t30": "David S. Nolan, 
          "t17": "autor nieznany / unknown", "t04": "20th Century Fox (press photo)", "t09": "Los Angeles Times", "t07": "autor nieznany / unknown",
          "t12": "United Artists (press photo)", "t11": "autor niepodany / not credited", "t10": "Los Angeles Times", "t15": "Modern Screen",
          "t20": "Joost Evers / Anefo", "t19": "Don Cormier, Los Angeles Times", "t23": "U.S. Department of State", "t24": "autor nieznany / unknown",
-         "t25": "White House Photographic Office", "t29": "David S. Nolan, U.S. Air Force"}
+         "t25": "White House Photographic Office", "t08": "USMC Archives", "t05": "Federal Bureau of Investigation", "t29": "David S. Nolan, U.S. Air Force"}
 b.ARTIST.clear(); b.ARTIST.update(NAMES); b.ARTIST_NOTE.clear()
 b.LIC_URL["Public domain"] = ""
 
-BASE_MOVES = {}   # nadpisania per zdjęcie po podglądzie klatek
+# ruch kamery: tryby in/out (szeroko), tin/tout (zbliżenie na twarz; punkt w układzie zdjęcia, zoom start→koniec), klucze z '#' = wariant tego samego zdjęcia
+WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
+TIGHT = {   # klucz: (px, py, z0, z1) — px,py względem zdjęcia
+    "t01": (0.47, 0.37, 2.0, 2.25), "t03#2": (0.66, 0.38, 2.1, 2.4), "t09": (0.40, 0.55, 2.0, 2.3), "t07#2": (0.40, 0.33, 2.1, 2.4),
+    "t10#2": (0.45, 0.45, 2.0, 2.2), "t17#2": (0.50, 0.30, 2.1, 2.4), "t17#3": (0.50, 0.62, 1.7, 1.9), "t23#2": (0.50, 0.30, 2.0, 2.3),
+    "t25": (0.56, 0.46, 1.5, 1.7), "t28#2": (0.50, 0.26, 2.0, 2.3),
+}
 
 
-class AutoMoves(dict):
-    def __missing__(self, key):
-        pid = key.rstrip("~")
-        m0, m1 = BASE_MOVES.get(pid, ((0.50, 0.50, 1.00), (0.53, 0.50, 1.10)))
-        if key.endswith("~"):
-            m0, m1 = m1, m0
-        self[key] = (m0, m1)
-        return self[key]
+def conv(pid, px, py):
+    """współrzędne względem zdjęcia -> względem przygotowanego pliku (kompozyt 16:9 dla zdjęć o proporcji <1.3)."""
+    sw, sh = Image.open(SP / "phsrc" / f"{d.base(pid)}.jpg").size
+    if sw / sh >= 1.3:
+        return px, py
+    fh = 2000; fw = int(sw * fh / sh)
+    if fw > 3720:
+        fw = 3720; fh = int(sh * 3720 / sw)
+    return ((3840 - fw) / 2 + px * fw) / 3840, ((2160 - fh) / 2 + py * fh) / 2160
 
 
-b.MOVES = AutoMoves()
+def move_for(pid, mode):
+    if mode in ("tin", "tout"):
+        px, py, z0, z1 = TIGHT[pid]
+        cx, cy = conv(pid, px, py)
+        m0, m1 = (cx, cy, z0), (cx, min(cy + 0.012, 0.98), z1)
+    else:
+        m0, m1 = WIDE.get(pid, ((0.50, 0.50, 1.00), (0.53, 0.50, 1.10)))
+        sw, sh = Image.open(SP / "phsrc" / f"{d.base(pid)}.jpg").size
+        if sw / sh >= 1.3:      # szeroki kadr: przesuw w bok
+            m0, m1 = (0.38, 0.5, 1.00), (0.62, 0.5, 1.10)
+    return (m1, m0) if mode in ("out", "tout") else (m0, m1)
 
 
 def li_of(lang):
@@ -96,7 +113,7 @@ def render_photos8(args):
     if b.valid(out, frames):
         return str(out), frames
     ch = spec.get("ch")
-    shots = [(pid, idx, ov, Image.open(PH / f"{pid}.jpg").convert("RGB")) for pid, idx, ov in spec["shots"]]
+    shots = [(pid, idx, ov, Image.open(PH / f"{d.base(pid)}.jpg").convert("RGB")) for pid, idx, ov in spec["shots"]]
     bounds = [0.0]
     for k in range(1, len(shots)):
         a = shots[k - 1][1][-1]; c = shots[k][1][0]
@@ -106,7 +123,7 @@ def render_photos8(args):
     caps = v2.caption_boxes(spec["pairs"], lang)
     chip = v2.chip_box(chap_chip(ch, lang)) if ch else None
     dchip = [v2.chip_box(d.chip_text(pid, lang)) for pid, _, _, _ in shots]
-    tags = {pid: v2.credit_tag2(pid, lang) for pid, _, _, _ in shots}
+    tags = {pid: v2.credit_tag2(d.base(pid), lang) for pid, _, _, _ in shots}
     pipe, tmp = b.ffmpeg_pipe(out)
     ydate = 124 if ch else 36
     for fr in range(frames):
@@ -123,7 +140,7 @@ def render_photos8(args):
                 a = 1 - b.smooth((t - (bounds[k + 1] - XF)) / (2 * XF))
             else:
                 a = 1.0
-            mvk = b.MOVES[pid if ov == "in" else pid + "~"]
+            mvk = move_for(pid, ov)
             p = (t - lo) / (hi - lo)
             acc += b.photo_frame(im, mvk, p).astype(np.float32) * a
             wsum += a
@@ -156,8 +173,8 @@ def used_photos():
     seen = []
     for key, pairs, shots in d.blocks():
         for pid, _, _ in shots:
-            if pid not in seen:
-                seen.append(pid)
+            if d.base(pid) not in seen:
+                seen.append(d.base(pid))
     return seen
 
 

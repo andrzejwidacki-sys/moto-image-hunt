@@ -12,7 +12,7 @@ def main():
         cov = sorted(i for _, idx, _ in shots for i in idx)
         assert cov == list(range(len(pairs))), (key, "shots", cov)
         for _, idx, _ in shots: assert idx == list(range(idx[0], idx[-1] + 1)), (key, idx)
-        for pid, _, _ in shots: assert pid in d.AGE, pid
+        for pid, _, _ in shots: assert d.base(pid) in d.AGE, pid
         T["v8" + key] = T.get("v8" + key, {})
         for l, li in LI.items():
             sp = " ".join(d.spoken(p[li]) for p in pairs)

@@ -18,8 +18,8 @@ def used_ids():
     ids = []
     for key, pairs, shots in d.blocks():
         for pid, _, _ in shots:
-            if pid not in ids:
-                ids.append(pid)
+            if d.base(pid) not in ids:
+                ids.append(d.base(pid))
     return ids
 
 
