@@ -75,12 +75,16 @@ def narr(lang, key, n):
     return [b.to48(s_, sr) for s_ in b.split_by_silence(x, sr, n)]
 
 
+def name8(pid, lang):
+    a = b.artist(pid, lang)
+    if " / unknown" in a or " / not credited" in a:
+        a = a.split(" / ")[0] if lang == "pl" else a.split(" / ")[-1]
+    return a
+
+
 def credit_tag8(pid, lang):
     w = {"pl": "Foto", "en": "Photo"}[lang]
-    a = b.artist(pid, lang)
-    if "/ unknown" in a or "/ not credited" in a:
-        a = a.split(" / ")[0] if lang == "pl" else a.split(" / ")[-1]
-    return f"{w}: {a} · {b.lic_of(pid)}"
+    return f"{w}: {name8(pid, lang)} · {b.lic_of(pid)}"
 
 
 b.credit_tag = credit_tag8
@@ -180,7 +184,7 @@ def used_photos():
 
 def credit_rows(lang):
     m = b.manifest()
-    return [f"{b.artist(p, lang).split(' / ')[0] if lang == 'pl' else b.artist(p, lang).split(' / ')[-1]} ({m[p]['license']}) — {d.chip_text(p, lang).split(' · ')[0]}" for p in used_photos()]
+    return [f"{name8(p, lang)} ({m[p]['license']}) — {d.chip_text(p, lang).split(' · ')[0]}" for p in used_photos()]
 
 
 def render_credits8(args):
