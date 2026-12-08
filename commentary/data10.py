@@ -55,7 +55,7 @@ CH = [
     ("Chłopiec nie mógł zrozumieć, co porusza igłę.", "The boy could not understand what moved the needle."),
     ("Później pisał, że zrobiło to na nim głębokie i trwałe wrażenie.", "Later he wrote that it made a deep and lasting impression on him."),
     ("Obok niego stoi jego młodsza siostra Maja.", "Next to him stands his younger sister, Maja."),
-    ("W wieku dwunastu lat uczył się geometrii [[Euklidesa||Ewklidesa]] z małego podręcznika.", "At twelve he learned Euclid's geometry from a small book."),
+    ("W wieku dwunastu lat uczył się geometrii z małego podręcznika.", "At twelve he learned Euclid's geometry from a small book."),
     ("Później nazwał go swoim świętym podręcznikiem geometrii.", "Later he called it his sacred little book of geometry."),
  ], shots=[("e00", [0], "in"), ("e00#2", [1], "tin"), ("e01", [2], "in"), ("e01#2", [3, 4], "tin"), ("e02", [5], "in"), ("e02#2", [6], "tin"), ("e02#3", [7], "out")]),
  dict(id="c2", n=2, name=("Młodość", "Youth"), pairs=[
