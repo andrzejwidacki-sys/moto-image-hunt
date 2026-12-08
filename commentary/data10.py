@@ -125,8 +125,8 @@ MUSIC = {"title": "Sunflower Slow Drag (Scott Joplin & Scott Hayden), wykonanie 
 FACT_SRC = "Britannica (britannica.com/EBchecked/topic/181349), New World Encyclopedia (newworldencyclopedia.org/entry/Albert_Einstein), MacTutor (mathshistory.st-andrews.ac.uk/Biographies/Einstein/)"
 TITLE = ("Albert Einstein: pięć twarzy jednego życia", "Albert Einstein: five faces of one life")
 H1 = ("Pięć twarzy Alberta Einsteina", "Five faces of Albert Einstein")
-HEAD = ("Albert Einstein jako dziecko oraz w wieku szesnastu, dwudziestu pięciu, czterdziestu dwóch i sześćdziesięciu ośmiu lat: pięć etapów jednego życia na zdjęciach z Wikimedia Commons (CC0, domena publiczna). Każde zdjęcie ma datę i wiek.",
-        "Albert Einstein as a child and at sixteen, twenty-five, forty-two and sixty-eight: five stages of one life, told with photos from Wikimedia Commons (CC0, public domain). Each photo shows its date and his age.")
+HEAD = ("Albert Einstein jako dziecko oraz w wieku ok. 16, 25, 42 i 68 lat: pięć etapów jednego życia na zdjęciach z Wikimedia Commons (CC0, domena publiczna). Każde zdjęcie ma datę i wiek.",
+        "Albert Einstein as a child and at about 16, 25, 42 and 68: five stages of one life, told with photos from Wikimedia Commons (CC0, public domain). Each photo shows its date and his age.")
 CHECKED = "8.12.2026"
 OUTNAME = "albert_einstein"
 
