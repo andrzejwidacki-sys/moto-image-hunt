@@ -61,7 +61,7 @@ CH = [
     ("Zadebiutował na pierwszym miejscu listy [[Billboard 200||Bilbord dwieście]].", "It opened at number one on the [[Billboard 200||Billboard two hundred]] chart."),
     ("W [[2010||dwa tysiące dziesiątym]] roku dostał nagrodę Grammy dla albumu roku.", "In [[2010||twenty ten]] it won the Grammy for album of the year."),
     ("Autorka miała wtedy dwadzieścia lat.", "Its author was twenty at the time."),
-    ("Te zdjęcia pochodzą z kwietnia, z gali nagród muzyki country.", "These photos are from April, from a country music awards gala."),
+    ("Te zdjęcia pochodzą z kwietnia, z gali nagród muzyki [[country||kantri]].", "These photos are from April, from a country music awards gala."),
     ("Udziela tu wywiadu na czerwonym dywanie.", "Here she gives an interview on the red carpet."),
     ("Dwa tygodnie później była na gali magazynu „[[Time||Tajm]]”.", "Two weeks later she was at a gala of Time magazine."),
     ("Autorem tego portretu jest David [[Shankbone||Szenkbołn]].", "The author of this portrait is David Shankbone."),
