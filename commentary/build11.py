@@ -95,10 +95,10 @@ def spec_out(spec, lang):
 
 
 def plan(lang):
-    P = [dict(id="hook", kind="photos", key="v10h", pairs=d.HOOK, shots=d.HOOK_SHOTS, tail=0.10)]
+    P = [dict(id="hook", kind="photos", key="v11h", pairs=d.HOOK, shots=d.HOOK_SHOTS, tail=0.10)]
     for ch in d.CH:
-        P.append(dict(id=ch["id"], kind="photos", key="v10" + ch["id"], pairs=ch["pairs"], shots=ch["shots"], ch=ch, tail=0.35))
-    P.append(dict(id="outro", kind="photos", key="v10o", pairs=d.OUTRO, shots=d.OUTRO_SHOTS, tail=0.9))
+        P.append(dict(id=ch["id"], kind="photos", key="v11" + ch["id"], pairs=ch["pairs"], shots=ch["shots"], ch=ch, tail=0.35))
+    P.append(dict(id="outro", kind="photos", key="v11o", pairs=d.OUTRO, shots=d.OUTRO_SHOTS, tail=0.9))
     P.append(dict(id="credits", kind="credits"))
     return P
 
