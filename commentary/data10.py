@@ -127,6 +127,13 @@ TITLE = ("Albert Einstein: pięć twarzy jednego życia", "Albert Einstein: five
 H1 = ("Pięć twarzy Alberta Einsteina", "Five faces of Albert Einstein")
 HEAD = ("Albert Einstein jako dziecko oraz w wieku ok. 16, 25, 42 i 68 lat: pięć etapów jednego życia na zdjęciach z Wikimedia Commons (CC0, domena publiczna). Każde zdjęcie ma datę i wiek.",
         "Albert Einstein as a child and at about 16, 25, 42 and 68: five stages of one life, told with photos from Wikimedia Commons (CC0, public domain). Each photo shows its date and his age.")
+import os as _os
+_V = {"1": (("Albert Einstein: od kompasu do Princeton", "From Compass to Princeton: Einstein's Life in Photos"),
+            ("Od kompasu do Princeton", "From Compass to Princeton")),
+      "2": (("Jak wyglądał Einstein, zanim został Einsteinem", "What Einstein Looked Like Before He Became Einstein"),
+            ("Jak wyglądał Einstein, zanim został Einsteinem", "What Einstein Looked Like Before He Became Einstein"))}
+if _os.environ.get("TITLEVAR") in _V:
+    TITLE, H1 = _V[_os.environ["TITLEVAR"]]
 CHECKED = "8.12.2026"
 OUTNAME = "albert_einstein"
 
