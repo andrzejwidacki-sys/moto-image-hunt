@@ -182,7 +182,8 @@ def used_photos():
 
 def credit_rows(lang):
     m = b.manifest()
-    return [f"{name8(p, lang)} ({m[p]['license']}) — {d.chip_text(p, lang).split(' · ')[0]}" for p in used_photos()]
+    rows = [f"{name8(p, lang)} ({m[p]['license']}) — {d.chip_text(p, lang).split(' · ')[0]}" for p in used_photos()]
+    return list(dict.fromkeys(rows))
 
 
 def render_credits8(args):
@@ -336,7 +337,7 @@ def cmd_master(lang):
            f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true:print_format=summary,alimiter=limit=0.75:level=disabled")
     mast = sf / "mix_master.wav"
     b.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", flt, "-ar", str(SR), "-c:a", "pcm_s16le", str(mast)])
-    out = sf / f"albert_einstein_{lang}.mp4"
+    out = sf / f"taylor_swift_{lang}.mp4"
     tmp = str(out) + ".tmp.mp4"
     b.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", str(sf / "video_silent.mp4"), "-i", str(mast), "-map", "0:v", "-map", "1:a",
           "-c:v", "copy", "-af", "volume=-0.7dB", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-f", "mp4", tmp])
