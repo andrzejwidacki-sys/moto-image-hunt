@@ -49,7 +49,7 @@ CH = [
     ("Miała siedemnaście lat i śpiewała w siedzibie Yahoo w Kalifornii.", "She was seventeen and sang at the Yahoo headquarters in California."),
     ("Urodziła się [[13 grudnia 1989||trzynastego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku]] w [[West Reading||Łest Rydyng]] w Pensylwanii.", "She was born on [[13 December 1989||the thirteenth of December, nineteen eighty-nine]] in West Reading, Pennsylvania."),
     ("Gdy miała trzynaście lat, rodzice sprzedali farmę i przenieśli się do stanu Tennessee.", "When she was thirteen, her parents sold their farm and moved to Tennessee."),
-    ("W [[2004||dwa tysiące czwartym]] roku, mając czternaście lat, podpisała umowę z wydawcą [[Sony/ATV||Soni Ej Ti Wi]] jako autorka piosenek.", "In [[2004||two thousand four]], at fourteen, she signed with the publisher Sony/ATV as a songwriter."),
+    ("W [[2004||dwa tysiące czwartym]] roku, mając czternaście lat, podpisała umowę z wydawcą [[Sony/ATV||Soni Ej Ti Wi]] jako autorka piosenek.", "In [[2004||two thousand four]], at fourteen, she signed with the publisher [[Sony/ATV||Sony A T V]] as a songwriter."),
     ("Debiutancki album wydała w [[2006||dwa tysiące szóstym]] roku, mając szesnaście lat.", "She released her debut album in [[2006||two thousand six]], at sixteen."),
     ("Na tym zdjęciu trzyma oprawioną pamiątkę z własnym nazwiskiem.", "In this photo she holds a framed keepsake with her own name on it."),
     ("Towarzyszą jej ówczesny prezes Yahoo i jeden z założycieli firmy.", "She is joined by Yahoo's then-CEO and one of the company's founders."),
