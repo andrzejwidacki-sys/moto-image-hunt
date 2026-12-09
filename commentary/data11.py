@@ -54,7 +54,7 @@ CH = [
     ("Na tym zdjęciu trzyma oprawioną pamiątkę z własnym nazwiskiem.", "In this photo she holds a framed keepsake with her own name on it."),
     ("Towarzyszą jej ówczesny prezes Yahoo i jeden z założycieli firmy.", "She is joined by Yahoo's then-CEO and one of the company's founders."),
     ("Wszystkie te zdjęcia zrobiono [[16 maja||szesnastego maja]], jednego dnia.", "All of these photos were taken on [[16 May||the sixteenth of May]], on one day."),
- ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "tin"), ("s01", [4, 5], "in"), ("s01#2", [6], "tin"), ("s02", [7, 8], "in")]),
+ ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "tin"), ("s01", [4], "in"), ("s01#2", [5, 6], "tin"), ("s02", [7, 8], "in")]),
  dict(id="c2", n=2, name=("20 lat", "Age 20"), pairs=[
     ("Trzy lata później miała dwadzieścia lat.", "Three years later she was twenty."),
     ("Jej kolejny album, [[Fearless||Firles]], ukazał się w [[2008||dwa tysiące ósmym]] roku.", "Her next album, Fearless, came out in [[2008||two thousand eight]]."),
@@ -65,7 +65,7 @@ CH = [
     ("Udziela tu wywiadu na czerwonym dywanie.", "Here she gives an interview on the red carpet."),
     ("Dwa tygodnie później była na gali magazynu „[[Time||Tajm]]”.", "Two weeks later she was at a gala of Time magazine."),
     ("Autorem tego portretu jest David [[Shankbone||Szenkbołn]].", "The author of this portrait is David Shankbone."),
- ], shots=[("s03", [0, 1, 2], "in"), ("s03#2", [3, 4], "tin"), ("s04", [5, 6], "in"), ("s05", [7], "in"), ("s05#2", [8], "tin")]),
+ ], shots=[("s03", [0, 1, 2], "in"), ("s03#2", [3, 4], "tin"), ("s04", [5, 6], "in"), ("s05#2", [7, 8], "tin")]),
  dict(id="c3", n=3, name=("22–23 lata", "Ages 22–23"), pairs=[
     ("W październiku [[2012||dwa tysiące dwunastego]] roku miała dwadzieścia dwa lata.", "In October [[2012||twenty twelve]] she was twenty-two."),
     ("Wydała wtedy album [[Red||Red]].", "That was when she released the album Red."),
@@ -73,10 +73,11 @@ CH = [
     ("Promowała go w programie „[[Good Morning America||Gud Mornin Ameryka]]”.", "She promoted it on Good Morning America."),
     ("Podpisuje tu autografy fanom.", "Here she signs autographs for fans."),
     ("Dwa dni później stanęła przed studiem programu Davida [[Lettermana||Letermana]].", "Two days later she stood outside David Letterman's studio."),
+    ("Obok niej stoi policjant, a za nią czeka czarny samochód.", "A police officer stands beside her, and a black car waits behind her."),
     ("Rok później, w listopadzie, miała dwadzieścia trzy lata.", "A year later, in November, she was twenty-three."),
     ("Na tym zdjęciu stoi na scenie z prezenterką [[Fearne Cotton||Fjern Kotn]].", "In this photo she stands on stage with the presenter Fearne Cotton."),
     ("Obok nich stoją srebrne roboty.", "Silver robots stand beside them."),
- ], shots=[("s07", [0, 1, 2], "in"), ("s07#2", [3, 4], "tin"), ("s06", [5], "in"), ("s08", [6, 7], "in"), ("s09", [8], "in")]),
+ ], shots=[("s07", [0, 1, 2], "in"), ("s07#2", [3, 4], "tin"), ("s06", [5, 6], "in"), ("s09", [7, 8, 9], "in")]),
  dict(id="c4", n=4, name=("24–26 lat", "Ages 24–26"), pairs=[
     ("W [[2014||dwa tysiące czternastym]] roku miała dwadzieścia cztery lata.", "In [[2014||twenty fourteen]] she was twenty-four."),
     ("Wydała wtedy album [[1989||tysiąc dziewięćset osiemdziesiąty dziewiąty]], nazwany od roku jej urodzenia.", "That was when she released the album [[1989||nineteen eighty-nine]], named after the year of her birth."),
@@ -101,7 +102,7 @@ CH = [
     ("To zdjęcie pochodzi z czerwonego dywanu Złotych Globów.", "This photo is from the Golden Globes red carpet."),
     ("Miesiąc później, [[4 lutego||czwartego lutego]], odebrała Grammy za album [[Midnights||Midnajts]].", "A month later, on [[4 February||the fourth of February]], she collected the Grammy for the album Midnights."),
     ("Jako pierwsza w historii wygrała kategorię albumu roku po raz czwarty.", "She became the first ever to win album of the year four times."),
- ], shots=[("s12", [0, 1, 2], "in"), ("s14", [3, 4], "in"), ("s13", [5], "in"), ("s12#2", [6], "tin"), ("s15", [7, 8], "in"), ("s15#2", [9, 10], "tin")]),
+ ], shots=[("s12", [0, 1, 2], "in"), ("s14", [3, 4], "in"), ("s12#2", [5, 6], "tin"), ("s15", [7, 8], "in"), ("s15#2", [9, 10], "tin")]),
 ]
 OUTRO = [
     ("Od dziewczyny z gitarą w kalifornijskim biurze do artystki z czterema albumami roku.", "From a girl with a guitar in a California office to an artist with four albums of the year."),
