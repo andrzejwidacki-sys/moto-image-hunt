@@ -37,7 +37,7 @@ def chip_text(pid, lang):
 HOOK = [
     ("Ta dziewczyna z gitarą ma siedemnaście lat.", "This girl with a guitar is seventeen."),
     ("Ta dwudziestolatka ma już Grammy za album roku.", "This twenty-year-old already has a Grammy for album of the year."),
-    ("Ta trzydziestoczterolatka jako pierwsza w historii wygrała tę kategorię po raz czwarty.", "This thirty-four-year-old became the first ever to win that category four times."),
+    ("Ta kobieta ma trzydzieści cztery lata i jako pierwsza w historii wygrała tę kategorię po raz czwarty.", "This thirty-four-year-old became the first ever to win that category four times."),
     ("To wciąż ta sama [[Taylor Swift||Tejlor Swift]].", "It is still the same Taylor Swift."),
     ("Oto jej droga od siedemnastu do trzydziestu czterech lat.", "Here is her path from seventeen to thirty-four."),
 ]
@@ -46,13 +46,13 @@ HOOK_SHOTS = [("s00", [0], "in"), ("s05", [1], "in"), ("s15", [2], "in"), ("s00#
 CH = [
  dict(id="c1", n=1, name=("17 lat", "Age 17"), pairs=[
     ("Tak wyglądała w maju [[2007||dwa tysiące siódmego]] roku.", "This is how she looked in May [[2007||two thousand seven]]."),
-    ("Miała siedemnaście lat i śpiewała w siedzibie Yahoo w Kalifornii.", "She was seventeen and sang at the Yahoo headquarters in California."),
+    ("Miała siedemnaście lat i śpiewała w siedzibie [[Yahoo||Jahu]] w Kalifornii.", "She was seventeen and sang at the Yahoo headquarters in California."),
     ("Urodziła się [[13 grudnia 1989||trzynastego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku]] w [[West Reading||Łest Rydyng]] w Pensylwanii.", "She was born on [[13 December 1989||the thirteenth of December, nineteen eighty-nine]] in West Reading, Pennsylvania."),
     ("Gdy miała trzynaście lat, rodzice sprzedali farmę i przenieśli się do stanu Tennessee.", "When she was thirteen, her parents sold their farm and moved to Tennessee."),
     ("W [[2004||dwa tysiące czwartym]] roku, mając czternaście lat, podpisała umowę z wydawcą [[Sony/ATV||Soni Ej Ti Wi]] jako autorka piosenek.", "In [[2004||two thousand four]], at fourteen, she signed with the publisher [[Sony/ATV||Sony A T V]] as a songwriter."),
     ("Debiutancki album wydała w [[2006||dwa tysiące szóstym]] roku, mając szesnaście lat.", "She released her debut album in [[2006||two thousand six]], at sixteen."),
     ("Na tym zdjęciu trzyma oprawioną pamiątkę z własnym nazwiskiem.", "In this photo she holds a framed keepsake with her own name on it."),
-    ("Towarzyszą jej ówczesny prezes Yahoo i jeden z założycieli firmy.", "She is joined by Yahoo's then-CEO and one of the company's founders."),
+    ("Towarzyszą jej ówczesny prezes [[Yahoo||Jahu]] i jeden z założycieli firmy.", "She is joined by Yahoo's then-CEO and one of the company's founders."),
     ("Wszystkie te zdjęcia zrobiono [[16 maja||szesnastego maja]], jednego dnia.", "All of these photos were taken on [[16 May||the sixteenth of May]], on one day."),
  ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "tin"), ("s01", [4], "in"), ("s01#2", [5, 6], "tin"), ("s02", [7, 8], "in")]),
  dict(id="c2", n=2, name=("20 lat", "Age 20"), pairs=[
@@ -68,7 +68,7 @@ CH = [
  ], shots=[("s03", [0, 1, 2], "in"), ("s03#2", [3, 4], "tin"), ("s04", [5, 6], "in"), ("s05#2", [7, 8], "tin")]),
  dict(id="c3", n=3, name=("22–23 lata", "Ages 22–23"), pairs=[
     ("W październiku [[2012||dwa tysiące dwunastego]] roku miała dwadzieścia dwa lata.", "In October [[2012||twenty twelve]] she was twenty-two."),
-    ("Wydała wtedy album [[Red||Red]].", "That was when she released the album Red."),
+    ("Wtedy wyszedł jej album [[Red||Red]].", "That was when she released the album Red."),
     ("W pierwszym tygodniu sprzedano go w Stanach w milionie dwustu tysiącach egzemplarzy.", "In its first week in the United States it sold one point two million copies."),
     ("Promowała go w programie „[[Good Morning America||Gud Mornin Ameryka]]”.", "She promoted it on Good Morning America."),
     ("Podpisuje tu autografy fanom.", "Here she signs autographs for fans."),
@@ -80,8 +80,8 @@ CH = [
  ], shots=[("s07", [0, 1, 2], "in"), ("s07#2", [3, 4], "tin"), ("s06", [5, 6], "in"), ("s09", [7, 8, 9], "in")]),
  dict(id="c4", n=4, name=("24–26 lat", "Ages 24–26"), pairs=[
     ("W [[2014||dwa tysiące czternastym]] roku miała dwadzieścia cztery lata.", "In [[2014||twenty fourteen]] she was twenty-four."),
-    ("Wydała wtedy album [[1989||tysiąc dziewięćset osiemdziesiąty dziewiąty]], nazwany od roku jej urodzenia.", "That was when she released the album [[1989||nineteen eighty-nine]], named after the year of her birth."),
-    ("W sierpniu stanęła na scenie na nowojorskiej premierze filmu „[[The Giver||Dze Gywer]]”.", "In August she stood on stage at the New York premiere of the film The Giver."),
+    ("Wtedy wyszedł jej album [[1989||tysiąc dziewięćset osiemdziesiąty dziewiąty]], nazwany od roku jej urodzenia.", "That was when she released the album [[1989||nineteen eighty-nine]], named after the year of her birth."),
+    ("W sierpniu stanęła na scenie na nowojorskiej premierze filmu „[[The Giver||Dawca]]”.", "In August she stood on stage at the New York premiere of the film The Giver."),
     ("Zagrała w nim Rosemary, córkę tytułowego Dawcy.", "She played Rosemary, the daughter of the Giver."),
     ("Na zdjęciu stoi wśród obsady.", "In the photo she stands among the cast."),
     ("W [[2016||dwa tysiące szesnastym]] roku miała dwadzieścia sześć lat.", "In [[2016||twenty sixteen]] she was twenty-six."),
