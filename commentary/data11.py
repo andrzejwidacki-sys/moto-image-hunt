@@ -75,7 +75,7 @@ CH = [
     ("Dwa dni później stanęła przed studiem programu Davida [[Lettermana||Letermana]].", "Two days later she stood outside David Letterman's studio."),
     ("Obok niej stoi policjant, a za nią czeka czarny samochód.", "A police officer stands beside her, and a black car waits behind her."),
     ("Rok później, w listopadzie, miała dwadzieścia trzy lata.", "A year later, in November, she was twenty-three."),
-    ("Na tym zdjęciu stoi na scenie z prezenterką [[Fearne Cotton||Fjern Kotn]].", "In this photo she stands on stage with the presenter Fearne Cotton."),
+    ("Na tym zdjęciu stoi na scenie z prezenterką [[Fearne Cotton||Fjern Kotn]].", "In this photo she stands on stage with the presenter [[Fearne Cotton||Fern Cotton]]."),
     ("Obok nich stoją srebrne roboty.", "Silver robots stand beside them."),
  ], shots=[("s07", [0, 1, 2], "in"), ("s07#2", [3, 4], "tin"), ("s06", [5, 6], "in"), ("s09", [7, 8, 9], "in")]),
  dict(id="c4", n=4, name=("24–26 lat", "Ages 24–26"), pairs=[
