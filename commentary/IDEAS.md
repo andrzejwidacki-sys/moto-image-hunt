@@ -10,3 +10,5 @@
 - Filmy typu „Transformation From 1 To X Years Old” istnieją masowo (Elvis, Marilyn, Audrey, MJ, Sophia Loren, Clint Eastwood...), ale prawie wszystkie na standardowej licencji YouTube.
 - CC BY (licencja potwierdzona na stronie filmu): seria kanału CoolUpload (Jackie Chan, Sean Connery, Bruce Lee, Donnie Yen, Sammo Hung, Jason Statham, Brad Pitt, Jet Li, Chris Hemsworth), „the detail.” — Michael Jackson face morph, Hollywood Hype (then/now). Lista: commentary/aging/kandydaci_CC_BY.csv; surowe wyniki: cc_run1.json, cc_run2.json.
 - Zastrzeżenie: CC BY dotyczy wkładu uploadera; zdjęcia i kadry w środku są cudze (nieznane licencje); opisy filmów CoolUpload są puste. Czystsza droga: własny film ze zdjęć z Wikimedia Commons (CC0/PD/CC BY) — do sprawdzenia, czy da się pokryć wszystkie etapy życia danej osoby.
+
+- Tabela kandydatów do serii „jak się starzeją” (65 osób, pokrycie wolnymi zdjęciami wg wieku): `commentary/serie-starzenie/TABELA.md` (+ dane JSON w tym samym katalogu).
