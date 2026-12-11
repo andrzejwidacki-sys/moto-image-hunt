@@ -36,7 +36,7 @@ def chip_text(pid, lang):
     return CHIP[base(pid)][0 if lang == "pl" else 1]
 
 HOOK = [
-    ("Ten chłopiec w marynarskim ubranku ma około siedmiu lat.", "This boy in a sailor suit is about seven."),
+    ("Ten chłopiec w białym ubranku ma około siedmiu lat.", "This boy in a sailor suit is about seven."),
     ("Ten oficer ma dwadzieścia lat.", "This officer is twenty."),
     ("Ten siedemdziesięcioletni mężczyzna macha tłumowi w dniu zakończenia wojny w Europie.", "This seventy-year-old waves to the crowd on the day the war in Europe ended."),
     ("To wciąż ten sam [[Winston Churchill||Łinston Czerczyl]].", "It is still the same Winston Churchill."),
@@ -71,7 +71,7 @@ CH = [
  ], shots=[("s02", [0, 1], "in"), ("s02#2", [2, 3], "tin"), ("s03", [4, 5, 6], "in"), ("s04", [7, 8], "in"), ("s05", [9, 10], "in")]),
  dict(id="c3", n=3, name=("29–39 lat", "Ages 29–39"), pairs=[
     ("W [[1904||tysiąc dziewięćset czwartym]] roku zmienił partię.", "In [[1904||nineteen oh four]] he changed parties."),
-    ("Z konserwatysty został liberałem, bo sprzeciwiał się cłom.", "He went from Conservative to Liberal because he opposed tariffs."),
+    ("Z konserwatysty został liberałem, bo sprzeciwiał się polityce celnej swojej partii.", "He went from Conservative to Liberal because he opposed his party's tariff policy."),
     ("W [[1908||tysiąc dziewięćset ósmym]] roku ożenił się z [[Clementine Hozier||Klementyn Hozjer]].", "In [[1908||nineteen oh eight]] he married Clementine Hozier."),
     ("Dwa lata później został ministrem spraw wewnętrznych.", "Two years later he became Home Secretary."),
     ("W [[1911||tysiąc dziewięćset jedenastym]] roku objął Admiralicję.", "In [[1911||nineteen eleven]] he took over the Admiralty."),
@@ -96,7 +96,7 @@ CH = [
     ("Dwa miesiące później odwiedził Holandię.", "Two months later he visited the Netherlands."),
     ("To zdjęcie z [[10 maja||dziesiątego maja]] pokazuje go w klubie Minerva.", "This photo from [[10 May||the tenth of May]] shows him at the Minerva club."),
     ("Tego dnia Amsterdam nadał mu honorowe obywatelstwo.", "That day Amsterdam made him an honorary citizen."),
-    ("W maju [[1948||tysiąc dziewięćset czterdziestego ósmego]] roku wrócił tam na kongres w Hadze.", "In May [[1948||nineteen forty-eight]] he returned for a congress in The Hague."),
+    ("W maju [[1948||tysiąc dziewięćset czterdziestego ósmego]] roku wrócił tam na zjazd w Hadze.", "In May [[1948||nineteen forty-eight]] he returned for a congress in The Hague."),
     ("W Amsterdamie pokazał tłumowi znak zwycięstwa.", "In Amsterdam he showed the crowd the victory sign."),
     ("W [[1951||tysiąc dziewięćset pięćdziesiątym pierwszym]] roku znów został premierem.", "In [[1951||nineteen fifty-one]] he became prime minister again."),
     ("Tu, na koronacji [[2 czerwca 1953||drugiego czerwca tysiąc dziewięćset pięćdziesiątego trzeciego roku]], siedzi w szatach, a za nim stoją syn i wnuk.", "Here, at the coronation on [[2 June 1953||the second of June, nineteen fifty-three]], he sits in his robes with his son and grandson standing behind him."),
@@ -106,7 +106,7 @@ CH = [
  ], shots=[("s14", [0, 1], "in"), ("s14#2", [2, 3], "tin"), ("s15", [4, 5], "in"), ("s16", [6, 7, 8], "in"), ("s16#2", [9, 10], "tin")]),
 ]
 OUTRO = [
-    ("Od chłopca w marynarskim ubranku do premiera w szatach koronacyjnych.", "From a boy in a sailor suit to a prime minister in coronation robes."),
+    ("Od chłopca w białym ubranku do premiera w szatach koronacyjnych.", "From a boy in a sailor suit to a prime minister in coronation robes."),
     ("Który z tych etapów zaskoczył cię najbardziej?", "Which of these stages surprised you most?"),
 ]
 OUTRO_SHOTS = [("s00", [0], "tout"), ("s16#3", [1], "tin")]
