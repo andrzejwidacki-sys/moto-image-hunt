@@ -333,7 +333,7 @@ def cmd_master(lang):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"], capture_output=True, text=True)
     j = json.loads(r.stderr[r.stderr.rfind("{"):r.stderr.rfind("}") + 1])
     flt = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}:"
-           f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true:print_format=summary,alimiter=limit=0.75:level=disabled")
+           f"measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true:print_format=summary,alimiter=limit=0.72:level=disabled")
     mast = sf / "mix_master.wav"
     b.sh(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raw), "-af", flt, "-ar", str(SR), "-c:a", "pcm_s16le", str(mast)])
     out = sf / f"winston_churchill_{lang}.mp4"
@@ -369,7 +369,7 @@ def cmd_docs():
         lu = b.LIC_URL.get(x["license"], "") or x.get("license_url", "")
         L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.chip_text(pid, 'en')}")
     L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 10.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
-          "Licences are the per-file labels on Commons (checked 9 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
+          "Licences are the per-file labels on Commons (checked 10 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
           "## Źródła faktów / Fact sources", ""]
     L += [f"- {s}" for s in d.SOURCES]
     L += ["", "## Zmiany / Changes", "- Kadrowanie 16:9 (zdjęcia o innych proporcjach: całe zdjęcie na rozmytym tle), ruch kamery, nakładki z datą i wiekiem; bez korekty kolorów. / 16:9 crop (other aspect ratios: whole photo on a blurred background), camera move, date and age overlays; no colour grading.", "",
@@ -387,7 +387,7 @@ def cmd_docs():
         t_ = T[lang]
         chap = [(0, t_["h1"])] + [(st[ch["id"]], f"{ch['n']}. {ch['name'][li_of(lang)]}") for ch in d.CH] + [(st["outro"], t_["end"])]
         lines = ["", "Chapters:" if lang == "en" else "Rozdziały:"] + [f"{fmt_t(t)} {n}" for t, n in chap]
-        cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES[:3]] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used]
+        cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES[:5]] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used]
         cred += ["", ("Music: " if lang == "en" else "Muzyka: ") + d.MUSIC["title"] + " — " + d.MUSIC["page"], "Voice: synthetic (Piper / Kokoro)." if lang == "en" else "Lektor: mowa syntetyczna (Piper / Kokoro)."]
         (WD / f"description_{lang}.txt").write_text("\n".join(t_["head"] + lines + cred), encoding="utf-8")
         print("wrote description", lang, f"{total:.1f}s")
