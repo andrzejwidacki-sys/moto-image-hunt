@@ -1,0 +1,50 @@
+1	Santorini: raj czy kolejka do zdjęcia	Santorini tłumy turystów	Santorini overtourism reality	santorin	Santoryn	Santorini
+2	Wenecja na bilet	Wenecja bilet wstępu turyści	Venice entry fee overtourism	wenec|venice|venezia	Wenecja	Venice
+3	Hallstatt: płot przed selfie	Hallstatt turyści płot	Hallstatt tourists fence	hallstatt	Hallstatt	Hallstatt
+4	Dubaj: luksus czy fasada	Dubaj ciemna strona	dark side of Dubai	duba[ij]	Dubaj	Dubai
+5	Maya Bay	Maya Bay zamknięta plaża turyści	Maya Bay destroyed by tourists	maya bay	Maya_Bay	Maya_Bay
+6	Everest: korek na dachu świata	Everest kolejka na szczyt	Everest traffic jam summit	everest	Mount_Everest	Mount_Everest
+7	Bałtyk czy Chorwacja	Bałtyk czy Chorwacja ceny wakacji	Baltic sea vs Croatia holiday	ba[lł]ty|chorwac|baltic|croatia	Chorwacja	Croatia
+8	Zakopane: kochamy czy nienawidzimy	Zakopane ceny tłumy	Zakopane Poland tourist trap	zakopane	Zakopane	Zakopane
+9	Czy tanie loty powinny zniknąć	tanie loty ekologia prawda	should cheap flights be banned	loty|lot[oó]w|flight|airline|flying|ryanair	Tanie_linie_lotnicze	Low-cost_carrier
+10	Atrakcje, które rozczarowują	atrakcje turystyczne które rozczarowują	most disappointing tourist attractions	rozczar|disappoint|overrated|przereklam|tourist trap	-	Tourist_trap
+11	Wyspa węży	wyspa węży Brazylia	Snake Island Brazil	snake island|wysp\w+ w[ęe][żz]|ilha da queimada	Ilha_da_Queimada_Grande	Ilha_da_Queimada_Grande
+12	Sentinel Północny	Sentinel Północny wyspa	North Sentinel Island	sentinel	Sentinel_Północny	North_Sentinel_Island
+13	Czarnobyl jako atrakcja	Czarnobyl wycieczka turyści	Chernobyl tourism	czarnobyl|chernobyl	Czarnobyl	Chernobyl
+14	Centralia: płonące miasto	Centralia płonące miasto	Centralia mine fire town	centralia|p[łl]on[aą]\w* miast|burning town	Centralia_(Pensylwania)	Centralia_mine_fire
+15	Jezioro Aralskie	Jezioro Aralskie jak zniknęło	Aral Sea disaster	aral	Jezioro_Aralskie	Aral_Sea
+16	Jezioro Natron	jezioro Natron zamienia w kamień	Lake Natron turns animals to stone	natron	Natron_(jezioro)	Lake_Natron
+17	Trójkąt Bermudzki	Trójkąt Bermudzki wyjaśnienie	Bermuda Triangle explained	bermud	Trójkąt_Bermudzki	Bermuda_Triangle
+18	Życie przy -50°C	życie przy -50 stopniach Ojmiakon	life at -50 degrees coldest village	-\s?[5-7]\d|ojmiakon|oymyakon|jakuc|yakut|coldest|najzimniej	Ojmiakon	Oymyakon
+19	Nauru	Nauru od bogactwa do ruiny	Nauru richest country to poorest	nauru	Nauru	Nauru
+20	Wyspa Wielkanocna	Wyspa Wielkanocna tajemnica upadku	Easter Island collapse truth	wielkanocn|easter island|moai|rapa nui	Wyspa_Wielkanocna	Easter_Island
+21	Napoleon nie był niski	czy Napoleon był niski	was Napoleon short	napoleon	Napoleon_Bonaparte	Napoleon_complex
+22	Wikingowie bez rogów	hełmy wikingów rogi mit	vikings horned helmets myth	wiking|viking	Wikingowie	Horned_helmet
+23	Wielki Mur z kosmosu	czy Wielki Mur widać z kosmosu	can you see the Great Wall from space	mur|great wall	Wielki_Mur_Chiński	Great_Wall_of_China
+24	Kleopatra i piramidy	Kleopatra bliżej lądowania na Księżycu niż piramid	Cleopatra closer to moon landing than pyramids	kleopatr|cleopatra|timeline|o[śs] czasu	Kleopatra_VII	Cleopatra
+25	Wieża Eiffla miała zniknąć	wieża Eiffla miała zostać rozebrana	Eiffel Tower was supposed to be demolished	eiff?el	Wieża_Eiffla	Eiffel_Tower
+26	Kradzież Mona Lisy	kradzież Mona Lisy	theft of the Mona Lisa	mona li[sz]	Mona_Lisa	Mona_Lisa
+27	Kolumb: bohater czy zbrodniarz	Kolumb bohater czy zbrodniarz	Christopher Columbus hero or villain	kolumb|columbus	Krzysztof_Kolumb	Christopher_Columbus
+28	Czy muzea powinny oddać łupy	czy muzea powinny oddać zrabowane dzieła	should museums return stolen artifacts	muze|museum|marbles|zrabowan|looted|artifact	Marmury_Elgina	Elgin_Marbles
+29	Tulipomania	tulipomania bańka tulipanowa	tulip mania bubble	tulip	Tulipomania	Tulip_mania
+30	Człowiek z Piltdown	człowiek z Piltdown oszustwo	Piltdown Man hoax	piltdown	Człowiek_z_Piltdown	Piltdown_Man
+31	Marilyn przed sławą	Marilyn Monroe przed sławą Norma Jeane	Marilyn Monroe before fame Norma Jeane	marilyn|norma jean	Marilyn_Monroe	Marilyn_Monroe
+32	Elvis: od Tupelo do Vegas	Elvis Presley historia życia	Elvis Presley life story	elvis	Elvis_Presley	Elvis_Presley
+33	Audrey Hepburn przed Hollywood	Audrey Hepburn wojna dzieciństwo	Audrey Hepburn childhood war	hepburn	Audrey_Hepburn	Audrey_Hepburn
+34	Chaplin	Charlie Chaplin historia życia	Charlie Chaplin life story	chaplin	Charlie_Chaplin	Charlie_Chaplin
+35	Skłodowska i akademia	Maria Skłodowska-Curie skandal akademia	Marie Curie scandal academy	curie|sk[łl]odowsk	Maria_Skłodowska-Curie	Marie_Curie
+36	Czy sława niszczy dzieci	dziecięce gwiazdy zniszczone przez sławę	child stars destroyed by fame	dzieci[ęe]\w* gwiazd|child (star|actor)	-	Child_actor
+37	Czy gwiazdom wolno się starzeć	gwiazdy które pięknie się starzeją presja	Hollywood pressure on aging actresses	starze|ag(e|ing)\b|aging|operacj|plastic	-	Ageism
+38	Freddie przed Mercurym	Freddie Mercury zanim został sławny	Freddie Mercury before fame	freddie|mercury	Freddie_Mercury	Freddie_Mercury
+39	Frida: artystka czy marka	Frida Kahlo historia życia	Frida Kahlo life story	frida|kahlo	Frida_Kahlo	Frida_Kahlo
+40	30-latkowie wyglądali na 50	dlaczego kiedyś ludzie wyglądali starzej	why did people look older in the past	older|starze|look(ed)? old|wygl[aą]da	-	-
+41	Testuję pewny setup na danych	testuję strategię tradingową 100 razy	I tested trading strategy 100 times	trad|strateg|backtest|forex	-	Backtesting
+42	Wskaźnik 95% skuteczności	wskaźnik repainting oszustwo trading	repainting indicator scam	repaint|wska[źz]nik|indicator	-	Technical_indicator
+43	Na czym zarabiają prop firmy	prop firmy prawda jak zarabiają	how prop firms really make money	prop	Proprietary_trading	Proprietary_trading
+44	Bot kontra kup i trzymaj	bot tradingowy czy działa test	trading bot vs buy and hold	bot|buy and hold|kup i trzymaj	-	Buy_and_hold
+45	Moneta kontra analiza techniczna	czy analiza techniczna działa	does technical analysis work	analiz\w* techniczn|technical analysis|coin flip|monet	Analiza_techniczna	Technical_analysis
+46	Zdjęcie czy AI	zdjęcie czy AI test sprawdź się	real or AI quiz	\bai\b|si\b|sztuczn	-	Deepfake
+47	Czy AI zabije YouTube	czy AI zniszczy YouTube	is AI killing YouTube	youtube	-	AI_slop
+48	Elektryk czy spalinowy	samochód elektryczny czy spalinowy co bardziej szkodzi	electric vs petrol car which pollutes more	elektr|electric|\bev\b|\bevs\b	Samochód_elektryczny	Electric_car
+49	125 na prawo jazdy B	125 na prawo jazdy kat B czy to bezpieczne	125cc motorcycle on car licence	125	-	-
+50	Czy zoo powinny istnieć	czy zoo powinny istnieć	should zoos exist debate	zoo	Ogród_zoologiczny	Zoo
