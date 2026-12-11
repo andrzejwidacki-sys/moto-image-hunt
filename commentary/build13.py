@@ -31,8 +31,8 @@ b.LIC_URL["Public domain"] = ""
 # ruch kamery: tryby in/out (szeroko), tin/tout (zbliżenie na twarz; punkt w układzie zdjęcia, zoom start→koniec), klucze z '#' = wariant tego samego zdjęcia
 WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
 TIGHT = {   # klucz: (px, py, z0, z1) — px,py względem zdjęcia
-    "s00": (0.62, 0.60, 2.0, 2.4), "s00#2": (0.62, 0.60, 2.4, 2.8), "s02#2": (0.50, 0.27, 1.5, 1.7), "s05#2": (0.50, 0.38, 1.5, 1.7), "s05#3": (0.50, 0.38, 1.2, 1.4),
-    "s08": (0.50, 0.38, 1.6, 1.8), "s08#2": (0.50, 0.38, 1.5, 1.7),
+    "s00": (0.62, 0.72, 1.9, 2.2), "s00#2": (0.62, 0.72, 2.2, 2.5), "s02#2": (0.50, 0.27, 1.5, 1.7), "s05#2": (0.50, 0.38, 1.5, 1.7), "s05#3": (0.50, 0.38, 1.2, 1.4),
+    "s08": (0.50, 0.42, 1.5, 1.7), "s08#2": (0.50, 0.42, 1.4, 1.6),
 }
 
 def conv(pid, px, py):
