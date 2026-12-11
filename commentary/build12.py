@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Film #14 „Winston Churchill: od 17 do 34 lat” (PL/EN) — własny montaż zdjęć z Wikimedia Commons, lektor, muzyka. Środowisko: SP, TTS12_PL, TTS12_EN, MUSIC.
+"""Film #14 „Winston Churchill: od 7 do 78 lat” (PL/EN) — własny montaż zdjęć z Wikimedia Commons, lektor, muzyka. Środowisko: SP, TTS12_PL, TTS12_EN, MUSIC.
 Zdjęcia: $SP/ph (prep8.py).   build8.py plan|render|concat|mix|master LANG  |  docs"""
 import json, math, os, subprocess, sys, wave
 from multiprocessing import Pool
@@ -33,8 +33,8 @@ b.LIC_URL["Public domain"] = ""
 # ruch kamery: tryby in/out (szeroko), tin/tout (zbliżenie na twarz; punkt w układzie zdjęcia, zoom start→koniec), klucze z '#' = wariant tego samego zdjęcia
 WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
 TIGHT = {   # klucz: (px, py, z0, z1) — px,py względem zdjęcia
-    "s00#2": (0.55, 0.20, 1.6, 1.8), "s02#2": (0.50, 0.25, 1.7, 1.9), "s14#2": (0.42, 0.55, 1.7, 1.9), "s16#2": (0.45, 0.62, 1.7, 1.9),
-    "s00": (0.55, 0.20, 1.4, 1.6), "s16#3": (0.45, 0.62, 1.3, 1.5),
+    "s00#2": (0.55, 0.28, 2.2, 2.6), "s02#2": (0.50, 0.25, 1.7, 1.9), "s14#2": (0.42, 0.55, 1.7, 1.9), "s16#2": (0.47, 0.30, 1.7, 1.9),
+    "s00": (0.55, 0.28, 2.0, 2.4), "s01#2": (0.75, 0.36, 1.8, 2.0), "s08#2": (0.50, 0.32, 1.5, 1.7), "s16#3": (0.47, 0.30, 1.3, 1.5),
 }
 
 def conv(pid, px, py):

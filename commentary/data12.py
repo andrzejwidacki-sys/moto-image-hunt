@@ -55,7 +55,7 @@ CH = [
     ("W szkole w [[Harrow||Harou]] szło mu słabo, więc ojciec wybrał dla niego karierę wojskową.", "At Harrow School he did poorly, so his father chose an army career for him."),
     ("To zdjęcie z [[1889||tysiąc osiemset osiemdziesiątego dziewiątego]] roku pokazuje go z matką i bratem Johnem.", "This photo from [[1889||eighteen eighty-nine]] shows him with his mother and his brother John."),
     ("Miał wtedy czternaście lub piętnaście lat.", "He was then fourteen or fifteen."),
- ], shots=[("s00", [0, 1, 2], "in"), ("s00#2", [3, 4, 5], "tin"), ("s01", [6, 7, 8], "in")]),
+ ], shots=[("s00", [0, 1, 2], "in"), ("s00#2", [3, 4], "tin"), ("s01", [5, 6], "in"), ("s01#2", [7, 8], "tin")]),
  dict(id="c2", n=2, name=("20–25 lat", "Ages 20–25"), pairs=[
     ("Tu ma dwadzieścia lat i mundur oficera czwartego pułku huzarów.", "Here he is twenty, in the uniform of an officer of the Fourth Hussars."),
     ("Do akademii [[Sandhurst||Sandherst]] dostał się za trzecim podejściem.", "He got into the Sandhurst academy on his third attempt."),
@@ -68,7 +68,7 @@ CH = [
     ("Ucieczka uczyniła go znanym na całym świecie.", "The escape made him famous around the world."),
     ("W [[1900||tysiąc dziewięćsetnym]] roku wygrał wybory do parlamentu w [[Oldham||Oldam]].", "In [[1900||nineteen hundred]] he won a seat in Parliament for Oldham."),
     ("Miał wtedy dwadzieścia pięć lat.", "He was twenty-five."),
- ], shots=[("s02", [0, 1], "in"), ("s02#2", [2, 3], "tin"), ("s03", [4, 5, 6], "in"), ("s04", [7, 8], "in"), ("s05", [9, 10], "in")]),
+ ], shots=[("s02", [0, 1], "in"), ("s02#2", [2, 3], "tin"), ("s03", [4, 5], "in"), ("s04", [6, 7, 8], "in"), ("s05", [9, 10], "in")]),
  dict(id="c3", n=3, name=("29–39 lat", "Ages 29–39"), pairs=[
     ("W [[1904||tysiąc dziewięćset czwartym]] roku zmienił partię.", "In [[1904||nineteen oh four]] he changed parties."),
     ("Z konserwatysty został liberałem, bo sprzeciwiał się polityce celnej swojej partii.", "He went from Conservative to Liberal because he opposed his party's tariff policy."),
@@ -79,7 +79,7 @@ CH = [
     ("A tu we wrześniu [[1914||tysiąc dziewięćset czternastego]] roku, w stroju pierwszego lorda Admiralicji, zaraz po wybuchu wojny.", "And here in September [[1914||nineteen fourteen]], in the dress of the First Lord of the Admiralty, just after the war began."),
     ("W maju [[1915||tysiąc dziewięćset piętnastego]] roku ustąpił po nieudanej kampanii pod Gallipoli.", "In May [[1915||nineteen fifteen]] he resigned after the failed Gallipoli campaign."),
     ("Z lat dwudziestych i trzydziestych nie znaleziono wolnych zdjęć dobrej jakości.", "From the nineteen twenties and thirties no good free photos were found."),
- ], shots=[("s06", [0, 1, 2], "in"), ("s09", [3, 4, 5], "in"), ("s08", [6, 7, 8], "in")]),
+ ], shots=[("s06", [0, 1, 2], "in"), ("s09", [3, 4, 5], "in"), ("s08", [6], "in"), ("s08#2", [7, 8], "tin")]),
  dict(id="c4", n=4, name=("65–70 lat", "Ages 65–70"), pairs=[
     ("W maju [[1940||tysiąc dziewięćset czterdziestego]] roku został premierem Wielkiej Brytanii.", "In May [[1940||nineteen forty]] he became prime minister of Britain."),
     ("Miał wtedy sześćdziesiąt pięć lat.", "He was sixty-five."),
@@ -103,7 +103,7 @@ CH = [
     ("W tym samym roku dostał literacką Nagrodę Nobla.", "That same year he received the Nobel Prize in Literature."),
     ("W [[1955||tysiąc dziewięćset pięćdziesiątym piątym]] roku ustąpił z powodu stanu zdrowia.", "In [[1955||nineteen fifty-five]] he resigned because of ill health."),
     ("Zmarł w styczniu [[1965||tysiąc dziewięćset sześćdziesiątego piątego]] roku, mając dziewięćdziesiąt lat.", "He died in January [[1965||nineteen sixty-five]], at ninety."),
- ], shots=[("s14", [0, 1], "in"), ("s14#2", [2, 3], "tin"), ("s15", [4, 5], "in"), ("s16", [6, 7, 8], "in"), ("s16#2", [9, 10], "tin")]),
+ ], shots=[("s14", [0, 1], "in"), ("s14#2", [2, 3], "tin"), ("s15", [4, 5, 6], "in"), ("s16", [7, 8], "in"), ("s16#2", [9, 10], "tin")]),
 ]
 OUTRO = [
     ("Od chłopca w białym ubranku do premiera w szatach koronacyjnych.", "From a boy in a sailor suit to a prime minister in coronation robes."),
