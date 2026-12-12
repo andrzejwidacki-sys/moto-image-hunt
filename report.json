@@ -1,0 +1,30 @@
+{
+ "model": "kokoro",
+ "python": "3.11.18",
+ "cpus": 4,
+ "notes": {
+  "unsupported": [
+   "pl"
+  ]
+ },
+ "items": [
+  {
+   "model": "kokoro",
+   "text": "v13c2",
+   "lang": "en",
+   "voice": "af_heart",
+   "ok": true,
+   "file": "kokoro_v13c2_en_af_heart.wav",
+   "audio_s": 32.4,
+   "compute_s": 21.66,
+   "rtf": 0.67,
+   "transcript": "From 1966 to 1967, he played Kato in the series The Green Hornet. The series ran for only one season. Earlier, shortly after he turned 18, he was sent to the United States. In Seattle, he worked in a Chinatown restaurant and studied at the university. In 1964, he dropped out and moved to Oakland. In the photo with his son Brandon, taken around those years, he is smiling broadly. He was then 25 or 26.",
+   "wer": 0.19,
+   "probes": {},
+   "probes_pass": 0,
+   "probes_total": 0
+  }
+ ],
+ "elapsed_s": 26.3,
+ "whisper_model": "medium"
+}
