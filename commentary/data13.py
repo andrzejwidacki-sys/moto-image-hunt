@@ -30,7 +30,7 @@ HOOK = [
     ("To niemowlę ma trzy miesiące i gra już w filmie.", "This baby is three months old and already acting in a film."),
     ("Ten młody mężczyzna w czapce szofera ma dwadzieścia pięć lat.", "This young man in a chauffeur's cap is twenty-five."),
     ("Ten mężczyzna o skupionym spojrzeniu ma około trzydziestu lat.", "This man with the focused stare is about thirty."),
-    ("To wciąż ten sam [[Bruce Lee||Brus Li]].", "It is still the same Bruce Lee."),
+    ("[[Bruce Lee||Brus Li]] to wciąż ten sam człowiek.", "Bruce Lee is still the same man."),
     ("Oto jego życie na ośmiu wolnych zdjęciach.", "Here is his life in eight free photos."),
 ]
 HOOK_SHOTS = [("s00", [0], "tin"), ("s03", [1], "in"), ("s05", [2], "in"), ("s08", [3], "tin"), ("s06", [4], "out")]
@@ -39,17 +39,17 @@ CH = [
  dict(id="c1", n=1, name=("0 lat", "Age 0"), pairs=[
     ("Urodził się [[27 listopada 1940||dwudziestego siódmego listopada tysiąc dziewięćset czterdziestego roku]] w [[San Francisco||San Fransisko]].", "He was born on [[27 November 1940||the twenty-seventh of November, nineteen forty]] in San Francisco."),
     ("Kilka miesięcy później rodzice wrócili z nim do Hongkongu.", "A few months later his parents took him back to Hong Kong."),
-    ("W [[1941||tysiąc dziewięćset czterdziestym pierwszym]] roku, jako trzymiesięczne niemowlę, wystąpił w filmie [[Golden Gate Girl||Goldyn Gejt Gerl]].", "In [[1941||nineteen forty-one]], at three months old, he appeared in the film Golden Gate Girl."),
-    ("Zagrał tam małą córeczkę bohaterów.", "He played the heroes' infant daughter."),
+    ("W [[1941||tysiąc dziewięćset czterdziestym pierwszym]] roku, mając trzy miesiące, wystąpił w filmie [[Golden Gate Girl||Goldyn Gejt Gerl]].", "In [[1941||nineteen forty-one]], at three months old, he appeared in the film Golden Gate Girl."),
+    ("Wcielił się tam w małą córeczkę bohaterów.", "He played the heroes' infant daughter."),
     ("Był to jego pierwszy występ na ekranie.", "It was his first screen appearance."),
-    ("Do [[1960||tysiąc dziewięćset sześćdziesiątego]] roku zagrał w ponad dwudziestu filmach, ale z tych lat nie znaleziono wolnych zdjęć.", "By [[1960||nineteen sixty]] he had acted in more than twenty films, but no free photos were found from those years."),
+    ("Do [[1960||tysiąc dziewięćset sześćdziesiątego]] roku wystąpił w ponad dwudziestu filmach, ale z tych lat nie znaleziono wolnych zdjęć.", "By [[1960||nineteen sixty]] he had acted in more than twenty films, but no free photos were found from those years."),
  ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3, 4], "tin"), ("s00#3", [5], "out")]),
  dict(id="c2", n=2, name=("25–26 lat", "Ages 25–26"), pairs=[
-    ("Od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku grał Kato w serialu „Zielony Szerszeń”.", "From [[1966||nineteen sixty-six]] to [[1967||nineteen sixty-seven]] he played Kato in the series The Green Hornet."),
+    ("Od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku grał Kato w serialu „Zielony Szerszeń”.", "From [[1966||nineteen sixty-six]] to [[1967||nineteen sixty-seven]] he played [[Kato||Kay-toe]] in the series The Green Hornet."),
     ("Serial wyemitowano tylko w jednym sezonie.", "The series ran for only one season."),
     ("Wcześniej, krótko po osiemnastych urodzinach, wysłano go do Stanów Zjednoczonych.", "Earlier, shortly after he turned eighteen, he was sent to the United States."),
-    ("W [[Seattle||Sijatl]] pracował w restauracji w Chinatown i studiował na uniwersytecie.", "In Seattle he worked in a Chinatown restaurant and studied at the university."),
-    ("W [[1964||tysiąc dziewięćset sześćdziesiątym czwartym]] roku rzucił studia i przeniósł się do [[Oakland||Oukland]].", "In [[1964||nineteen sixty-four]] he dropped out and moved to Oakland."),
+    ("W [[Seattle||Siatl]] pracował w restauracji w Chinatown i studiował na uniwersytecie.", "In Seattle he worked in a Chinatown restaurant and studied at the university."),
+    ("W [[1964||tysiąc dziewięćset sześćdziesiątym czwartym]] roku rzucił studia i przeniósł się do [[Oakland||Oklend]].", "In [[1964||nineteen sixty-four]] he dropped out and moved to Oakland."),
     ("Na zdjęciu z synem Brandonem, zrobionym mniej więcej w tych latach, szeroko się uśmiecha.", "In the photo with his son Brandon, taken around those years, he is smiling broadly."),
     ("Miał wtedy dwadzieścia pięć lub dwadzieścia sześć lat.", "He was then twenty-five or twenty-six."),
  ], shots=[("s03", [0, 1], "in"), ("s02", [2, 3], "in"), ("s02#2", [4], "tin"), ("s04", [5, 6], "in")]),
@@ -58,7 +58,7 @@ CH = [
     ("Nakręcił tam film [[The Big Boss||Dze Big Bos]].", "There he made the film The Big Boss."),
     ("Miał wtedy około trzydziestu lat.", "He was about thirty."),
     ("W [[1972||tysiąc dziewięćset siedemdziesiątym drugim]] roku wyszły kolejne dwa filmy: [[Fist of Fury||Fist of Fjuri]] i [[The Way of the Dragon||Dze Łej of dze Dragon]].", "In [[1972||nineteen seventy-two]] two more films came out: Fist of Fury and The Way of the Dragon."),
-    ("To kadr promocyjny z [[Fist of Fury||Fist of Fjuri]], w którym gra postać Chen Zhena.", "This is a publicity still from Fist of Fury, in which he plays the character Chen Zhen."),
+    ("To kadr promocyjny z [[Fist of Fury||Fist of Fjuri]], w którym gra postać [[Chen Zhena||Czen Dżena]].", "This is a publicity still from Fist of Fury, in which he plays the character Chen Zhen."),
     ("A tu uśmiecha się na zdjęciu promującym [[The Big Boss||Dze Big Bos]].", "And here he smiles in a photo promoting The Big Boss."),
  ], shots=[("s05", [0, 1], "in"), ("s05#2", [2, 3], "tin"), ("s06", [4], "in"), ("s07", [5], "in")]),
  dict(id="c4", n=4, name=("32 lata", "Age 32"), pairs=[
@@ -66,7 +66,7 @@ CH = [
     ("[[20 lipca 1973||Dwudziestego lipca tysiąc dziewięćset siedemdziesiątego trzeciego roku]] Bruce Lee zmarł w Hongkongu.", "On [[20 July 1973||the twentieth of July, nineteen seventy-three]], Bruce Lee died in Hong Kong."),
     ("Miał trzydzieści dwa lata.", "He was thirty-two."),
     ("Do hongkońskiej premiery filmu brakowało sześciu dni.", "Six days remained before the film opened in Hong Kong."),
-    ("Oficjalną przyczyną był obrzęk mózgu po reakcji alergicznej na lek na ból głowy.", "The official cause was brain swelling from an allergic reaction to a headache medication."),
+    ("Oficjalną przyczyną był obrzęk mózgu po reakcji alergicznej na lekarstwo na ból głowy.", "The official cause was brain swelling from an allergic reaction to a headache medication."),
     ("To zdjęcie rozesłała po jego śmierci agencja Associated Press, ale nie wiadomo, kiedy je zrobiono.", "The Associated Press sent out this photo after his death, but it is not known when it was taken."),
  ], shots=[("s08", [0, 1], "in"), ("s08#2", [2, 3], "tin"), ("s08#3", [4, 5], "out")]),
 ]
