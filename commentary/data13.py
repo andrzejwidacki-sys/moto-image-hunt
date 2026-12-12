@@ -43,7 +43,7 @@ CH = [
     ("Wcielił się tam w małą córeczkę bohaterów.", "He played the heroes' infant daughter."),
     ("Był to jego pierwszy występ na ekranie.", "It was his first screen appearance."),
     ("Do [[1960||tysiąc dziewięćset sześćdziesiątego]] roku wystąpił w ponad dwudziestu filmach, ale z tych lat nie znaleziono wolnych zdjęć.", "By [[1960||nineteen sixty]] he had acted in more than twenty films, but no free photos were found from those years."),
- ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3, 4], "tin"), ("s00#3", [5], "out")]),
+ ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "tin"), ("s00#3", [4, 5], "out")]),
  dict(id="c2", n=2, name=("25–26 lat", "Ages 25–26"), pairs=[
     ("Od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku grał Kato w serialu „Zielony Szerszeń”.", "From [[1966||nineteen sixty-six]] to [[1967||nineteen sixty-seven]] he played [[Kato||Kayto]] in the series The Green Hornet."),
     ("Serial wyemitowano tylko w jednym sezonie.", "The series ran for only one season."),
@@ -68,7 +68,7 @@ CH = [
     ("Do hongkońskiej premiery filmu brakowało sześciu dni.", "Six days remained before the film opened in Hong Kong."),
     ("Oficjalną przyczyną był obrzęk mózgu po reakcji alergicznej na lekarstwo na ból głowy.", "The official cause was brain swelling from an allergic reaction to a headache medication."),
     ("To zdjęcie rozesłała po jego śmierci agencja Associated Press, ale nie wiadomo, kiedy je zrobiono.", "The Associated Press sent out this photo after his death, but it is not known when it was taken."),
- ], shots=[("s08", [0, 1], "in"), ("s08#2", [2, 3], "tin"), ("s08#3", [4, 5], "out")]),
+ ], shots=[("s08", [0], "in"), ("s08#2", [1, 2], "tin"), ("s08#3", [3, 4], "tin"), ("s08#4", [5], "out")]),
 ]
 OUTRO = [
     ("Osiem wolnych zdjęć wystarczyło na cztery chwile z jego trzydziestu dwóch lat.", "Eight free photos were enough for four moments of his thirty-two years."),

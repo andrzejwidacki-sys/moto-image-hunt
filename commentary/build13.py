@@ -32,7 +32,7 @@ b.LIC_URL["Public domain"] = ""
 WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
 TIGHT = {   # klucz: (px, py, z0, z1) — px,py względem zdjęcia
     "s00": (0.62, 0.72, 1.9, 2.2), "s00#2": (0.62, 0.72, 2.2, 2.5), "s02#2": (0.50, 0.27, 1.5, 1.7), "s05#2": (0.50, 0.38, 1.5, 1.7), "s05#3": (0.50, 0.38, 1.2, 1.4),
-    "s08": (0.50, 0.42, 1.5, 1.7), "s08#2": (0.50, 0.42, 1.4, 1.6),
+    "s08": (0.50, 0.42, 1.5, 1.7), "s08#2": (0.50, 0.42, 1.4, 1.6), "s08#3": (0.47, 0.42, 1.8, 2.0),
 }
 
 def conv(pid, px, py):
@@ -63,11 +63,17 @@ def li_of(lang):
     return LI[lang]
 
 
+PAD = {("en", "v13c2"): {4: 1.3}, ("en", "v13c3"): {5: 1.5}, ("pl", "v13c3"): {5: 0.8}}
+
+
 def narr(lang, key, n):
     dd = Path(os.environ["TTS13_" + lang.upper()])
     f = dd / {"pl": f"piper_{key}_pl_pl_PL-gosia-medium.wav", "en": f"kokoro_{key}_en_af_heart.wav"}[lang]
     x, sr = b.read_wav(f)
-    return [b.to48(s_, sr) for s_ in b.split_by_silence(x, sr, n)]
+    segs = [b.to48(s_, sr) for s_ in b.split_by_silence(x, sr, n)]
+    for i, sec in PAD.get((lang, key), {}).items():   # cisza po zdaniu, żeby ujęcie miało co najmniej 5 s
+        segs[i] = np.concatenate([segs[i], np.zeros(int(sec * 48000), dtype=segs[i].dtype)])
+    return segs
 
 
 def name8(pid, lang):
