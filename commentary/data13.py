@@ -45,7 +45,7 @@ CH = [
     ("Do [[1960||tysiąc dziewięćset sześćdziesiątego]] roku wystąpił w ponad dwudziestu filmach, ale z tych lat nie znaleziono wolnych zdjęć.", "By [[1960||nineteen sixty]] he had acted in more than twenty films, but no free photos were found from those years."),
  ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3, 4], "tin"), ("s00#3", [5], "out")]),
  dict(id="c2", n=2, name=("25–26 lat", "Ages 25–26"), pairs=[
-    ("Od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku grał Kato w serialu „Zielony Szerszeń”.", "From [[1966||nineteen sixty-six]] to [[1967||nineteen sixty-seven]] he played [[Kato||Kay-toe]] in the series The Green Hornet."),
+    ("Od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku grał Kato w serialu „Zielony Szerszeń”.", "From [[1966||nineteen sixty-six]] to [[1967||nineteen sixty-seven]] he played [[Kato||Kayto]] in the series The Green Hornet."),
     ("Serial wyemitowano tylko w jednym sezonie.", "The series ran for only one season."),
     ("Wcześniej, krótko po osiemnastych urodzinach, wysłano go do Stanów Zjednoczonych.", "Earlier, shortly after he turned eighteen, he was sent to the United States."),
     ("W [[Seattle||Siatl]] pracował w restauracji w Chinatown i studiował na uniwersytecie.", "In Seattle he worked in a Chinatown restaurant and studied at the university."),
