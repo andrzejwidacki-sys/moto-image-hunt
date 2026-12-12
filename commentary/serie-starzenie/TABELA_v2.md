@@ -63,7 +63,7 @@ Kolumny: liczba wolnych zdjęć z datą w przedziałach wieku; „pokryte” = p
 | Jackie Chan | 1954– | 0 | 0 | 0 | 11 | 2 | 1 z 5 | 191 / 13 | do zrobienia |
 | Harrison Ford | 1942– | 0 | 0 | 1 | 0 | 11 | 1 z 5 | 128 / 12 | do zrobienia |
 | Keanu Reeves | 1964– | 0 | 0 | 1 | 9 | 0 | 1 z 5 | 156 / 10 | do zrobienia |
-| Bruce Lee | 1940–1973 | 1 | 0 | 9 | 0 | 0 | 1 z 5 | 257 / 31 | do zrobienia |
+| Bruce Lee | 1940–1973 | 1 | 0 | 9 | 0 | 0 | 1 z 5 | 257 / 31 | gotowy #15 (PL+EN, 12.12.2026) |
 | Johnny Depp | 1963– | 0 | 0 | 1 | 8 | 1 | 1 z 5 | 218 / 10 | do zrobienia |
 | James Dean | 1931–1955 | 0 | 0 | 9 | 0 | 0 | 1 z 5 | 67 / 11 | do zrobienia |
 | Bob Marley | 1945–1981 | 0 | 0 | 9 | 0 | 0 | 1 z 5 | 163 / 37 | do zrobienia |
