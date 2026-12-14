@@ -46,7 +46,7 @@ HOOK_SHOTS = [("s08", [0], "in"), ("s00", [1], "tin"), ("s16", [2], "tin"), ("s0
 
 CH = [
  dict(id="c1", n=1, name=("18–20 lat", "Ages 18–20"), pairs=[
-    ("Urodził się jako [[Cassius Clay||Kasius Klej]] [[17 stycznia 1942||siedemnastego stycznia tysiąc dziewięćset czterdziestego drugiego roku]] w [[Louisville||Luiswil]] w stanie [[Kentucky||Kentaki]].", "He was born Cassius Clay on [[17 January 1942||the seventeenth of January, nineteen forty-two]] in Louisville, Kentucky."),
+    ("Urodził się jako [[Cassius Clay||Kaszus Klej]] [[17 stycznia 1942||siedemnastego stycznia tysiąc dziewięćset czterdziestego drugiego roku]] w [[Louisville||Luiswil]], w stanie [[Kentucky||Kentaki]].", "He was born Cassius Clay on [[17 January 1942||the seventeenth of January, nineteen forty-two]] in Louisville, Kentucky."),
     ("Boks zaczął w wieku dwunastu lat, po kradzieży roweru.", "He took up boxing at twelve, after someone stole his bicycle."),
     ("W [[1960||tysiąc dziewięćset sześćdziesiątym]] roku wygrał w Rzymie olimpijskie złoto w kategorii półciężkiej.", "In [[1960||nineteen sixty]] he won Olympic gold in Rome, in the light heavyweight division."),
     ("Z lat przed [[1960||tysiąc dziewięćset sześćdziesiątym]] nie znaleziono wolnych zdjęć.", "No free photos from the years before [[1960||nineteen sixty]] were found."),
@@ -72,7 +72,7 @@ CH = [
     ("W tym samym roku Sąd Najwyższy jednogłośnie uchylił jego wyrok.", "In the same year the Supreme Court unanimously overturned his conviction."),
     ("Trzydziestego października [[1974||tysiąc dziewięćset siedemdziesiątego czwartego]] roku w Kinszasie znokautował [[George'a Foremana||Dżordża Formana]] w ósmej rundzie.", "On the thirtieth of October [[1974||nineteen seventy-four]] in Kinshasa he knocked out George Foreman in the eighth round."),
     ("Walkę nazwano „[[Rumble in the Jungle||Rambel in de Dżangel]]”.", "The fight was called the Rumble in the Jungle."),
-    ("W [[1975||tysiąc dziewięćset siedemdziesiątym piątym]] roku w Manili [[Frazier||Frejzer]] nie wyszedł do ostatniej rundy trzeciej walki z Alim.", "In [[1975||nineteen seventy-five]] in Manila, Frazier did not come out for the last round of their third fight."),
+    ("W [[1975||tysiąc dziewięćset siedemdziesiątym piątym]] roku na Filipinach [[Frazier||Frejzer]] nie wyszedł do ostatniej rundy trzeciej walki z Alim.", "In [[1975||nineteen seventy-five]] in Manila, Frazier did not come out for the last round of their third fight."),
     ("To portret z około [[1975||tysiąc dziewięćset siedemdziesiątego piątego]] roku.", "This portrait is from around [[1975||nineteen seventy-five]]."),
     ("W marcu [[1976||tysiąc dziewięćset siedemdziesiątego szóstego]] roku odwiedził holenderską miejscowość Volendam.", "In March [[1976||nineteen seventy-six]] he visited the Dutch town of Volendam."),
     ("W lutym [[1978||tysiąc dziewięćset siedemdziesiątego ósmego]] roku stracił tytuł na rzecz [[Spinksa||Spinksa]], ale po siedmiu miesiącach go odzyskał.", "In February [[1978||nineteen seventy-eight]] he lost the title to Leon Spinks, but won it back seven months later."),
@@ -91,7 +91,7 @@ CH = [
     ("Z lat osiemdziesiątych i dziewięćdziesiątych nie znaleziono wolnych zdjęć dobrej jakości.", "No good-quality free photos were found from the eighties and nineties."),
     ("W [[1996||tysiąc dziewięćset dziewięćdziesiątym szóstym]] roku zapalił znicz olimpijski w Atlancie.", "In [[1996||nineteen ninety-six]] he lit the Olympic flame in Atlanta."),
     ("Dwudziestego ósmego października [[2000||dwutysięcznego]] roku stoi obok prezydenta [[Billa Clintona||Billa Klintona]] na kolacji w Waszyngtonie.", "On the twenty-eighth of October [[2000||two thousand]] he stands beside President Bill Clinton at a dinner in Washington."),
-    ("Dziewiątego listopada [[2005||dwa tysiące piątego]] roku prezydent [[George W. Bush||Dżordż Dablju Busz]] wręcza mu Prezydencki Medal Wolności.", "On the ninth of November [[2005||two thousand five]] President [[George W. Bush||George W Bush]] presents him with the Presidential Medal of Freedom."),
+    ("Dziewiątego listopada [[2005||dwa tysiące piątego]] roku prezydent [[George W. Bush||Dżordż Dablju Busz]] przyznał mu Prezydencki Medal Wolności.", "On the ninth of November [[2005||two thousand five]] President [[George W. Bush||George W Bush]] presents him with the Presidential Medal of Freedom."),
     ("Prezydent mocno go obejmuje.", "The president embraces him warmly."),
     ("Trzynastego września [[2012||dwa tysiące dwunastego]] roku w [[Filadelfii||Filadelfji]] odebrał [[Liberty Medal||Liberti Medal]].", "On the thirteenth of September [[2012||two thousand twelve]] in Philadelphia he received the Liberty Medal."),
     ("W Arizonie zmarł trzeciego czerwca [[2016||dwa tysiące szesnastego]] roku, mając siedemdziesiąt cztery lata.", "He died on the third of June [[2016||two thousand sixteen]] in Arizona, at the age of seventy-four."),
