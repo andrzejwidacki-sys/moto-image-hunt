@@ -66,12 +66,17 @@ def li_of(lang):
 
 PAD = {("en", "v14c1"): {5: 1.0}, ("en", "v14c2"): {10: 0.8}, ("en", "v14c3"): {0: 0.5, 7: 1.0}}
 
+SPLICE = {("pl", "v14c5"): {6: "/tmp/bcn/tts14/alt/c5_r2.wav"}}
+
 
 def narr(lang, key, n):
     dd = Path(os.environ["TTS14_" + lang.upper()])
     f = dd / {"pl": f"piper_{key}_pl_pl_PL-gosia-medium.wav", "en": f"kokoro_{key}_en_af_heart.wav"}[lang]
     x, sr = b.read_wav(f)
     segs = [b.to48(s_, sr) for s_ in b.split_by_silence(x, sr, n)]
+    for i, f2 in SPLICE.get((lang, key), {}).items():   # zdanie z innej syntezy (Piper czasem źle czyta pojedyncze słowo)
+        x2, sr2 = b.read_wav(f2)
+        segs[i] = b.to48(b.split_by_silence(x2, sr2, n)[i], sr2)
     for i, sec in PAD.get((lang, key), {}).items():   # cisza po zdaniu, żeby ujęcie miało co najmniej 5 s
         segs[i] = np.concatenate([segs[i], np.zeros(int(sec * 48000), dtype=segs[i].dtype)])
     return segs

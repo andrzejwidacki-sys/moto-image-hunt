@@ -94,7 +94,7 @@ CH = [
     ("Dziewiątego listopada [[2005||dwa tysiące piątego]] roku prezydent [[George W. Bush||Dżordż Dablju Busz]] przyznał mu Prezydencki Medal Wolności.", "On the ninth of November [[2005||two thousand five]] President [[George W. Bush||George W Bush]] presents him with the Presidential Medal of Freedom."),
     ("Prezydent mocno go obejmuje.", "The president embraces him warmly."),
     ("Trzynastego września [[2012||dwa tysiące dwunastego]] roku w [[Filadelfii||Filadelfji]] odebrał [[Liberty Medal||Liberti Medal]].", "On the thirteenth of September [[2012||two thousand twelve]] in Philadelphia he received the Liberty Medal."),
-    ("[[Muhammad Ali||Muhamed Ali]] zmarł w Arizonie, trzeciego czerwca [[2016||dwa tysiące szesnastego]] roku, mając siedemdziesiąt cztery lata.", "He died on the third of June [[2016||two thousand sixteen]] in Arizona, at the age of seventy-four."),
+    ("W Arizonie zmarł trzeciego czerwca [[2016||dwa tysiące szesnastego]] roku, mając siedemdziesiąt cztery lata.", "He died on the third of June [[2016||two thousand sixteen]] in Arizona, at the age of seventy-four."),
  ], shots=[("s14", [0, 1], "in"), ("s14#2", [2], "out"), ("s15", [3, 4], "in"), ("s16", [5, 6], "in")]),
 ]
 OUTRO = [
