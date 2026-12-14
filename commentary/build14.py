@@ -64,7 +64,7 @@ def li_of(lang):
     return LI[lang]
 
 
-PAD = {}
+PAD = {("en", "v14c1"): {5: 1.0}, ("en", "v14c2"): {10: 0.8}, ("en", "v14c3"): {0: 0.5, 7: 1.0}}
 
 
 def narr(lang, key, n):

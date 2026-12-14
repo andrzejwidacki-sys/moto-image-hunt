@@ -65,7 +65,7 @@ CH = [
     ("Został skazany na pięć lat więzienia, ale na czas odwołania pozostał na wolności.", "He was sentenced to five years in prison, but stayed free while he appealed."),
     ("Przez około trzy i pół roku nie mógł boksować.", "For about three and a half years he could not box."),
     ("To zdjęcie pokazuje go wychodzącego z gmachu sądu [[19 czerwca 1967||dziewiętnastego czerwca tysiąc dziewięćset sześćdziesiątego siódmego roku]].", "This photo shows him leaving court on [[19 June 1967||the nineteenth of June, nineteen sixty-seven]]."),
- ], shots=[("s03", [0, 1], "in"), ("s03#2", [2, 3], "in"), ("s04", [4, 5], "in"), ("s05", [6, 7], "in"), ("s06", [8, 9, 10], "in")]),
+ ], shots=[("s03", [0, 1], "in"), ("s03#2", [2, 3], "in"), ("s04", [4, 5], "in"), ("s05", [6, 7], "in"), ("s06", [8, 9], "in"), ("s06#2", [10], "out")]),
  dict(id="c3", n=3, name=("29–34 lata", "Ages 29–34"), pairs=[
     ("W marcu [[1971||tysiąc dziewięćset siedemdziesiątego pierwszego]] roku, w „Walce stulecia”, uległ [[Joe Frazierowi||Dżo Frejzerowi]].", "In March [[1971||nineteen seventy-one]], in the Fight of the Century, he lost to Joe Frazier."),
     ("To była jego pierwsza zawodowa porażka.", "It was his first professional defeat."),
@@ -76,7 +76,7 @@ CH = [
     ("To portret z około [[1975||tysiąc dziewięćset siedemdziesiątego piątego]] roku.", "This portrait is from around [[1975||nineteen seventy-five]]."),
     ("W marcu [[1976||tysiąc dziewięćset siedemdziesiątego szóstego]] roku odwiedził holenderską miejscowość Volendam.", "In March [[1976||nineteen seventy-six]] he visited the Dutch town of Volendam."),
     ("W lutym [[1978||tysiąc dziewięćset siedemdziesiątego ósmego]] roku stracił tytuł na rzecz [[Spinksa||Spinksa]], ale po siedmiu miesiącach go odzyskał.", "In February [[1978||nineteen seventy-eight]] he lost the title to Leon Spinks, but won it back seven months later."),
- ], shots=[("s07", [0, 1, 2], "in"), ("s08", [3, 4], "in"), ("s09", [5, 6], "in"), ("s10", [7, 8], "in")]),
+ ], shots=[("s07", [0], "in"), ("s07#2", [1, 2], "out"), ("s08", [3, 4], "in"), ("s09", [5, 6], "in"), ("s10", [7], "in"), ("s10#2", [8], "out")]),
  dict(id="c4", n=4, name=("37–43 lata", "Ages 37–43"), pairs=[
     ("W [[1979||tysiąc dziewięćset siedemdziesiątym dziewiątym]] roku ogłosił koniec kariery.", "In [[1979||nineteen seventy-nine]] he announced his retirement."),
     ("Dwudziestego dziewiątego sierpnia burmistrz Los Angeles [[Tom Bradley||Tom Bredli]] ogłosił szóstego września Dniem Muhammada Alego.", "On the twenty-ninth of August the mayor of [[Los Angeles||Loss Angeles]], Tom Bradley, proclaimed the sixth of September Muhammad Ali Day."),
@@ -90,12 +90,12 @@ CH = [
  dict(id="c5", n=5, name=("58–70 lat", "Ages 58–70"), pairs=[
     ("Z lat osiemdziesiątych i dziewięćdziesiątych nie znaleziono wolnych zdjęć dobrej jakości.", "No good-quality free photos were found from the eighties and nineties."),
     ("W [[1996||tysiąc dziewięćset dziewięćdziesiątym szóstym]] roku zapalił znicz olimpijski w Atlancie.", "In [[1996||nineteen ninety-six]] he lit the Olympic flame in Atlanta."),
-    ("Dwudziestego ósmego października [[2000||dwutysięcznego]] roku stoi obok prezydenta [[Billa Clintona||Billa Klintona]] na kolacji w Waszyngtonie.", "On the twenty-eighth of October [[2000||two thousand]] he stands beside President Bill Clinton at a dinner in Washington."),
+    ("Dwudziestego ósmego października [[2000||dwutysięcznego]] roku stoi obok prezydenta [[Billa Clintona||Bila Klintona]] na kolacji w Waszyngtonie.", "On the twenty-eighth of October [[2000||two thousand]] he stands beside President Bill Clinton at a dinner in Washington."),
     ("Dziewiątego listopada [[2005||dwa tysiące piątego]] roku prezydent [[George W. Bush||Dżordż Dablju Busz]] przyznał mu Prezydencki Medal Wolności.", "On the ninth of November [[2005||two thousand five]] President [[George W. Bush||George W Bush]] presents him with the Presidential Medal of Freedom."),
     ("Prezydent mocno go obejmuje.", "The president embraces him warmly."),
     ("Trzynastego września [[2012||dwa tysiące dwunastego]] roku w [[Filadelfii||Filadelfji]] odebrał [[Liberty Medal||Liberti Medal]].", "On the thirteenth of September [[2012||two thousand twelve]] in Philadelphia he received the Liberty Medal."),
-    ("W Arizonie zmarł trzeciego czerwca [[2016||dwa tysiące szesnastego]] roku, mając siedemdziesiąt cztery lata.", "He died on the third of June [[2016||two thousand sixteen]] in Arizona, at the age of seventy-four."),
- ], shots=[("s14", [0, 1, 2], "in"), ("s15", [3, 4], "in"), ("s16", [5, 6], "in")]),
+    ("[[Muhammad Ali||Muhamed Ali]] zmarł w Arizonie, trzeciego czerwca [[2016||dwa tysiące szesnastego]] roku, mając siedemdziesiąt cztery lata.", "He died on the third of June [[2016||two thousand sixteen]] in Arizona, at the age of seventy-four."),
+ ], shots=[("s14", [0, 1], "in"), ("s14#2", [2], "out"), ("s15", [3, 4], "in"), ("s16", [5, 6], "in")]),
 ]
 OUTRO = [
     ("Siedemnaście wolnych zdjęć wystarczyło na pięć momentów z jego siedemdziesięciu czterech lat.", "Seventeen free photos were enough for five moments of his seventy-four years."),
