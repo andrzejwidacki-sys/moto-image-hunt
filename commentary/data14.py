@@ -42,7 +42,7 @@ HOOK = [
     ("To trzy twarze jednego człowieka.", "Those are three faces of one man."),
     ("Oto jego życie na siedemnastu wolnych zdjęciach.", "Here is his life in seventeen free photos."),
 ]
-HOOK_SHOTS = [("s08", [0], "in"), ("s00", [1], "in"), ("s16", [2], "in"), ("s09", [3], "in"), ("s04", [4], "out")]
+HOOK_SHOTS = [("s08", [0], "in"), ("s00", [1], "tin"), ("s16", [2], "tin"), ("s09", [3], "in"), ("s04", [4], "out")]
 
 CH = [
  dict(id="c1", n=1, name=("18–20 lat", "Ages 18–20"), pairs=[
