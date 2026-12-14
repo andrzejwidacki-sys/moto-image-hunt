@@ -12,7 +12,7 @@ Kolumny: liczba wolnych zdjęć z datą w przedziałach wieku; „pokryte” = p
 | Albert Einstein | 1879–1955 | 5 | 7 | 22 | 75 | 4 | 5 z 5 | 407 / 147 | gotowy #12 |
 | Elizabeth Taylor | 1932–2011 | 4 | 10 | 51 | 17 | 3 | 5 z 5 | 268 / 89 | do zrobienia |
 | Shirley Temple | 1928–2014 | 19 | 5 | 15 | 8 | 5 | 5 z 5 | 154 / 58 | gotowy #10 |
-| Muhammad Ali | 1942–2016 | 0 | 24 | 139 | 28 | 16 | 4 z 5 | 446 / 223 | do zrobienia |
+| Muhammad Ali | 1942–2016 | 0 | 24 | 139 | 28 | 16 | 4 z 5 | 446 / 223 | gotowy #16 (PL+EN, 14.12.2026) |
 | Elizabeth II | 1926–2022 | 9 | 0 | 16 | 17 | 54 | 4 z 5 | 359 / 100 | gotowy #11 |
 | Mickey Rooney | 1920–2014 | 0 | 4 | 12 | 4 | 7 | 4 z 5 | 110 / 31 | do zrobienia |
 | Brooke Shields | 1965– | 2 | 6 | 8 | 5 | 3 | 4 z 5 | 48 / 24 | do zrobienia |
