@@ -66,3 +66,21 @@ Dane i filtr: yt/popular.py, commentary/popularnosc/tematy.tsv, gałąź yt-popu
 | North Sentinel | 337 139 (59) | <750 |
 | Ciemna strona Dubaju | 11 843 (50), fraza "the dark side of dubai" | <750 |
 | Dawniej wyglądali starzej | <750 | <750 |
+
+## vidIQ, druga seria (14.12.2026, 20 fraz, 100 kredytów; szacowane wyszukiwania miesięcznie, konkurencja 0–100)
+
+| Temat | EN | PL |
+|---|---|---|
+| Wyspa węży | "snake island" 244 367 (64); "snake island brazil" 44 834 (45) | "wyspa węży" <750 (57); "ilha da queimada grande" 50 201 (41), 63% z Brazylii |
+| Jezioro Aralskie | "aral sea" 151 659 (58), +35% | "jezioro aralskie" <750 (37) |
+| Wyspa Wielkanocna | "easter island" 269 203 (60); "easter island mystery" 37 421 (46), +58% | "wyspa wielkanocna" 8 102 (44) |
+| Everest | "mount everest" 756 412 (65); "climbing mount everest" 155 593 (56) | "everest" 2 463 026 (61) świat, 37 719 w PL; "climbing everest" 216 135 (45) |
+| Nauru | "nauru" 188 690 (62) | nie sprawdzano |
+| Centralia | "centralia" 228 648 (67); "centralia pennsylvania" 74 335 (43) | nie sprawdzano |
+| Lake Natron | "lake natron" 101 412 (63), -38% | nie sprawdzano |
+| Santorini | "santorini" 324 621 (63) | "santorini" 2 459 w PL |
+| Kolumb | "christopher columbus" 105 470 (59), +62% | "krzysztof kolumb" <750 (37) |
+| Freddie Mercury | "freddie mercury" 816 470 (50) | "freddie mercury" 13 098 w PL (50) |
+| Bałtyk czy Chorwacja | – | <750 (9) |
+| 125 na prawo jazdy B | – | <750 |
+| Ryanair (tanie loty) | – | "ryanair" 388 904 świat, 7 202 w PL (61) |
