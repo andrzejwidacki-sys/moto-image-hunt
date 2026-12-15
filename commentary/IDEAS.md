@@ -12,3 +12,6 @@
 - Zastrzeżenie: CC BY dotyczy wkładu uploadera; zdjęcia i kadry w środku są cudze (nieznane licencje); opisy filmów CoolUpload są puste. Czystsza droga: własny film ze zdjęć z Wikimedia Commons (CC0/PD/CC BY) — do sprawdzenia, czy da się pokryć wszystkie etapy życia danej osoby.
 
 - Tabela kandydatów do serii „jak się starzeją” (65 osób, pokrycie wolnymi zdjęciami wg wieku): `commentary/serie-starzenie/TABELA.md` (+ dane JSON w tym samym katalogu).
+
+## Elvis: wszystkie teorie spiskowe o jego śmierci (zapisane 15.12.2026)
+Zlecenie J: „Zapisz sobie kolejny film: wszystkie teorie spiskowe o śmierci Elvisa!”. Status: tylko zapisane, nie rozpoczęte (czeka na polecenie J). Uwaga do realizacji: każda teoria z podanym źródłem i jasnym rozróżnieniem „co jest udokumentowane, a co plotką”; zdjęcia wyłącznie CC0/PD/CC BY; zacząć od najmocniejszego momentu.
