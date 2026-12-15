@@ -1,0 +1,15 @@
+load_state_dict: _IncompatibleKeys(missing_keys=[], unexpected_keys=['encoder.arch.head_cls.weight', 'encoder.arch.head_cls.bias'])
+s00 {'w': 1406, 'h': 1151, 'orig_saturation': 0.16, 'colour_in_source': True}
+s01 {'w': 1024, 'h': 768, 'orig_saturation': 0.0, 'colour_in_source': False}
+s02 {'w': 2352, 'h': 3880, 'orig_saturation': 0.0, 'colour_in_source': False}
+s03 {'w': 1772, 'h': 2200, 'orig_saturation': 0.0, 'colour_in_source': False}
+s04 {'w': 3840, 'h': 2779, 'orig_saturation': 0.111, 'colour_in_source': False}
+s05 {'w': 1200, 'h': 911, 'orig_saturation': 0.0, 'colour_in_source': False}
+s06 {'w': 3840, 'h': 3874, 'orig_saturation': 0.0, 'colour_in_source': False}
+s07 {'w': 3000, 'h': 2400, 'orig_saturation': 0.0, 'colour_in_source': False}
+s08 {'w': 3840, 'h': 3122, 'orig_saturation': 0.0, 'colour_in_source': False}
+s09 {'w': 1926, 'h': 2922, 'orig_saturation': 0.41, 'colour_in_source': True}
+s10 {'w': 3150, 'h': 2154, 'orig_saturation': 0.0, 'colour_in_source': False}
+s11 {'w': 3215, 'h': 3944, 'orig_saturation': 0.0, 'colour_in_source': False}
+s12 {'w': 2872, 'h': 3837, 'orig_saturation': 0.216, 'colour_in_source': True}
+s13 {'w': 2264, 'h': 1637, 'orig_saturation': 0.0, 'colour_in_source': False}
