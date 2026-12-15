@@ -42,6 +42,7 @@ jobs:
           PY
       - name: Colorize
         run: |
+          set -o pipefail
           mkdir -p srcjpg && cp srcimgs/*.jpg srcjpg/
           python3 colorize/run.py srcjpg out weights/${{ inputs.weights }} ddcolor_repo 512 1.0 2>&1 | tee out.log
           cp out.log out/
