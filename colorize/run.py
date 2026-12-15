@@ -6,6 +6,7 @@ import sys, json, glob, os
 import numpy as np, cv2, torch, torch.nn.functional as F
 inp, out, weights, repo = sys.argv[1:5]
 size = int(sys.argv[5]) if len(sys.argv) > 5 else 512
+WP = float(sys.argv[6]) if len(sys.argv) > 6 else 1.0   # 1 = wygaszaj barwę na bardzo jasnych (białych) obszarach
 sys.path.insert(0, repo)
 from basicsr.archs.ddcolor_arch import DDColor
 dev = torch.device("cpu")
@@ -34,6 +35,9 @@ for p in sorted(glob.glob(os.path.join(inp, "*.jpg"))):
     with torch.no_grad():
         ab = model(t).cpu()
     ab = F.interpolate(ab, size=(h, w))[0].float().numpy().transpose(1, 2, 0)
+    if WP:   # biała ściana/tło zostaje białe (usuwa zielone/żółte plamy na jasnych obszarach)
+        k = np.clip((92.0 - orig_l) / 12.0, 0, 1)
+        ab = ab * (1 - WP + WP * k)
     lab = np.concatenate((orig_l, ab), axis=-1)
     res = np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2BGR), 0, 1)
     cv2.imwrite(os.path.join(out, k + ".jpg"), (res * 255).round().astype(np.uint8), [cv2.IMWRITE_JPEG_QUALITY, 95])
