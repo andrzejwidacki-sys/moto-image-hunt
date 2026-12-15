@@ -1,0 +1,72 @@
+{
+ "s00": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 3.0
+ },
+ "s01": {
+  "mode": "kolorowane",
+  "scale": 0.85,
+  "mean_chroma": 11.0
+ },
+ "s02": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 11.7
+ },
+ "s03": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 3.5
+ },
+ "s04": {
+  "mode": "kolorowane",
+  "scale": 0.55,
+  "mean_chroma": 7.0
+ },
+ "s05": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 7.1
+ },
+ "s06": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 6.6
+ },
+ "s07": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 9.9
+ },
+ "s08": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 8.4
+ },
+ "s09": {
+  "mode": "oryginal_kolor",
+  "scale": 1.0,
+  "mean_chroma": 20.3
+ },
+ "s10": {
+  "mode": "kolorowane",
+  "scale": 0.6,
+  "mean_chroma": 12.4
+ },
+ "s11": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 7.8
+ },
+ "s12": {
+  "mode": "oryginal_kolor",
+  "scale": 1.0,
+  "mean_chroma": 6.2
+ },
+ "s13": {
+  "mode": "kolorowane",
+  "scale": 1.0,
+  "mean_chroma": 3.7
+ }
+}
