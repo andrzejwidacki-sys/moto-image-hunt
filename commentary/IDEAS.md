@@ -15,3 +15,7 @@
 
 ## Elvis: wszystkie teorie spiskowe o jego śmierci (zapisane 15.12.2026)
 Zlecenie J: „Zapisz sobie kolejny film: wszystkie teorie spiskowe o śmierci Elvisa!”. Status: tylko zapisane, nie rozpoczęte (czeka na polecenie J). Uwaga do realizacji: każda teoria z podanym źródłem i jasnym rozróżnieniem „co jest udokumentowane, a co plotką”; zdjęcia wyłącznie CC0/PD/CC BY; zacząć od najmocniejszego momentu.
+
+## Elvis: wersja z kolorowanymi zdjęciami (zapisane 15.12.2026)
+Zlecenie J: druga wersja filmu #17 (Elvis Presley: od 19 do 42 lat) z kolorowanymi zdjęciami, jako kolejny, osobny film (nie zamiast pierwszego). Status: tylko zapisane, nie rozpoczęte (czeka na polecenie J).
+Uwagi do realizacji: najpierw test na 2–3 zdjęciach i porównanie z oryginałami; sprawdzić licencję narzędzia/modelu do kolorowania (użycie komercyjne); w kredytach i opisie dopisać „kolorowane" (CC BY wymaga zaznaczenia zmian: 2 zdjęcia LA Times); znaczek „kolorowane komputerowo" na ekranie; status PD zdjęć prasowych/agencyjnych niezmieniony (kolorowanie go nie naprawia); wizerunek zmarłego (prawo do wizerunku, USA) — to nie jest porada prawna.
