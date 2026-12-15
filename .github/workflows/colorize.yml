@@ -1,0 +1,59 @@
+name: Colorize (DDColor, Apache-2.0)
+
+on:
+  workflow_dispatch:
+    inputs:
+      src_branch:
+        description: "Gałąź z czarno-białymi *.jpg"
+        required: true
+      out_branch:
+        description: "Gałąź wynikowa"
+        required: true
+      weights:
+        description: "Plik wag w piddnad/DDColor-models"
+        default: "ddcolor_paper.pth"
+
+permissions:
+  contents: write
+
+jobs:
+  col:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.src_branch }}
+          path: srcimgs
+      - name: Install
+        run: |
+          python3 -m pip install --quiet torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          python3 -m pip install --quiet opencv-python-headless numpy timm huggingface_hub addict future lmdb pyyaml requests scikit-image scipy tqdm yapf tb-nightly || python3 -m pip install --quiet opencv-python-headless numpy timm huggingface_hub addict future lmdb pyyaml requests scikit-image scipy tqdm yapf
+          git clone --depth 1 https://github.com/piddnad/DDColor.git ddcolor_repo
+          cd ddcolor_repo && ls && git log -1 --format=%H && cat LICENSE | head -5
+      - name: Weights
+        run: |
+          python3 - <<'PY'
+          import os
+          from huggingface_hub import hf_hub_download
+          p = hf_hub_download("piddnad/DDColor-models", os.environ.get("W", "${{ inputs.weights }}"), local_dir="weights")
+          print(p, os.path.getsize(p))
+          PY
+      - name: Colorize
+        run: |
+          mkdir -p srcjpg && cp srcimgs/*.jpg srcjpg/
+          python3 colorize/run.py srcjpg out weights/${{ inputs.weights }} ddcolor_repo 512 2>&1 | tee out.log
+          cp out.log out/
+      - name: Publish
+        if: always() && hashFiles('out/report.json') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BR: ${{ inputs.out_branch }}
+        run: |
+          cd out
+          git init -q -b "$BR"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "colorized ${GITHUB_RUN_ID}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BR"
