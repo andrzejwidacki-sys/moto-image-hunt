@@ -45,13 +45,13 @@ CH = [
  dict(id="c1", n=1, name=("19–22 lata", "Ages 19–22"), pairs=[
     ("Urodził się w [[Tupelo||Tupelo]], na południu Stanów Zjednoczonych, [[8 stycznia 1935||ósmego stycznia tysiąc dziewięćset trzydziestego piątego roku]].", "He was born in Tupelo, Mississippi, on [[8 January 1935||the eighth of January, nineteen thirty-five]]."),
     ("Z jego dzieciństwa nie znaleziono wolnych zdjęć.", "No free photos of his childhood were found."),
-    ("W [[1954||tysiąc dziewięćset pięćdziesiątym czwartym]] roku wytwórnia Sun wydała jego pierwszy singiel „[[That's All Right||Dec Ol Rajt]]”.", "In [[1954||nineteen fifty-four]] he recorded the single That's All Right for Sun Records."),
+    ("W [[1954||tysiąc dziewięćset pięćdziesiątym czwartym]] roku wytwórnia [[Sun||San]] wydała jego pierwszy singiel „[[That's All Right||Dec Ol Rajt]]”.", "In [[1954||nineteen fifty-four]] he recorded the single That's All Right for Sun Records."),
     ("Podpis z epoki nazywa go dziewiętnastoletnim piosenkarzem, który podpisał umowę z [[Bobem Nealem||Bobem Nilem]].", "The caption of the day calls him a nineteen-year-old singer who has just signed with Bob Neal."),
     ("W [[1955||tysiąc dziewięćset pięćdziesiątym piątym]] roku kontrakt z nim podpisała wytwórnia [[RCA||Er Si Ej]].", "In [[1955||nineteen fifty-five]] RCA Records signed him."),
     ("Trzeciego sierpnia [[1956||tysiąc dziewięćset pięćdziesiątego szóstego]] roku, na koncercie w Miami, fanki wyciągają do niego ręce.", "On the third of August [[1956||nineteen fifty-six]], at a concert in Miami, fans reach out to him."),
     ("W tym roku „[[Heartbreak Hotel||Hartbrejk Hotel]]” był jego pierwszym numerem jeden.", "That year Heartbreak Hotel became his first number one."),
     ("Dziewiątego września zobaczyło go w programie [[Eda Sullivana||Eda Saliwena]] około sześćdziesięciu milionów widzów.", "On the ninth of September about sixty million viewers saw him on the Ed Sullivan Show."),
-    ("To zdjęcie promuje jego film „[[Jailhouse Rock||Dżejlhałs Rok]]” z [[1957||tysiąc dziewięćset pięćdziesiątego siódmego]] roku.", "This photo promotes his film Jailhouse Rock from [[1957||nineteen fifty-seven]]."),
+    ("To zdjęcie promuje jego film „[[Jailhouse Rock||Dżejlhaus Rok]]” z [[1957||tysiąc dziewięćset pięćdziesiątego siódmego]] roku.", "This photo promotes his film Jailhouse Rock from [[1957||nineteen fifty-seven]]."),
  ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "out"), ("s01", [4, 5], "in"), ("s02", [6, 7], "in"), ("s03", [8], "in")]),
  dict(id="c2", n=2, name=("23–25 lat", "Ages 23–25"), pairs=[
     ("W [[1957||tysiąc dziewięćset pięćdziesiątym siódmym]] roku dostał powołanie do wojska, a w marcu następnego roku został żołnierzem.", "He received his draft notice in [[1957||nineteen fifty-seven]] and became a soldier in March of the next year."),
@@ -62,9 +62,9 @@ CH = [
  ], shots=[("s04", [0, 1], "in"), ("s05", [2, 3], "in"), ("s06", [4], "in")]),
  dict(id="c3", n=3, name=("29–33 lata", "Ages 29–33"), pairs=[
     ("W [[1964||tysiąc dziewięćset sześćdziesiątym czwartym]] roku wystąpił w filmie „[[Viva Las Vegas||Wiwa Las Wegas]]” u boku [[Ann-Margret||An Margrit]].", "In [[1964||nineteen sixty-four]] he starred in Viva Las Vegas alongside Ann Margret."),
-    ("Pierwszego maja [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku poślubił w [[Las Vegas||Las Wegas]] [[Priscillę||Pryscyllę]].", "On the first of May [[1967||nineteen sixty-seven]] he married Priscilla in Las Vegas."),
+    ("Pierwszego maja [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku ożenił się w [[Las Vegas||Las Wegas]] z [[Priscillą||Pryscyllą]].", "On the first of May [[1967||nineteen sixty-seven]] he married Priscilla in Las Vegas."),
     ("Pierwszego lutego [[1968||tysiąc dziewięćset sześćdziesiątego ósmego]] roku urodziła się ich córka [[Lisa Marie||Liza Mari]].", "On the first of February [[1968||nineteen sixty-eight]] their daughter Lisa Marie was born."),
-    ("W grudniu tego roku telewizja pokazała jego program, później nazwany „[[Comeback Special||Kambek Spesz]]”.", "In December of that year television aired his special, later called the Comeback Special."),
+    ("W grudniu tego roku telewizja pokazała jego specjalny program.", "In December of that year television aired his special, later called the Comeback Special."),
     ("Był to najchętniej oglądany program telewizyjny tamtego roku.", "It was the most-watched television event of the year."),
  ], shots=[("s07", [0], "in"), ("s08", [1], "in"), ("s09", [2], "in"), ("s09#2", [3, 4], "out")]),
  dict(id="c4", n=4, name=("35–38 lat", "Ages 35–38"), pairs=[
