@@ -39,19 +39,19 @@ HOOK = [
     ("Wszystko to zmieściło się w ostatnich dwudziestu trzech latach jego życia.", "All of this fit into the last twenty-three years of his life."),
     ("Oto [[Elvis Presley||Elwis Presli]] na czternastu wolnych zdjęciach.", "Here is Elvis Presley in fourteen free photos."),
 ]
-HOOK_SHOTS = [("s01", [0], "in"), ("s04", [1], "in"), ("s10", [2], "in"), ("s12", [3], "in"), ("s05", [4], "out")]
+HOOK_SHOTS = [("s01", [0], "in"), ("s04", [1], "in"), ("s10", [2], "in"), ("s12", [3], "tin"), ("s05", [4], "out")]
 
 CH = [
  dict(id="c1", n=1, name=("19–22 lata", "Ages 19–22"), pairs=[
-    ("Urodził się w [[Tupelo||Tupelo]] w stanie [[Mississippi||Missisipi]] [[8 stycznia 1935||ósmego stycznia tysiąc dziewięćset trzydziestego piątego roku]].", "He was born in Tupelo, Mississippi, on [[8 January 1935||the eighth of January, nineteen thirty-five]]."),
+    ("Urodził się w [[Tupelo||Tupelo]], na południu Stanów Zjednoczonych, [[8 stycznia 1935||ósmego stycznia tysiąc dziewięćset trzydziestego piątego roku]].", "He was born in Tupelo, Mississippi, on [[8 January 1935||the eighth of January, nineteen thirty-five]]."),
     ("Z jego dzieciństwa nie znaleziono wolnych zdjęć.", "No free photos of his childhood were found."),
-    ("W [[1954||tysiąc dziewięćset pięćdziesiątym czwartym]] roku wytwórnia [[Sun||San]] wydała jego pierwszy singiel „[[That's All Right||Dec Ol Rajt]]”.", "In [[1954||nineteen fifty-four]] he recorded the single That's All Right for Sun Records."),
+    ("W [[1954||tysiąc dziewięćset pięćdziesiątym czwartym]] roku wytwórnia Sun wydała jego pierwszy singiel „[[That's All Right||Dec Ol Rajt]]”.", "In [[1954||nineteen fifty-four]] he recorded the single That's All Right for Sun Records."),
     ("Podpis z epoki nazywa go dziewiętnastoletnim piosenkarzem, który podpisał umowę z [[Bobem Nealem||Bobem Nilem]].", "The caption of the day calls him a nineteen-year-old singer who has just signed with Bob Neal."),
     ("W [[1955||tysiąc dziewięćset pięćdziesiątym piątym]] roku kontrakt z nim podpisała wytwórnia [[RCA||Er Si Ej]].", "In [[1955||nineteen fifty-five]] RCA Records signed him."),
     ("Trzeciego sierpnia [[1956||tysiąc dziewięćset pięćdziesiątego szóstego]] roku, na koncercie w Miami, fanki wyciągają do niego ręce.", "On the third of August [[1956||nineteen fifty-six]], at a concert in Miami, fans reach out to him."),
     ("W tym roku „[[Heartbreak Hotel||Hartbrejk Hotel]]” był jego pierwszym numerem jeden.", "That year Heartbreak Hotel became his first number one."),
     ("Dziewiątego września zobaczyło go w programie [[Eda Sullivana||Eda Saliwena]] około sześćdziesięciu milionów widzów.", "On the ninth of September about sixty million viewers saw him on the Ed Sullivan Show."),
-    ("To zdjęcie promuje jego film „[[Jailhouse Rock||Dżejlhaus Rok]]” z [[1957||tysiąc dziewięćset pięćdziesiątego siódmego]] roku.", "This photo promotes his film Jailhouse Rock from [[1957||nineteen fifty-seven]]."),
+    ("To zdjęcie promuje jego film „[[Jailhouse Rock||Dżejlhałs Rok]]” z [[1957||tysiąc dziewięćset pięćdziesiątego siódmego]] roku.", "This photo promotes his film Jailhouse Rock from [[1957||nineteen fifty-seven]]."),
  ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "out"), ("s01", [4, 5], "in"), ("s02", [6, 7], "in"), ("s03", [8], "in")]),
  dict(id="c2", n=2, name=("23–25 lat", "Ages 23–25"), pairs=[
     ("W [[1957||tysiąc dziewięćset pięćdziesiątym siódmym]] roku dostał powołanie do wojska, a w marcu następnego roku został żołnierzem.", "He received his draft notice in [[1957||nineteen fifty-seven]] and became a soldier in March of the next year."),
@@ -62,23 +62,23 @@ CH = [
  ], shots=[("s04", [0, 1], "in"), ("s05", [2, 3], "in"), ("s06", [4], "in")]),
  dict(id="c3", n=3, name=("29–33 lata", "Ages 29–33"), pairs=[
     ("W [[1964||tysiąc dziewięćset sześćdziesiątym czwartym]] roku wystąpił w filmie „[[Viva Las Vegas||Wiwa Las Wegas]]” u boku [[Ann-Margret||An Margrit]].", "In [[1964||nineteen sixty-four]] he starred in Viva Las Vegas alongside Ann Margret."),
-    ("Pierwszego maja [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku wziął ślub w [[Las Vegas||Las Wegas]] z [[Priscillą||Pryscyllą]].", "On the first of May [[1967||nineteen sixty-seven]] he married Priscilla in Las Vegas."),
+    ("Pierwszego maja [[1967||tysiąc dziewięćset sześćdziesiątego siódmego]] roku poślubił w [[Las Vegas||Las Wegas]] [[Priscillę||Pryscyllę]].", "On the first of May [[1967||nineteen sixty-seven]] he married Priscilla in Las Vegas."),
     ("Pierwszego lutego [[1968||tysiąc dziewięćset sześćdziesiątego ósmego]] roku urodziła się ich córka [[Lisa Marie||Liza Mari]].", "On the first of February [[1968||nineteen sixty-eight]] their daughter Lisa Marie was born."),
     ("W grudniu tego roku telewizja pokazała jego program, później nazwany „[[Comeback Special||Kambek Spesz]]”.", "In December of that year television aired his special, later called the Comeback Special."),
     ("Był to najchętniej oglądany program telewizyjny tamtego roku.", "It was the most-watched television event of the year."),
- ], shots=[("s07", [0], "in"), ("s08", [1], "in"), ("s09", [2, 3], "in"), ("s09#2", [4], "out")]),
+ ], shots=[("s07", [0], "in"), ("s08", [1], "in"), ("s09", [2], "in"), ("s09#2", [3, 4], "out")]),
  dict(id="c4", n=4, name=("35–38 lat", "Ages 35–38"), pairs=[
     ("Dwudziestego pierwszego grudnia [[1970||tysiąc dziewięćset siedemdziesiątego]] roku, na własną prośbę, spotkał się w Gabinecie Owalnym z prezydentem [[Nixonem||Niksonem]].", "On the twenty-first of December [[1970||nineteen seventy]], at his own request, he met President Nixon in the Oval Office."),
     ("W styczniu [[1973||tysiąc dziewięćset siedemdziesiątego trzeciego]] roku telewizja transmitowała jego koncert „[[Aloha from Hawaii||Aloha from Hawaji]]” przez satelitę.", "In January [[1973||nineteen seventy-three]] his concert Aloha from Hawaii was broadcast by satellite."),
     ("Dziewiątego października tego roku, w sądzie w [[Santa Monica||Santa Monika]], jego rozwód z [[Priscillą||Pryscyllą]] formalnie się zakończył.", "On the ninth of October that year, in a courtroom in Santa Monica, his divorce from Priscilla was finalized."),
     ("Na zdjęciu oboje wychodzą z sali sądowej.", "In the photo the two of them are leaving the courtroom."),
- ], shots=[("s10", [0, 1], "in"), ("s11", [2, 3], "in")]),
+ ], shots=[("s10", [0], "in"), ("s10#2", [1], "out"), ("s11", [2, 3], "in")]),
  dict(id="c5", n=5, name=("42 lata", "Age 42"), pairs=[
     ("Reklama płyty „[[Elvis in Concert||Elwis in Koncert]]” mówi o koncertach z trasy z czerwca [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku.", "This advert for the album Elvis in Concert mentions shows recorded on tour in June [[1977||nineteen seventy-seven]]."),
     ("Szesnastego sierpnia znaleziono go nieprzytomnego w jego domu, [[Graceland||Grejslend]], w [[Memphis||Memfis]].", "On the sixteenth of August he was found unconscious at his home, Graceland, in Memphis."),
     ("Tego samego dnia stwierdzono jego zgon, miał czterdzieści dwa lata.", "He died the same day, at the age of forty-two."),
     ("Pod Graceland zebrały się setki ludzi, żeby zobaczyć jego ciało.", "Hundreds gathered outside Graceland to see his body."),
- ], shots=[("s12", [0], "in"), ("s13", [1, 2], "in"), ("s13#2", [3], "out")]),
+ ], shots=[("s12", [0], "in"), ("s13", [1], "in"), ("s13#2", [2, 3], "out")]),
 ]
 OUTRO = [
     ("Z dzieciństwa i z większości lat siedemdziesiątych nie znaleziono wolnych zdjęć.", "No free photos were found from his childhood or from most of the seventies."),
