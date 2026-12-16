@@ -6,7 +6,7 @@ case "$1" in
     pip install piper-tts ;;
   kokoro)
     sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
-    pip install torch --index-url $CPU
+    pip install "torch==2.6.0" --index-url $CPU
     pip install kokoro ;;
   chatterbox|cbemo)
     pip install torch==2.6.0 torchaudio==2.6.0 --index-url $CPU
