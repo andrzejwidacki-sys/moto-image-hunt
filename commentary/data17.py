@@ -80,7 +80,7 @@ CARDS = {
 
 HOOK = [
     ("Od ponad czterdziestu lat ktoś twierdzi, że widział Elvisa już po jego śmierci.", "For more than forty years, people have claimed to have seen Elvis after his death."),
-    ("Niecałe dwa tygodnie po pogrzebie policja aresztowała ludzi, którzy mieli wykraść jego ciało.", "Less than two weeks after the funeral, police arrested men accused of trying to steal his body."),
+    ("Niecałe dwa tygodnie po jego pochówku policja aresztowała ludzi, którzy mieli wykraść jego ciało.", "Less than two weeks after his burial, police arrested men accused of trying to steal his body."),
     ("Wokół jego śmierci narosło tyle plotek, że trudno je policzyć.", "So many rumours have grown around his death that they are hard to count."),
     ("Sprawdzamy cztery teorie i przy każdej oddzielamy fakty od zmyśleń.", "We check four theories and separate fact from fiction in each."),
     ("Zaczynamy od tego, co jest udokumentowane.", "We start with what is documented."),
@@ -91,17 +91,17 @@ CH = [
  dict(id="c1", n=1, name=("Co jest udokumentowane", "What is documented"), pairs=[
     ("Szesnastego sierpnia [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku narzeczona Elvisa, [[Ginger Alden||Dżindżer Oldin]], znalazła go nieprzytomnego w łazience w [[Graceland||Grejslend]].", "On the sixteenth of August [[1977||nineteen seventy-seven]], his fiancée Ginger Alden found him unresponsive in a bathroom at Graceland."),
     ("W szpitalu [[Baptist Memorial||Baptist Memoriał]] w [[Memphis||Memfis]] stwierdzono jego zgon o wpół do czwartej po południu.", "At Baptist Memorial Hospital in Memphis he was pronounced dead at three thirty in the afternoon."),
-    ("Lekarz sądowy [[Jerry Francisco||Dżeri Fransisko]] podał jako przyczynę zatrzymanie akcji serca i powiedział, że leki nie odegrały roli.", "Medical examiner Jerry Francisco announced cardiac arrest and said drugs had played no role."),
+    ("Lekarz sądowy [[Jerry Francisco||Dżeri Fransisko]] podał jako przyczynę zatrzymanie akcji serca i powiedział, że leki nie miały w tym żadnej roli.", "Medical examiner Jerry Francisco announced cardiac arrest and said drugs had played no role."),
     ("Pogrzeb odbył się osiemnastego sierpnia, a trumnę złożono na cmentarzu [[Forest Hill||Forest Hil]] obok jego matki.", "The funeral was held on the eighteenth of August, and he was buried at Forest Hill Cemetery beside his mother."),
-    ("Na zdjęciu tłum czeka pod bramą Graceland dzień po jego śmierci.", "In the photo a crowd waits outside Graceland the day after he died."),
+    ("Na zdjęciu ludzie czekają pod bramą Graceland dzień po jego śmierci.", "In the photo people wait outside Graceland the day after he died."),
  ], shots=[("glfront", [0], "in"), ("cH", [1], "in"), ("ad", [2], "in"), ("crowd", [3, 4], "in")]),
  dict(id="c2", n=2, name=("Teoria 1: Elvis żyje", "Theory 1: Elvis is alive"), pairs=[
-    ("Pierwsza teoria mówi, że Elvis upozorował własną śmierć i żyje do dziś.", "The first theory says Elvis faked his death and is still alive."),
+    ("Pierwsza teoria mówi, że Elvis upozorował własną śmierć i nadal żyje.", "The first theory says Elvis faked his death and is still alive."),
     ("Według jednej wersji dzień po jego śmierci ktoś podobny do niego kupił na lotnisku w [[Memphis||Memfis]] bilet do [[Buenos Aires||Buenos Ajres]].", "According to one version, the day after his death a man resembling him bought a ticket to Buenos Aires at Memphis airport."),
-    ("Podobno użył nazwiska [[Jon Burrows||Dżon Burous]], pod którym Elvis naprawdę meldował się w hotelach.", "He supposedly used the name Jon Burrows, an alias Elvis really used in hotels."),
+    ("Rzekomo użył nazwiska [[Jon Burrows||Dżon Beroz]], pod którym Elvis naprawdę meldował się w hotelach.", "He supposedly used the name Jon Burrows, an alias Elvis really used in hotels."),
     ("Ale w [[1977||tysiąc dziewięćset siedemdziesiątym siódmym]] roku z [[Memphis||Memfis]] nie latały żadne loty międzynarodowe, a do [[Buenos Aires||Buenos Ajres]] nigdy nie było tam połączenia.", "But in [[1977||nineteen seventy-seven]] no international flights left Memphis, and it has never had service to Buenos Aires."),
-    ("Inna wersja widzi wskazówkę w nagrobku, na którym drugie imię jest zapisane jako Aaron, a nie Aron.", "Another version sees a clue on the gravestone, where his middle name is spelled Aaron, not Aron."),
-    ("Ale Elvis sam pisał swoje drugie imię także przez dwa a, na przykład w papierach rozwodowych.", "But Elvis himself also spelled his middle name with two a's, for example on his divorce papers."),
+    ("Inna wersja widzi wskazówkę w zapisie imienia na jego grobie, gdzie drugie imię to Aaron, a nie Aron.", "Another version sees a clue in the spelling on his grave, where his middle name is Aaron, not Aron."),
+    ("Ale Elvis sam pisał swoje drugie imię także z podwójnym a, na przykład w papierach rozwodowych.", "But Elvis himself also spelled his middle name with two a's, for example on his divorce papers."),
     ("Teorię rozpędziła powieść „[[Orion||Orajon]]” z końca lat siedemdziesiątych, w której bohater fałszuje własną śmierć.", "The theory took off with the novel Orion from the late seventies, whose hero fakes his own death."),
     ("Płyty wydawał pod nazwą [[Orion||Orajon]] maskowany piosenkarz o głosie podobnym do głosu Elvisa.", "Records came out under the name Orion by a masked singer whose voice resembled Elvis's."),
     ("Pod koniec lat osiemdziesiątych jedna kobieta twierdziła, że zobaczyła go w [[Burger Kingu||Burger Kingu]] w [[Michigan||Miszigan]].", "In the late eighties a woman claimed to have seen him in a Burger King in Michigan."),
@@ -120,19 +120,19 @@ CH = [
  dict(id="c4", n=4, name=("Teoria 3: leki, nie serce", "Theory 3: drugs, not the heart"), pairs=[
     ("Trzecia teoria mówi, że prawdziwą przyczyną były leki, a nie serce.", "The third theory says the real cause was drugs, not the heart."),
     ("Badania toksykologiczne wykazały w jego organizmie kilkanaście leków, między innymi morfinę, kodeinę i [[Valium||Walium]].", "Toxicology reports listed more than a dozen drugs in his body, including morphine, codeine and Valium."),
-    ("Jego lekarz, [[George Nichopoulos||Dżordż Nikopulos]], według oskarżenia z [[1981||tysiąc dziewięćset osiemdziesiątego pierwszego]] roku przepisał ponad dziewiętnaście tysięcy dawek w niecałe trzy lata.", "His doctor, George Nichopoulos, prescribed more than nineteen thousand doses in under three years, according to the [[1981||nineteen eighty-one]] prosecution."),
+    ("Jego lekarz, [[George Nichopoulos||Dżordż Nikopulos]], przepisał ponad dziewiętnaście tysięcy dawek w niecałe trzy lata, twierdziła w [[1981||tysiąc dziewięćset osiemdziesiątym pierwszym]] roku prokuratura.", "His doctor, George Nichopoulos, prescribed more than nineteen thousand doses in under three years, the prosecution said in [[1981||nineteen eighty-one]]."),
     ("Ława przysięgłych uniewinniła go w [[1981||tysiąc dziewięćset osiemdziesiątym pierwszym]] roku, ale lekarz później stracił licencję.", "A jury acquitted him in [[1981||nineteen eighty-one]], but he later lost his medical licence."),
-    ("Według agencji [[AP||Ej Pi]] pełny raport z sekcji nigdy nie został upubliczniony i należy do rodziny.", "According to the AP, the full autopsy report has never been made public and belongs to the family."),
-    ("W [[1994||tysiąc dziewięćset dziewięćdziesiątym czwartym]] roku urzędnicy stanu [[Tennessee||Tenesi]] nie znaleźli dowodów, że akt zgonu sfałszowano.", "In [[1994||nineteen ninety-four]] Tennessee officials found no evidence that the death certificate was falsified."),
+    ("Pełny raport z sekcji nigdy nie został upubliczniony i należy do rodziny, podała agencja [[AP||Ej Pi]].", "The full autopsy report has never been made public and belongs to the family, the AP reported."),
+    ("W [[1994||tysiąc dziewięćset dziewięćdziesiątym czwartym]] roku urzędnicy stanu [[Tennessee||Tenesi]] nie znaleźli dowodów, że świadectwo zgonu sfałszowano.", "In [[1994||nineteen ninety-four]] Tennessee officials found no evidence that the death certificate was falsified."),
     ("Sam [[Nichopoulos||Nikopulos]] mówił później, że przyczyną mogły być przewlekłe problemy z jelitami.", "Nichopoulos himself later said chronic bowel problems may have been the cause."),
  ], shots=[("diaz", [0], "in"), ("diaz#2", [1], "out"), ("cD", [2], "in"), ("div#2", [3], "in"), ("ad#3", [4], "in"), ("imp2#2", [5], "in"), ("sun#2", [6], "in")]),
  dict(id="c5", n=5, name=("Teoria 4: pusty grób", "Theory 4: the empty grave"), pairs=[
     ("Czwarta teoria mówi, że w grobie Elvisa nikogo nie ma.", "The fourth theory says there is nobody in Elvis's grave."),
     ("Dwudziestego dziewiątego sierpnia [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku policja aresztowała mężczyzn przy cmentarzu [[Forest Hill||Forest Hil]] w [[Memphis||Memfis]].", "On the twenty-ninth of August [[1977||nineteen seventy-seven]] police arrested men at Forest Hill Cemetery in Memphis."),
     ("Oskarżono ich o próbę wykradzenia ciała, ale adwokat podejrzanych nazwał to żartem, a zarzuty ostatecznie wycofano.", "They were accused of trying to steal the body, but a lawyer for the suspects called it a hoax, and the charges were eventually dropped."),
-    ("Drugiego października szczątki Elvisa i jego matki przeniesiono do Ogrodu Medytacji w [[Graceland||Grejslend]].", "On the second of October the remains of Elvis and his mother were moved to the Meditation Garden at Graceland."),
+    ("Drugiego października szczątki Elvisa i jego matki przeniesiono do posiadłości [[Graceland||Grejslend]].", "On the second of October the remains of Elvis and his mother were moved to the Graceland estate."),
     ("Dziś jego grób stoi tuż przy domu, a na płycie jest napis Elvis Aaron Presley.", "Today his grave stands right beside the house, and the plaque reads Elvis Aaron Presley."),
-    ("Nikt nie przedstawił dowodu, że trumna jest pusta.", "Nobody has presented proof that the coffin is empty."),
+    ("Nikt nie przedstawił dowodu, że grób jest pusty.", "Nobody has presented proof that the grave is empty."),
  ], shots=[("grave2", [0], "in"), ("cA", [1], "in"), ("cA#2", [2], "out"), ("grave2#2", [3], "in"), ("grave#2", [4], "in"), ("grave2#3", [5], "out")]),
 ]
 OUTRO = [
