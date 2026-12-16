@@ -377,7 +377,7 @@ def cmd_docs():
     for pid in used:
         x = m[pid]
         lu = b.LIC_URL.get(x["license"], "") or x.get("license_url", "")
-        L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.chip_text(pid, 'en')}")
+        L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.chip_text(pid, 'en')} — {d.stamp(pid, 'en')} / {d.stamp(pid, 'pl')}")
     L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 15.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
           "Licences are the per-file labels on Commons (checked 15 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
           "## Źródła faktów / Fact sources", ""]
@@ -401,7 +401,7 @@ def cmd_docs():
         t_ = T[lang]
         chap = [(0, t_["h1"])] + [(st[ch["id"]], f"{ch['n']}. {ch['name'][li_of(lang)]}") for ch in d.CH] + [(st["outro"], t_["end"])]
         lines = ["", "Chapters:" if lang == "en" else "Rozdziały:"] + [f"{fmt_t(t)} {n}" for t, n in chap]
-        cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used]
+        cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {d.stamp(p, lang)} — {m[p]['page']}" for p in used]
         cred += ["", ("Music: " if lang == "en" else "Muzyka: ") + d.MUSIC["title"] + " — " + d.MUSIC["page"], "Voice: synthetic (Piper / Kokoro)." if lang == "en" else "Lektor: mowa syntetyczna (Piper / Kokoro).",
                  "", ("Colourisation: DDColor (Apache-2.0, github.com/piddnad/DDColor); colours are the program's guess. The CC BY photos by Los Angeles Times were colourised. Licence note: some photos (advertising, press and agency material) are public domain according to Wikimedia Commons' own assessment; this is not legal advice; personality rights may apply regardless of the copyright licence."
                   if lang == "en" else "Kolorowanie: DDColor (Apache-2.0, github.com/piddnad/DDColor); kolory są domysłem programu. Zdjęcia CC BY z Los Angeles Times zostały pokolorowane. Uwaga o licencjach: część zdjęć (reklama, materiały prasowe i agencyjne) ma na Commons status domeny publicznej wynikający z tamtejszej oceny; to nie jest porada prawna; zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji.")]

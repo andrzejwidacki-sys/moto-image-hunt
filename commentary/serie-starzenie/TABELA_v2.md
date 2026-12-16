@@ -37,7 +37,7 @@ Kolumny: liczba wolnych zdjęć z datą w przedziałach wieku; „pokryte” = p
 | Al Pacino | 1940– | 0 | 0 | 9 | 0 | 67 | 2 z 5 | 129 / 76 | do zrobienia |
 | John Lennon | 1940–1980 | 0 | 0 | 66 | 3 | 0 | 2 z 5 | 380 / 104 | do zrobienia |
 | Frank Sinatra | 1915–1998 | 0 | 0 | 32 | 36 | 1 | 2 z 5 | 413 / 207 | do zrobienia |
-| Elvis Presley | 1935–1977 | 0 | 1 | 60 | 4 | 0 | 2 z 5 | 603 / 225 | gotowy #17 (PL+EN, 15.12.2026) |
+| Elvis Presley | 1935–1977 | 0 | 1 | 60 | 4 | 0 | 2 z 5 | 603 / 225 | gotowy #17 (PL+EN, 15.12.2026) + #18 wersja kolorowa (PL+EN, 16.12.2026) |
 | Marlon Brando | 1924–2004 | 0 | 0 | 40 | 19 | 0 | 2 z 5 | 220 / 64 | do zrobienia |
 | Judy Garland | 1922–1969 | 0 | 7 | 38 | 2 | 0 | 2 z 5 | 226 / 54 | do zrobienia |
 | Gregory Peck | 1916–2003 | 0 | 0 | 31 | 16 | 0 | 2 z 5 | 248 / 52 | do zrobienia |
