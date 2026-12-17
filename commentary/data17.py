@@ -92,7 +92,7 @@ CH = [
     ("Szesnastego sierpnia [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku narzeczona Elvisa, [[Ginger Alden||Dżindżer Oldin]], znalazła go nieprzytomnego w łazience w [[Graceland||Grejslend]].", "On the sixteenth of August [[1977||nineteen seventy-seven]], his fiancée Ginger Alden found him unresponsive in a bathroom at Graceland."),
     ("W szpitalu [[Baptist Memorial||Baptist Memoriał]] w [[Memphis||Memfis]] stwierdzono jego zgon o wpół do czwartej po południu.", "At Baptist Memorial Hospital in Memphis he was pronounced dead at three thirty in the afternoon."),
     ("Lekarz sądowy [[Jerry Francisco||Dżeri Fransisko]] podał jako przyczynę zatrzymanie akcji serca i powiedział, że leki nie miały w tym żadnej roli.", "Medical examiner Jerry Francisco announced cardiac arrest and said drugs had played no role."),
-    ("Pochówek odbył się osiemnastego sierpnia, a trumnę złożono na cmentarzu [[Forest Hill||Forest Hil]] obok jego matki.", "The funeral was held on the eighteenth of August, and he was buried at Forest Hill Cemetery beside his mother."),
+    ("Pochówek odbył się osiemnastego sierpnia, a trumnę złożono obok jego matki, na cmentarzu w [[Memphis||Memfis]].", "The funeral was held on the eighteenth of August, and he was buried beside his mother, in a Memphis cemetery."),
     ("Na zdjęciu ludzie czekają pod bramą Graceland dzień po jego śmierci.", "In the photo people wait outside Graceland the day after he died."),
  ], shots=[("glfront", [0], "in"), ("cH", [1], "in"), ("ad", [2], "in"), ("crowd", [3, 4], "in")]),
  dict(id="c2", n=2, name=("Teoria 1: Elvis żyje", "Theory 1: Elvis is alive"), pairs=[
