@@ -92,7 +92,7 @@ CH = [
     ("Szesnastego sierpnia [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku narzeczona Elvisa, [[Ginger Alden||Dżindżer Oldin]], znalazła go nieprzytomnego w łazience w [[Graceland||Grejslend]].", "On the sixteenth of August [[1977||nineteen seventy-seven]], his fiancée Ginger Alden found him unresponsive in a bathroom at Graceland."),
     ("W szpitalu [[Baptist Memorial||Baptist Memoriał]] w [[Memphis||Memfis]] stwierdzono jego zgon o wpół do czwartej po południu.", "At Baptist Memorial Hospital in Memphis he was pronounced dead at three thirty in the afternoon."),
     ("Lekarz sądowy [[Jerry Francisco||Dżeri Fransisko]] podał jako przyczynę zatrzymanie akcji serca i powiedział, że leki nie miały w tym żadnej roli.", "Medical examiner Jerry Francisco announced cardiac arrest and said drugs had played no role."),
-    ("Pogrzeb odbył się osiemnastego sierpnia, a trumnę złożono na cmentarzu [[Forest Hill||Forest Hil]] obok jego matki.", "The funeral was held on the eighteenth of August, and he was buried at Forest Hill Cemetery beside his mother."),
+    ("Pochówek odbył się osiemnastego sierpnia, a trumnę złożono na cmentarzu [[Forest Hill||Forest Hil]] obok jego matki.", "The funeral was held on the eighteenth of August, and he was buried at Forest Hill Cemetery beside his mother."),
     ("Na zdjęciu ludzie czekają pod bramą Graceland dzień po jego śmierci.", "In the photo people wait outside Graceland the day after he died."),
  ], shots=[("glfront", [0], "in"), ("cH", [1], "in"), ("ad", [2], "in"), ("crowd", [3, 4], "in")]),
  dict(id="c2", n=2, name=("Teoria 1: Elvis żyje", "Theory 1: Elvis is alive"), pairs=[
@@ -119,12 +119,12 @@ CH = [
  ], shots=[("face", [0], "in"), ("nixon", [1], "in"), ("nixon#2", [2], "out"), ("cF", [3, 4], "in"), ("ad#2", [5], "in"), ("glfront#2", [6], "in"), ("face#2", [7], "in")]),
  dict(id="c4", n=4, name=("Teoria 3: leki, nie serce", "Theory 3: drugs, not the heart"), pairs=[
     ("Trzecia teoria mówi, że prawdziwą przyczyną były leki, a nie serce.", "The third theory says the real cause was drugs, not the heart."),
-    ("Badania toksykologiczne wykazały w jego organizmie kilkanaście leków, między innymi morfinę, kodeinę i [[Valium||Walium]].", "Toxicology reports listed more than a dozen drugs in his body, including morphine, codeine and Valium."),
-    ("Jego lekarz, [[George Nichopoulos||Dżordż Nikopulos]], przepisał ponad dziewiętnaście tysięcy dawek w niecałe trzy lata, twierdziła w [[1981||tysiąc dziewięćset osiemdziesiątym pierwszym]] roku prokuratura.", "His doctor, George Nichopoulos, prescribed more than nineteen thousand doses in under three years, the prosecution said in [[1981||nineteen eighty-one]]."),
+    ("Badania toksykologiczne wykazały w jego organizmie kilkanaście leków, między innymi morfinę, [[kodeinę||kodejinę]] i [[Valium||Walium]].", "Toxicology reports listed more than a dozen drugs in his body, including morphine, codeine and Valium."),
+    ("Jego lekarz, [[George Nichopoulos||Dżordż Nikopulos]], przepisał ponad dziewiętnaście tysięcy dawek w niecałe trzy lata, twierdziła w [[1981||tysiąc dziewięćset osiemdziesiątym pierwszym]] roku prokuratura.", "His doctor, [[George Nichopoulos||George Nikopoulos]], prescribed more than nineteen thousand doses in under three years, the prosecution said in [[1981||nineteen eighty-one]]."),
     ("Ława przysięgłych uniewinniła go w [[1981||tysiąc dziewięćset osiemdziesiątym pierwszym]] roku, ale lekarz później stracił licencję.", "A jury acquitted him in [[1981||nineteen eighty-one]], but he later lost his medical licence."),
     ("Pełny raport z sekcji nigdy nie został upubliczniony i należy do rodziny, podała agencja [[AP||Ej Pi]].", "The full autopsy report has never been made public and belongs to the family, the AP reported."),
     ("W [[1994||tysiąc dziewięćset dziewięćdziesiątym czwartym]] roku urzędnicy stanu [[Tennessee||Tenesi]] nie znaleźli dowodów, że świadectwo zgonu sfałszowano.", "In [[1994||nineteen ninety-four]] Tennessee officials found no evidence that the death certificate was falsified."),
-    ("Sam [[Nichopoulos||Nikopulos]] mówił później, że przyczyną mogły być przewlekłe problemy z jelitami.", "Nichopoulos himself later said chronic bowel problems may have been the cause."),
+    ("Sam [[Nichopoulos||Nikopulos]] mówił później, że przyczyną mogły być przewlekłe problemy jelitowe.", "[[Nichopoulos||Nikopoulos]] himself later said chronic bowel problems may have been the cause."),
  ], shots=[("diaz", [0], "in"), ("diaz#2", [1], "out"), ("cD", [2], "in"), ("div#2", [3], "in"), ("ad#3", [4], "in"), ("imp2#2", [5], "in"), ("sun#2", [6], "in")]),
  dict(id="c5", n=5, name=("Teoria 4: pusty grób", "Theory 4: the empty grave"), pairs=[
     ("Czwarta teoria mówi, że w grobie Elvisa nikogo nie ma.", "The fourth theory says there is nobody in Elvis's grave."),
