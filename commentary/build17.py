@@ -66,7 +66,7 @@ def li_of(lang):
     return LI[lang]
 
 
-PAD = {}
+PAD = {("en", "v17c2"): {0: 0.6}, ("en", "v17c4"): {0: 0.6}, ("en", "v17c5"): {0: 0.7}}
 
 SPLICE = {}
 
@@ -86,7 +86,7 @@ def narr(lang, key, n):
 
 def name8(pid, lang):
     a = b.artist(pid, lang)
-    if " / unknown" in a or " / not credited" in a:
+    if " / unknown" in a or " / not credited" in a or " / the film's author" in a:
         a = a.split(" / ")[0] if lang == "pl" else a.split(" / ")[-1]
     return a
 
@@ -377,20 +377,20 @@ def fmt_t(x):
 def cmd_docs():
     m = b.manifest()
     used = used_photos()
-    L = ["# Źródła i licencje / Credits and licences (film #17, Elvis Presley)", "", "## Zdjęcia / Photos (Wikimedia Commons)", ""]
+    L = ["# Źródła i licencje / Credits and licences (film #19, teorie spiskowe o śmierci Elvisa / Elvis death conspiracy theories)", "", "## Zdjęcia / Photos (Wikimedia Commons)", ""]
     for pid in used:
         x = m[pid]
         lu = b.LIC_URL.get(x["license"], "") or x.get("license_url", "")
-        L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.chip_text(pid, 'en')}")
-    L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 15.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
-          "Licences are the per-file labels on Commons (checked 15 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
+        L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.label(pid, 'en')}")
+    L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 16.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
+          "Licences are the per-file labels on Commons (checked 16 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
           "## Źródła faktów / Fact sources", ""]
     L += [f"- {s}" for s in d.SOURCES]
-    L += ["", "## Zmiany / Changes", "- Kadrowanie 16:9 (zdjęcia o innych proporcjach: całe zdjęcie na rozmytym tle), ruch kamery, nakładki z datą i wiekiem; bez korekty kolorów. / 16:9 crop (other aspect ratios: whole photo on a blurred background), camera move, date and age overlays; no colour grading.", "",
+    L += ["", "## Zmiany / Changes", "- Kadrowanie 16:9 (zdjęcia o innych proporcjach: całe zdjęcie na rozmytym tle), ruch kamery, etykiety statusu i plansze z liczbami (grafika własna autora filmu); bez korekty kolorów. / 16:9 crop (other aspect ratios: whole photo on a blurred background), camera move, status labels and number cards (own graphics by the film's author); no colour grading. Zdjęcia oznaczone „ilustracyjne” nie pokazują miejsc ani wydarzeń z opisu (np. napis „Elvis Lives” w Ottawie, współczesne lotnisko w Memphis, ampułka diazepamu, sobowtór) / Photos marked “illustrative” do not show the places or events described.", "",
           "## Dźwięk / Sound", f"- Muzyka / Music: {d.MUSIC['title']} — {d.MUSIC['page']} — {d.MUSIC['licence']}",
           "- Lektor PL: Piper pl_PL-gosia-medium. Lektor EN: Kokoro-82M, af_heart. Mowa syntetyczna / synthetic speech.", "- Czcionki / Fonts: Inter (OFL).", ""]
-    (WD / "CREDITS_v15.md").write_text("\n".join(L), encoding="utf-8")
-    print("wrote CREDITS_v15.md")
+    (WD / "CREDITS_v17.md").write_text("\n".join(L), encoding="utf-8")
+    print("wrote CREDITS_v17.md")
     T = {"en": dict(h1=d.H1[1], end="Your verdict", src="Sources:", ph="Photos (Wikimedia Commons):", head=[d.HEAD[1]]),
          "pl": dict(h1=d.H1[0], end="Twoja odpowiedź", src="Źródła:", ph="Zdjęcia (Wikimedia Commons):", head=[d.HEAD[0]])}
     for lang in ("pl", "en"):
@@ -401,8 +401,10 @@ def cmd_docs():
         t_ = T[lang]
         chap = [(0, t_["h1"])] + [(st[ch["id"]], f"{ch['n']}. {ch['name'][li_of(lang)]}") for ch in d.CH] + [(st["outro"], t_["end"])]
         lines = ["", "Chapters:" if lang == "en" else "Rozdziały:"] + [f"{fmt_t(t)} {n}" for t, n in chap]
-        cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES[:2]] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used]
-        cred += ["", ("Music: " if lang == "en" else "Muzyka: ") + d.MUSIC["title"] + " — " + d.MUSIC["page"], "Voice: synthetic (Piper / Kokoro)." if lang == "en" else "Lektor: mowa syntetyczna (Piper / Kokoro)."]
+        cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used if d.base(p) not in d.CARDS]
+        cred += ["", ("Number cards and status labels: graphics by the film's author." if lang == "en" else "Plansze z liczbami i etykiety statusu: grafika własna autora filmu.")]
+        cred += ["", ("Music: " if lang == "en" else "Muzyka: ") + d.MUSIC["title"] + " — " + d.MUSIC["page"], "Voice: synthetic (Piper / Kokoro)." if lang == "en" else "Lektor: mowa syntetyczna (Piper / Kokoro).",
+                 "", ("Licences are the per-file labels on Wikimedia Commons (checked 16 Dec 2026); not legal advice. Photos marked illustrative do not show the events described." if lang == "en" else "Licencje wg etykiet na Wikimedia Commons (sprawdzone 16.12.2026); to nie jest porada prawna. Zdjęcia oznaczone jako ilustracyjne nie pokazują opisywanych wydarzeń.")]
         (WD / f"description_{lang}.txt").write_text("\n".join(t_["head"] + lines + cred), encoding="utf-8")
         print("wrote description", lang, f"{total:.1f}s")
 
