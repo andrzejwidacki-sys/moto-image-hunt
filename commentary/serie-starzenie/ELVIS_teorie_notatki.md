@@ -11,3 +11,13 @@ Pominięte celowo (sprzeczne daty w źródłach): data książki „Elvis: What 
 
 **Głos:** Piper „gosia” (PL), Kokoro „af_heart” (EN). Zdania przeredagowane, bo Piper psuł: „pogrzeb”, „tłum”, „ogród”, „jelita”, „nagrobek”, „według”. Resztki do sprawdzenia przez J: „Graceland” (Grejslend), „Baptist”, „obok” (końcówka), nazwisko Nichopoulos.
 **Słabe punkty:** głosu nie odsłuchiwałem; status PD zdjęć agencyjnych wg etykiet Commons (nie porada prawna); prawo do wizerunku osoby zmarłej niezależnie od licencji.
+
+## Wersje tytułowe (17.12.2026)
+Sześć wersji różniących się tylko tytułem (karta końcowa + opis), PL i EN, 1080p; release `film19-elvis-teorie-tytuly-v1` (24 pliki). Skrypt: /tmp/bcn/titlevar17.py (wzór: titlevar13.py).
+- t1 Czy Elvis naprawdę umarł? Cztery teorie i zero dowodów
+- t2 Dlaczego ludzie do dziś wierzą, że Elvis żyje? Sprawdzam 4 teorie
+- t3 Cztery teorie spiskowe o śmierci Elvisa. Która jest najbardziej przekonująca?
+- t4 Elvis nie żyje od 1977 roku. A jednak te 4 teorie nie umierają
+- t5 Każda z tych teorii wyrosła z prawdziwego faktu. Żadna nie ma dowodu
+- t6 Pusty grób, fałszywy zgon, agent i mafia: co w teoriach o Elvisie jest prawdą?
+Angielskie odpowiedniki: patrz opisy description_tN_en.txt w release.
