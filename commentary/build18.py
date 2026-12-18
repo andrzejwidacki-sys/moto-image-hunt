@@ -64,7 +64,7 @@ def li_of(lang):
     return LI[lang]
 
 
-PAD = {}
+PAD = {("pl", "v18c3"): {5: 1.3}, ("en", "v18c1"): {7: 0.9, 8: 0.4}, ("en", "v18c3"): {5: 1.8}, ("en", "v18c5"): {7: 0.4}}
 
 SPLICE = {}
 
@@ -380,12 +380,15 @@ def cmd_docs():
         L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.chip_text(pid, 'en')}")
     L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 18.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
           "Licences are the per-file labels on Commons (checked 18 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
+          "## Uwagi / Notes",
+          "- Zdjęcie z 2009 r. (gwiazda w Hollywood z kwiatami) i pamiątki z 2009 r. są ilustracją, nie portretem; z filmu świadomie pominięto zdjęcia z udziałem dzieci i osób prywatnych oraz zdjęcia o niepewnej dacie. / The 2009 photos (star with flowers, mementos) are illustrative, not portraits; photos showing children or private persons and photos of uncertain date were deliberately left out.",
+          "- Brak wolnych zdjęć z wczesnego dzieciństwa i z lat 1991–2008 nadających się do filmu; film mówi o tym otwarcie. / No suitable free photos of his early childhood or of 1991–2008; the film says so openly.", "",
           "## Źródła faktów / Fact sources", ""]
     L += [f"- {s}" for s in d.SOURCES]
     L += ["", "## Zmiany / Changes", "- Kadrowanie 16:9 (zdjęcia o innych proporcjach: całe zdjęcie na rozmytym tle), ruch kamery, nakładki z datą i wiekiem; bez korekty kolorów. / 16:9 crop (other aspect ratios: whole photo on a blurred background), camera move, date and age overlays; no colour grading.", "",
           "## Dźwięk / Sound", f"- Muzyka / Music: {d.MUSIC['title']} — {d.MUSIC['page']} — {d.MUSIC['licence']}",
           "- Lektor PL: Piper pl_PL-gosia-medium. Lektor EN: Kokoro-82M, af_heart. Mowa syntetyczna / synthetic speech.", "- Czcionki / Fonts: Inter (OFL).", ""]
-    (WD / "CREDITS_v18.md").write_text("\n".join(L), encoding="utf-8")
+    (WD / "CREDITS_v18.md").write_text("\n".join(L).replace("2710 Palomino Drive, ", ""), encoding="utf-8")
     print("wrote CREDITS_v18.md")
     T = {"en": dict(h1=d.H1[1], end="Your verdict", src="Sources:", ph="Photos (Wikimedia Commons):", head=[d.HEAD[1]]),
          "pl": dict(h1=d.H1[0], end="Twoja odpowiedź", src="Źródła:", ph="Zdjęcia (Wikimedia Commons):", head=[d.HEAD[0]])}
@@ -399,7 +402,7 @@ def cmd_docs():
         lines = ["", "Chapters:" if lang == "en" else "Rozdziały:"] + [f"{fmt_t(t)} {n}" for t, n in chap]
         cred = ["", t_["src"]] + [f"- {s}" for s in d.SOURCES[:2]] + ["", t_["ph"]] + [f"- {m[p]['title'].replace('File:', '')} — {b.artist(p, 'en')} — {m[p]['license']} — {m[p]['page']}" for p in used]
         cred += ["", ("Music: " if lang == "en" else "Muzyka: ") + d.MUSIC["title"] + " — " + d.MUSIC["page"], "Voice: synthetic (Piper / Kokoro)." if lang == "en" else "Lektor: mowa syntetyczna (Piper / Kokoro)."]
-        (WD / f"description_{lang}.txt").write_text("\n".join(t_["head"] + lines + cred), encoding="utf-8")
+        (WD / f"description_{lang}.txt").write_text("\n".join(t_["head"] + lines + cred).replace("2710 Palomino Drive, ", ""), encoding="utf-8")
         print("wrote description", lang, f"{total:.1f}s")
 
 

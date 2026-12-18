@@ -17,7 +17,7 @@ Kolumny: liczba wolnych zdjęć z datą w przedziałach wieku; „pokryte” = p
 | Mickey Rooney | 1920–2014 | 0 | 4 | 12 | 4 | 7 | 4 z 5 | 110 / 31 | do zrobienia |
 | Brooke Shields | 1965– | 2 | 6 | 8 | 5 | 3 | 4 z 5 | 48 / 24 | do zrobienia |
 | Liza Minnelli | 1946– | 1 | 5 | 6 | 5 | 5 | 4 z 5 | 74 / 22 | do zrobienia |
-| Michael Jackson | 1958–2009 | 0 | 6 | 71 | 30 | 0 | 3 z 5 | 401 / 152 | do zrobienia |
+| Michael Jackson | 1958–2009 | 0 | 6 | 71 | 30 | 0 | 3 z 5 | 401 / 152 | film #20 gotowy do oceny (18.12.2026) |
 | Arnold Schwarzenegger | 1947– | 0 | 0 | 6 | 30 | 62 | 3 z 5 | 392 / 98 | do zrobienia |
 | Madonna | 1958– | 0 | 0 | 7 | 68 | 10 | 3 z 5 | 433 / 85 | do zrobienia |
 | Rita Hayworth | 1918–1987 | 0 | 4 | 49 | 11 | 0 | 3 z 5 | 196 / 69 | do zrobienia |
