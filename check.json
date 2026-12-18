@@ -1,0 +1,50 @@
+[
+ {
+  "model": "kokoro",
+  "text": "v19c3",
+  "lang": "en",
+  "voice": "af_heart",
+  "ok": true,
+  "file": "kokoro_v19c3_en_af_heart.wav",
+  "audio_s": 45.17,
+  "compute_s": 28.93,
+  "rtf": 0.64,
+  "transcript": "Philip Hall's man took this portrait in 1952. That year she married Michael Wilding. This photo appeared in the October 1954 issue of Modern Screen Magazine. This newspaper clipping from the 3rd of July 1955 shows her on the set of Giant in Marfa, Texas. In 1956, the film Giant made her a megastar. In 1957, she married Mike Todd, who was killed in a plane crash in 1958. In the photo from March 1961, she is 29. That year she won her first Oscar, for the film Butterfield 8. From 1957, she had been nominated for it three years in a row.",
+  "wer": 0.375,
+  "probes": {},
+  "probes_pass": 0,
+  "probes_total": 0
+ },
+ {
+  "model": "kokoro",
+  "text": "v19c4",
+  "lang": "en",
+  "voice": "af_heart",
+  "ok": true,
+  "file": "kokoro_v19c4_en_af_heart.wav",
+  "audio_s": 48.02,
+  "compute_s": 26.58,
+  "rtf": 0.55,
+  "transcript": "For her role in Cleopatra in 1963, she was paid $1 million. On the set, she met Richard Burton. This press photo is from their film The Sandpiper. In 1964, she became Burton's wife, days after her divorce from Eddie Fisher. In the photo from the 26th of April 1965, she is with Burton at a press conference at Skipall Airport. For a film from 1966, she won her second Oscar. It was Who's Afraid of Virginia Woolf, in which she appeared opposite Burton. In the photo from 1971, they are together in New York. They divorced in 1974, remarried in 1975, and divorced again in 1976. You",
+  "wer": 0.354,
+  "probes": {},
+  "probes_pass": 0,
+  "probes_total": 0
+ },
+ {
+  "model": "kokoro",
+  "text": "v19c5",
+  "lang": "en",
+  "voice": "af_heart",
+  "ok": true,
+  "file": "kokoro_v19c5_en_af_heart.wav",
+  "audio_s": 61.5,
+  "compute_s": 34.85,
+  "rtf": 0.57,
+  "transcript": "This photo from 1973 comes from the Dutch NAFO archive. She was 40 or 41. In 1976, she visited Israel. She supported Jewish and Israeli causes. That same year she married John Warner, and the marriage lasted until 1982. In the photo from 1982, she meets Ofra Navon, the wife of the president of Israel. In 1983, she appeared with Burton on Broadway in the play Private Lives. In the photo from September 1985, she is at the film festival in Doville. After the actor Rock Hudson died of AIDS, in that same year, she began raising money to fight the disease. With Dr. Matilda Cream, she co-founded the AIDS Research Foundation, AMFAR. In the photo from the 6th of October 1987, she is at the White House, at a private dinner for the crown prince of Japan. She was 55.",
+  "wer": 0.266,
+  "probes": {},
+  "probes_pass": 0,
+  "probes_total": 0
+ }
+]
