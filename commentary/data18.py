@@ -50,32 +50,32 @@ CH = [
     ("W [[1968||tysiąc dziewięćset sześćdziesiątym ósmym]] roku podpisali umowę z wytwórnią [[Motown||Motałn]].", "In [[1968||nineteen sixty-eight]] they signed with Motown."),
     ("Piosenka „[[I Want You Back||Aj Łont Ju Bek]]” z [[1969||tysiąc dziewięćset sześćdziesiątego dziewiątego]] roku zaczęła serię ich przebojów.", "The song I Want You Back, from [[1969||nineteen sixty-nine]], began their run of hits."),
     ("W [[1970||tysiąc dziewięćset siedemdziesiątym]] roku numerami jeden były „[[ABC||Ej Bi Si]]” i „[[I'll Be There||Ajl Bi Der]]”.", "In [[1970||nineteen seventy]] ABC and I'll Be There both reached number one."),
-    ("Na zdjęciu z [[1970||tysiąc dziewięćset siedemdziesiątego]] roku występują w telewizji, w programie [[Jima Nabors||Dżima Nejborsa]].", "In this photo from [[1970||nineteen seventy]] they perform on the Jim Nabors television show."),
+    ("Na zdjęciu z [[1970||tysiąc dziewięćset siedemdziesiątego]] roku występują w telewizji, w programie [[Jima Nabors||Dżima Nejberza]].", "In this photo from [[1970||nineteen seventy]] they perform on the Jim Nabors television show."),
     ("Zdjęcie z [[1971||tysiąc dziewięćset siedemdziesiątego pierwszego]] roku pochodzi z telewizji [[ABC||Ej Bi Si]].", "The photo from [[1971||nineteen seventy-one]] comes from ABC television."),
     ("Pierwszy solowy album, „[[Got to Be There||Got tu Bi Der]]”, ukazał się w [[1972||tysiąc dziewięćset siedemdziesiątym drugim]] roku.", "His first solo album, Got to Be There, came out in [[1972||nineteen seventy-two]]."),
  ], shots=[("s00", [0, 1, 2], "in"), ("s00#2", [3, 4], "out"), ("s01", [5, 6], "in"), ("s02", [7], "in"), ("s03", [8], "in")]),
  dict(id="c2", n=2, name=("15–18 lat", "Ages 15–18"), pairs=[
     ("Na zdjęciu z [[1974||tysiąc dziewięćset siedemdziesiątego czwartego]] roku nadal są zespołem [[Jackson 5||Dżeksn Fajw]].", "In this photo from [[1974||nineteen seventy-four]] they are still the [[Jackson 5||Jackson Five]]."),
-    ("W [[1976||tysiąc dziewięćset siedemdziesiątym szóstym]] roku opuścili [[Motown||Motałn]] po sporze o kontrolę artystyczną.", "In [[1976||nineteen seventy-six]] they left Motown after a dispute over artistic control."),
+    ("W [[1976||tysiąc dziewięćset siedemdziesiątym szóstym]] roku opuścili [[Motown||Motałn]] po konflikcie o kontrolę artystyczną.", "In [[1976||nineteen seventy-six]] they left Motown after a dispute over artistic control."),
     ("Podpisali umowę z wytwórnią [[Epic||Epik]].", "They signed with Epic Records."),
-    ("Bez [[Jermaine'a||Dżermejna]] zespół nazywał się odtąd [[The Jacksons||Dze Dżeksns]].", "Without Jermaine, the group was now called The Jacksons."),
+    ("Bez [[Jermaine'a||Dżermejna]] zespół nazywał się odtąd [[The Jacksons||Ze Dżeksnz]].", "Without Jermaine, the group was now called The Jacksons."),
     ("Na zdjęciu z [[1976||tysiąc dziewięćset siedemdziesiątego szóstego]] roku stoją obok [[Joeya Bishopa||Dżoja Biszopa]].", "In the photo from [[1976||nineteen seventy-six]] they stand beside Joey Bishop."),
-    ("W [[1978||tysiąc dziewięćset siedemdziesiątym ósmym]] roku wystąpił jako Strach na Wróble w filmie „[[The Wiz||Dze Wiz]]”.", "In [[1978||nineteen seventy-eight]] he appeared as the Scarecrow in the film The Wiz."),
+    ("W [[1978||tysiąc dziewięćset siedemdziesiątym ósmym]] roku wystąpił w roli Stracha na Wróble w filmie „[[The Wiz||Ze Wiz]]”.", "In [[1978||nineteen seventy-eight]] he appeared as the Scarecrow in the film The Wiz."),
  ], shots=[("s04", [0, 1, 2], "in"), ("s05", [3, 4, 5], "in")]),
  dict(id="c3", n=3, name=("24–26 lat", "Ages 24–26"), pairs=[
     ("W [[1979||tysiąc dziewięćset siedemdziesiątym dziewiątym]] roku album „[[Off the Wall||Of de Łol]]” przyniósł mu przełom.", "In [[1979||nineteen seventy-nine]] the album Off the Wall brought his breakthrough."),
     ("Jako pierwszy artysta solowy miał z jednej płyty cztery piosenki w pierwszej dziesiątce.", "He was the first solo artist with four top ten hits from one album."),
     ("To zdjęcie promocyjne pochodzi z lat [[1983–84||tysiąc dziewięćset osiemdziesiątego trzeciego i osiemdziesiątego czwartego]].", "This publicity photo is from [[1983–84||nineteen eighty-three or eighty-four]]."),
-    ("Dwudziestego piątego marca [[1983||tysiąc dziewięćset osiemdziesiątego trzeciego]] roku, w programie rocznicowym [[Motown||Motałn]], pokazał po raz pierwszy [[moonwalk||munłok]].", "On the twenty-fifth of March [[1983||nineteen eighty-three]], on the Motown anniversary special, he first showed the moonwalk."),
+    ("Dwudziestego piątego marca [[1983||tysiąc dziewięćset osiemdziesiątego trzeciego]] roku, w programie rocznicowym [[Motown||Motałn]], pokazał po raz pierwszy [[moonwalk||munłouk]].", "On the twenty-fifth of March [[1983||nineteen eighty-three]], on the Motown anniversary special, he first showed the moonwalk."),
     ("Dwudziestego ósmego lutego [[1984||tysiąc dziewięćset osiemdziesiątego czwartego]] roku dostał osiem nagród [[Grammy||Gremi]] podczas jednej gali.", "On the twenty-eighth of February [[1984||nineteen eighty-four]] he won eight Grammy Awards in one night."),
     ("W tym samym roku ruszył z braćmi w trasę „[[Victory||Wiktori]]”.", "That same year he went on the Victory tour with his brothers."),
     ("To zdjęcie z koncertu w [[Kansas City||Kenzas Siti]] pochodzi z lipca [[1984||tysiąc dziewięćset osiemdziesiątego czwartego]] roku.", "This concert photo from Kansas City is from July [[1984||nineteen eighty-four]]."),
     ("Podczas kręcenia reklamy [[Pepsi||Pepsi]] w tym roku doznał oparzeń drugiego stopnia skóry głowy.", "While filming a Pepsi commercial that year he suffered second-degree burns to his scalp."),
  ], shots=[("s06", [0, 1, 2], "in"), ("s07", [3, 4], "in"), ("s08", [5], "in"), ("s09", [6, 7], "out")]),
  dict(id="c4", n=4, name=("28–31 lat", "Ages 28–31"), pairs=[
-    ("W [[1987||tysiąc dziewięćset osiemdziesiątym siódmym]] roku wydał album „[[Bad||Bed]]”.", "In [[1987||nineteen eighty-seven]] he released the album Bad."),
+    ("W [[1987||tysiąc dziewięćset osiemdziesiątym siódmym]] roku wydał [[album „Bad”||kolejny album]].", "In [[1987||nineteen eighty-seven]] he released the album Bad."),
     ("To zdjęcie promocyjne pochodzi z tego samego roku.", "This publicity photo is from the same year."),
-    ("Trasa „[[Bad||Bed]]” obejmowała sto dwadzieścia trzy koncerty dla ponad czterech milionów widzów.", "The Bad tour was one hundred and twenty-three concerts for more than four million people."),
+    ("[[Trasa „Bad”||Trasa promująca ten album]] obejmowała sto dwadzieścia trzy koncerty dla ponad czterech milionów widzów.", "The Bad tour was one hundred and twenty-three concerts for more than four million people."),
     ("W kwietniu [[1990||tysiąc dziewięćset dziewięćdziesiątego]] roku spotkał się w Gabinecie Owalnym z prezydentem [[George'em Bushem||Dżordżem Buszem]].", "In April [[1990||nineteen ninety]] he met President [[George H. W. Bush||George Herbert Walker Bush]] in the Oval Office."),
     ("Miał wtedy trzydzieści jeden lat.", "He was thirty-one."),
     ("W [[1991||tysiąc dziewięćset dziewięćdziesiątym pierwszym]] roku wydał album „[[Dangerous||Dejndżeres]]”, a w [[1995||tysiąc dziewięćset dziewięćdziesiątym piątym]] roku „[[HIStory||Histori]]”.", "In [[1991||nineteen ninety-one]] he released Dangerous, and in [[1995||nineteen ninety-five]] HIStory."),
@@ -93,7 +93,7 @@ CH = [
 ]
 OUTRO = [
     ("Z dzieciństwa i z ostatnich osiemnastu lat jego życia nie znaleziono wolnych zdjęć nadających się do tego filmu.", "No free photos suitable for this film were found from his childhood or from the last eighteen years of his life."),
-    ("Które zdjęcie pokazuje według ciebie prawdziwego Michaela Jacksona?", "Which photo shows the real Michael Jackson, in your view?"),
+    ("Które zdjęcie pokazuje według ciebie prawdziwego [[Michaela Jacksona||Majkla Dżeksona]]?", "Which photo shows the real Michael Jackson, in your view?"),
 ]
 OUTRO_SHOTS = [("s00", [0], "out"), ("s06", [1], "in")]
 LANGS = ("pl", "en")
