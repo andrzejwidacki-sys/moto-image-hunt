@@ -1,0 +1,22 @@
+[
+ {
+  "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Taylor_1973.jpg",
+  "file": "00-commons-wikimedia-org-wiki-file-elizabeth-taylor-1973-jpg.txt",
+  "error": "<HTTPError 429: 'We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)'>"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/File:Famous_American_actress_Elizabeth_Taylor_arrived_in_Israel_(FL45753657).jpg",
+  "file": "01-commons-wikimedia-org-wiki-file-famous-american-actress-elizabeth-tayl.txt",
+  "error": "<HTTPError 429: 'We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)'>"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/File:Famous_actress_Elizabeth_Taylor_meeting_with_Ofira_Navon,_wife_of_President_of_Israel,_Yitzhak_Navon_(FL45866188).jpg",
+  "file": "02-commons-wikimedia-org-wiki-file-famous-actress-elizabeth-taylor-meetin.txt",
+  "error": "<HTTPError 429: 'We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)'>"
+ },
+ {
+  "url": "https://commons.wikimedia.org/wiki/File:Elizabeth_Taylor36.JPG",
+  "file": "03-commons-wikimedia-org-wiki-file-elizabeth-taylor36-jpg.txt",
+  "error": "<HTTPError 429: 'We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde)'>"
+ }
+]
