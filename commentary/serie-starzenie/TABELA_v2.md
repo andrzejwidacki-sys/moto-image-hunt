@@ -10,7 +10,7 @@ Kolumny: liczba wolnych zdjęć z datą w przedziałach wieku; „pokryte” = p
 |---|---|---|---|---|---|---|---|---|---|
 | Winston Churchill | 1874–1965 | 10 | 3 | 19 | 7 | 164 | 5 z 5 | 613 / 256 | gotowy #14 (PL+EN, 11.12.2026) |
 | Albert Einstein | 1879–1955 | 5 | 7 | 22 | 75 | 4 | 5 z 5 | 407 / 147 | gotowy #12 |
-| Elizabeth Taylor | 1932–2011 | 4 | 10 | 51 | 17 | 3 | 5 z 5 | 268 / 89 | do zrobienia |
+| Elizabeth Taylor | 1932–2011 | 4 | 10 | 51 | 17 | 3 | 5 z 5 | 268 / 89 | gotowy #21 (kształt 9–55 lat) |
 | Shirley Temple | 1928–2014 | 19 | 5 | 15 | 8 | 5 | 5 z 5 | 154 / 58 | gotowy #10 |
 | Muhammad Ali | 1942–2016 | 0 | 24 | 139 | 28 | 16 | 4 z 5 | 446 / 223 | gotowy #16 (PL+EN, 14.12.2026) |
 | Elizabeth II | 1926–2022 | 9 | 0 | 16 | 17 | 54 | 4 z 5 | 359 / 100 | gotowy #11 |
