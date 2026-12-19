@@ -65,7 +65,7 @@ def li_of(lang):
     return LI[lang]
 
 
-PAD = {("pl", "v19c3"): {5: 1.3}, ("en", "v19c1"): {7: 0.9, 8: 0.4}, ("en", "v19c3"): {5: 1.8}, ("en", "v19c5"): {7: 0.4}}
+PAD = {}
 
 SPLICE = {}
 

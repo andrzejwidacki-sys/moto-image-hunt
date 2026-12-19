@@ -65,7 +65,7 @@ CH = [
     ("W tym samym roku, mając osiemnaście lat, wystąpiła w filmie „Ojciec panny młodej”.", "In the same year, at eighteen, she appeared in the film Father of the Bride."),
     ("W maju wyszła za mąż za [[Conrada Hiltona||Konrada Hiltona]].", "In May she married Conrad Hilton."),
     ("To małżeństwo zakończyło się w [[1951||tysiąc dziewięćset pięćdziesiątym pierwszym]] roku.", "That marriage ended in [[1951||nineteen fifty-one]]."),
- ], shots=[("s02", [0, 1], "in"), ("s03", [2, 3], "in"), ("s04", [4, 5, 6, 7], "in")]),
+ ], shots=[("s02", [0, 1], "in"), ("s03", [2, 3], "in"), ("s04", [4, 5], "in"), ("s04#2", [6, 7], "out")]),
  dict(id="c3", n=3, name=("19–29 lat", "Ages 19–29"), pairs=[
     ("Ten portret z [[1952||tysiąc dziewięćset pięćdziesiątego drugiego]] roku wykonał [[Philippe Halsman||Filip Halsman]].", "[[Philippe Halsman||Fillip Halzmin]] took this portrait in [[1952||nineteen fifty-two]]."),
     ("W tym roku jej mężem został [[Michael Wilding||Majkl Wilding]].", "That year she married Michael Wilding."),
@@ -76,7 +76,7 @@ CH = [
     ("Na zdjęciu z marca [[1961||tysiąc dziewięćset sześćdziesiątego pierwszego]] roku ma dwadzieścia dziewięć lat.", "In the photo from March [[1961||nineteen sixty-one]] she is twenty-nine."),
     ("W tym roku dostała pierwszego [[Oscara||Oskara]], za film „[[Butterfield 8||Baterfild Ejt]]”.", "That year she won her first Oscar, for the film [[Butterfield 8||Butterfield Eight]]."),
     ("Od [[1957||tysiąc dziewięćset pięćdziesiątego siódmego]] roku była trzy razy z rzędu nominowana do tej nagrody.", "From [[1957||nineteen fifty-seven]] she had been nominated for it three years in a row."),
- ], shots=[("s05", [0, 1], "in"), ("s06", [2], "in"), ("s07", [3, 4, 5], "in"), ("s08", [6, 7, 8], "in")]),
+ ], shots=[("s05", [0, 1], "in"), ("s06", [2], "in"), ("s07", [3, 4], "in"), ("s07#2", [5], "out"), ("s08", [6, 7, 8], "in")]),
  dict(id="c4", n=4, name=("31–39 lat", "Ages 31–39"), pairs=[
     ("Za rolę w filmie „Kleopatra” z [[1963||tysiąc dziewięćset sześćdziesiątego trzeciego]] roku dostała milion dolarów.", "For her role in Cleopatra, in [[1963||nineteen sixty-three]], she was paid one million dollars."),
     ("Na planie poznała [[Richarda Burtona||Rycharda Bertona]].", "On the set she met Richard Burton."),
