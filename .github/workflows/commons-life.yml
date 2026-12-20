@@ -11,6 +11,14 @@ on:
         default: "1200"
       ns:
         default: "5"
+      depth:
+        default: "2"
+      viscap:
+        default: "40"
+      search:
+        default: "0"
+      minw_low:
+        default: "0"
 permissions:
   contents: write
 jobs:
@@ -23,6 +31,10 @@ jobs:
           PEOPLE: ${{ inputs.people }}
           MINW: ${{ inputs.minw }}
           NS: ${{ inputs.ns }}
+          DEPTH: ${{ inputs.depth }}
+          VISCAP: ${{ inputs.viscap }}
+          SEARCH: ${{ inputs.search }}
+          MINW_LOW: ${{ inputs.minw_low }}
           OUT: life-out
         run: python3 people/life.py 2>&1 | tee life-out.log || true
       - name: Publish

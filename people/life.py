@@ -4,6 +4,7 @@ import json, os, re, time, urllib.parse, urllib.request
 OUT = os.environ.get("OUT", "life-out"); os.makedirs(OUT, exist_ok=True)
 UA = "life-coverage/1.0 (https://github.com/andrzejwidacki-sys/moto-image-hunt; licence-checked commentary video project)"
 PEOPLE = json.loads(os.environ["PEOPLE"]); MINW = int(os.environ.get("MINW", "1200")); CAP = int(os.environ.get("CAP", "700"))
+DEPTH = int(os.environ.get("DEPTH", "2")); VISCAP = int(os.environ.get("VISCAP", "40")); SEARCH = int(os.environ.get("SEARCH", "0")); MINW_LOW = int(os.environ.get("MINW_LOW", "0")) or MINW
 def get(url):
     err = None
     for i in range(4):
@@ -44,7 +45,7 @@ def resolve(nm):
 SKIP = re.compile(r"(?i)grave|statue|stamp|poster|memorial|museum|popular culture|impersonat|wax|tribute|album|discograph|book|video|concert|film|movie|television|tv |cover|signature|autograph|logo|monument|mural|sculpture|bust|plaque|street|house|home|portrait of|paintings?|drawings?|caricature|fan|tomb|funeral|cemetery|family|graceland|disc|record|single|song")
 def files_of(cat, cap):
     seen = {}; todo = [(cat, 0)]; visited = set()
-    while todo and len(seen) < cap and len(visited) < 40:
+    while todo and len(seen) < cap and len(visited) < VISCAP:
         c, d = todo.pop(0)
         if c in visited: continue
         visited.add(c); cont = {}
@@ -61,7 +62,7 @@ def files_of(cat, cap):
                     restr=strip(md.get("Restrictions", {}).get("value", "")), page=ii.get("descriptionurl", ""), cat=c)
             if "continue" in r: cont = r["continue"]
             else: break
-        if d < 2:
+        if d < DEPTH:
             try:
                 r = capi(action="query", list="categorymembers", cmtitle="Category:" + c, cmtype="subcat", cmlimit=60)
                 for m in r.get("query", {}).get("categorymembers", []):
@@ -69,6 +70,22 @@ def files_of(cat, cap):
                     if not SKIP.search(n): todo.append((n, d + 1))
             except Exception as ex: print("  FAIL subcat", c, ex)
     return list(seen.values()), sorted(visited)
+def search_files(label, cap):
+    seen = {}; cont = {}
+    while len(seen) < cap:
+        try: r = capi(action="query", generator="search", gsrsearch='"%s" filetype:bitmap' % label, gsrnamespace=6, gsrlimit=50, prop="imageinfo", iiprop="url|size|mime|extmetadata",
+                      iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|ImageDescription|DateTimeOriginal|DateTime|Restrictions", **cont)
+        except Exception as ex: print("  FAIL search", label, ex); break
+        for pg in r.get("query", {}).get("pages", []) or []:
+            ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
+            if ii.get("mime", "") not in ("image/jpeg", "image/png", "image/tiff", "image/webp"): continue
+            lic = md.get("LicenseShortName", {}).get("value", ""); lu = md.get("LicenseUrl", {}).get("value", "")
+            seen[pg["title"]] = dict(pid=pg.get("pageid"), title=pg["title"], w=ii.get("width", 0), h=ii.get("height", 0), lic=lic, k=klass(lic, lu), artist=strip(md.get("Artist", {}).get("value", ""))[:70],
+                date=strip(md.get("DateTimeOriginal", {}).get("value", "") or md.get("DateTime", {}).get("value", ""))[:30], desc=strip(md.get("ImageDescription", {}).get("value", ""))[:140],
+                restr=strip(md.get("Restrictions", {}).get("value", "")), page=ii.get("descriptionurl", ""), cat="(search)")
+        if "continue" in r: cont = r["continue"]
+        else: break
+    return list(seen.values())
 def depicts(pids, qid):
     res = set()
     for i in range(0, len(pids), 50):
@@ -90,13 +107,18 @@ for nm in PEOPLE:
     print(f"== {nm} -> {p['qid']} {p['label']} | {p['desc']} | {p['birth']}-{p['death']} | cat={p['cat']}", flush=True)
     if not p["cat"] or not p["birth"]: p["note"] = "brak kategorii lub daty urodzenia"; out.append(p); continue
     fs, vis = files_of(p["cat"], CAP); p["files_total"] = len(fs); p["cats_visited"] = len(vis)
-    end = p["death"] or 2026; ok = [f for f in fs if f["k"] in ("CC0", "PD", "BY") and not f["restr"] and f["w"] >= MINW]
+    for f in fs: f["src"] = "cat"
+    if SEARCH:
+        have = {f["title"] for f in fs}; ex = [f for f in search_files(p["label"], 300) if f["title"] not in have]
+        for f in ex: f["src"] = "search"
+        p["search_extra_files"] = len(ex); fs = fs + ex
+    end = p["death"] or 2026; ok = [f for f in fs if f["k"] in ("CC0", "PD", "BY") and not f["restr"] and f["w"] >= MINW_LOW]
     p["usable_licence_size"] = len(ok); p["unlicensed_or_other"] = sum(1 for f in fs if f["k"] not in ("CC0", "PD", "BY"))
     dep = depicts([f["pid"] for f in ok if f.get("pid")], p["qid"]); p["depicts_count"] = len(dep)
     toks = [t.lower() for t in re.split(r"[\s,]+", p["label"]) if len(t) > 2]; sur = (p["label"].split(",")[0].split()[-1] if "," not in p["label"] else p["label"].split(",")[0]).lower()
     for f in ok:
         tx = (f["title"] + " " + f["desc"]).lower()
-        f["ev"] = "depicts" if f.get("pid") in dep else ("name" if (p["label"].lower() in tx or sur in tx) else "")
+        f["ev"] = "depicts" if f.get("pid") in dep else ("name" if (p["label"].lower() in tx or (sur in tx and f.get("src") != "search")) else "")
         f["poster"] = bool(re.search(r"(?i)poster|promo|publicity|lobby|cover|magazine|stamp", f["title"]))
     ok_all = len(ok); ok = [f for f in ok if f["ev"]]; p["usable_with_evidence"] = len(ok); p["usable_licence_size"] = ok_all
     b = {k: [] for k, _, _ in BK}; und = 0
@@ -108,7 +130,8 @@ for nm in PEOPLE:
         for k, lo, hi in BK:
             if lo <= a <= hi: b[k].append(f)
     p["undated_or_out_of_life"] = und
-    p["buckets"] = {k: dict(n=len(v), n_date=sum(1 for x in v if x["ysrc"] == "date"), n_photo=sum(1 for x in v if not x["poster"]), sample=[dict(ev=x["ev"], ysrc=x["ysrc"], poster=x["poster"], k=x["k"], title=x["title"], year=x["year"], age=x["age"], lic=x["lic"], artist=x["artist"], w=x["w"], h=x["h"], page=x["page"]) for x in sorted(v, key=lambda x: (x["poster"], x["ysrc"] != "date", x["ev"] != "depicts", -x["w"]))[:int(os.environ.get("NS", "5"))]]) for k, v in b.items()}
+    p["buckets"] = {k: dict(n=sum(1 for x in v if x["w"] >= MINW), n_low=len(v), n_cat=sum(1 for x in v if x["w"] >= MINW and x.get("src") == "cat"), n_date=sum(1 for x in v if x["ysrc"] == "date"), n_photo=sum(1 for x in v if not x["poster"]), sample=[dict(ev=x["ev"], ysrc=x["ysrc"], poster=x["poster"], k=x["k"], title=x["title"], year=x["year"], age=x["age"], lic=x["lic"], artist=x["artist"], w=x["w"], h=x["h"], page=x["page"]) for x in sorted(v, key=lambda x: (x["w"] < MINW, x["poster"], x["ysrc"] != "date", x["ev"] != "depicts", -x["w"]))[:int(os.environ.get("NS", "5"))]]) for k, v in b.items()}
+    p["all"] = [[f["title"], f.get("year"), f.get("age"), f["k"], f["w"], f["h"], f["ev"], int(f["poster"]), f.get("src", "cat"), f["ysrc"]] for f in ok if f.get("year")]
     print("   ", p["files_total"], "plików;", len(ok), "użytecznych;", {k: v["n"] for k, v in p["buckets"].items()}, flush=True)
     out.append(p); json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
 json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
