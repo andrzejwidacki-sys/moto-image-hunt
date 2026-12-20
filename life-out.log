@@ -1,0 +1,36 @@
+== Katharine Hepburn|Q56016 -> Q56016 Katharine Hepburn | American actress (1907–2003) | 1907-2003 | cat=Katharine Hepburn
+    166 plików; 42 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 27, '40-59': 2, '60+': 0}
+== Jane Fonda|Q41142 -> Q41142 Jane Fonda | American actress and activist | 1937-None | cat=Jane Fonda
+  FAIL subcat Jane Fonda in 1993 HTTP Error 429: Too Many Requests
+    202 plików; 63 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 13, '40-59': 9, '60+': 20}
+== Jodie Foster|Q41351 -> Q41351 Jodie Foster | American actress and filmmaker (born 1962) | 1962-None | cat=Jodie Foster
+    147 plików; 49 użytecznych; {'0-12': 1, '13-19': 1, '20-39': 3, '40-59': 1, '60+': 32}
+RESOLVE FAIL George H. W. Bush@1924 HTTP Error 429: Too Many Requests
+== Charles de Gaulle@1890 -> Q2042 Charles de Gaulle | French general and statesman (1890–1970) | 1890-1970 | cat=Charles de Gaulle
+  FAIL subcat Charles de Gaulle in 1943 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    671 plików; 247 użytecznych; {'0-12': 2, '13-19': 2, '20-39': 3, '40-59': 72, '60+': 45}
+== Jacqueline Kennedy Onassis@1929 -> Q165421 Jacqueline Kennedy Onassis | First Lady of the United States from 1961 to 1963 (1929–1994) | 1929-1994 | cat=Jacqueline Kennedy Onassis
+  FAIL search haswbstatement:P180=Q165421 HTTP Error 429: Too Many Requests
+    703 plików; 171 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 64, '40-59': 0, '60+': 0}
+== Walt Disney@1901 -> Q8704 Walt Disney | American animator, producer, director, screenwriter, voice actor and entrepreneur, founder of The Walt Disney Company (1901–1966) | 1901-1966 | cat=Walt Disney
+  FAIL subcat Walt Disney in 1941 HTTP Error 429: Too Many Requests
+    705 plików; 136 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 20, '40-59': 20, '60+': 8}
+== Johnny Cash@1932 -> Q42775 Johnny Cash | American country singer (1932–2003) | 1932-2003 | cat=Johnny Cash
+  depicts FAIL HTTP Error 429: Too Many Requests
+    186 plików; 97 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 46, '40-59': 9, '60+': 1}
+== Barbra Streisand@1942 -> Q4636 Barbra Streisand | American singer and actress (born 1942) | 1942-None | cat=Barbra Streisand
+    275 plików; 90 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 10, '40-59': 54, '60+': 8}
+== Ennio Morricone@1928 -> Q23848 Ennio Morricone | Italian composer, orchestrator and conductor (1928–2020) | 1928-2020 | cat=Ennio Morricone
+    63 plików; 14 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 0, '60+': 7}
+== Buster Keaton@1895 -> Q103949 Buster Keaton | American actor, comedian and filmmaker | 1895-1966 | cat=Buster Keaton
+    37 plików; 43 użytecznych; {'0-12': 3, '13-19': 2, '20-39': 23, '40-59': 0, '60+': 2}
+== Natalie Portman@1981 -> Q37876 None | Israeli and American actress (born 1981) | 1981-None | cat=Natalie Portman
+Traceback (most recent call last):
+  File "/home/runner/work/moto-image-hunt/moto-image-hunt/people/life.py", line 129, in <module>
+    toks = [t.lower() for t in re.split(r"[\s,]+", p["label"]) if len(t) > 2]; sur = (p["label"].split(",")[0].split()[-1] if "," not in p["label"] else p["label"].split(",")[0]).lower()
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/re/__init__.py", line 267, in split
+    return _compile(pattern, flags).split(string, maxsplit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
