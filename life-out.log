@@ -1,0 +1,40 @@
+RESOLVE FAIL Drew Barrymore|Q676094 HTTP Error 429: Too Many Requests
+== Mickey Rooney|Q104081 -> Q104081 Mickey Rooney | American actor (1920–2014) | 1920-2014 | cat=Mickey Rooney
+  FAIL Mickey Rooney by decade HTTP Error 429: Too Many Requests
+  FAIL subcat Mickey Rooney in the 1940s HTTP Error 429: Too Many Requests
+  FAIL Mickey Rooney in the 2010s HTTP Error 429: Too Many Requests
+  FAIL Mickey Rooney in 1940 HTTP Error 429: Too Many Requests
+  FAIL Mickey Rooney in 1950 HTTP Error 429: Too Many Requests
+  FAIL Mickey Rooney in 1963 HTTP Error 429: Too Many Requests
+  FAIL Mickey Rooney in 2002 HTTP Error 429: Too Many Requests
+  FAIL subcat Mickey Rooney in 2013 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    114 plików; 42 użytecznych; {'0-12': 0, '13-19': 4, '20-39': 8, '40-59': 3, '60+': 11}
+== Diana, Princess of Wales|Q9685 -> Q9685 Diana, Princess of Wales | member of the British royal family and Princess of Wales (1961–1997) | 1961-1997 | cat=Diana, Princess of Wales
+  FAIL Belongings of Diana, Princess of Wales HTTP Error 429: Too Many Requests
+  FAIL subcat Diana, Princess of Wales in 1983 HTTP Error 429: Too Many Requests
+  FAIL subcat Diana, Princess of Wales in 1997 HTTP Error 429: Too Many Requests
+  FAIL subcat Heraldic banners of Diana, Princess of Wales HTTP Error 429: Too Many Requests
+  FAIL Queen Mary’s Lover’s Knot Tiara HTTP Error 429: Too Many Requests
+  FAIL search "Diana, Princess of Wales" filetype:bitmap HTTP Error 429: Too Many Requests
+    276 plików; 66 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 33, '40-59': 0, '60+': 0}
+== Richard Nixon@1913 -> Q9588 Richard Nixon | president of the United States from 1969 to 1974 (1913–1994) | 1913-1994 | cat=Richard Nixon
+  FAIL Richard Nixon HTTP Error 429: Too Many Requests
+  FAIL Monica E. Crowley HTTP Error 429: Too Many Requests
+  FAIL Bruce Givner HTTP Error 429: Too Many Requests
+  FAIL Richard Nixon with people HTTP Error 429: Too Many Requests
+  FAIL Richard Nixon presidential campaign, 1960 HTTP Error 429: Too Many Requests
+  FAIL subcat Richard Nixon gubernatorial campaign, 1962 HTTP Error 429: Too Many Requests
+  FAIL subcat Silent majority HTTP Error 429: Too Many Requests
+  FAIL Richard Nixon in 1947 HTTP Error 429: Too Many Requests
+  FAIL subcat Richard Nixon in 1953 HTTP Error 429: Too Many Requests
+  FAIL Richard Nixon in 1959 HTTP Error 429: Too Many Requests
+  FAIL subcat Richard Nixon in 1964 HTTP Error 429: Too Many Requests
+  FAIL Richard Nixon in 1969 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q9588 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    701 plików; 504 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 22, '40-59': 268, '60+': 38}
+RESOLVE FAIL Vladimir Putin@1952 HTTP Error 429: Too Many Requests
+== Kamala Harris@1964 -> Q10853588 Kamala Harris | Vice President of the United States from 2021 to 2025 | 1964-None | cat=Kamala Harris
