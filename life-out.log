@@ -1,0 +1,56 @@
+RESOLVE FAIL Elizabeth II|Q9682 HTTP Error 429: Too Many Requests
+== Bob Marley|Q409 -> Q409 Bob Marley | Jamaican reggae musician (1945–1981) | 1945-1981 | cat=Bob Marley
+  FAIL subcat Bob Marley and the Wailing Wailers in Zürich in 1980 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    163 plików; 45 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 9, '40-59': 0, '60+': 0}
+== Harrison Ford|Q81328 -> Q81328 Harrison Ford | American actor (born 1942) | 1942-None | cat=Harrison Ford
+  FAIL Harrison Ford with objects HTTP Error 429: Too Many Requests
+  FAIL subcat Harrison Ford with objects HTTP Error 429: Too Many Requests
+  FAIL Harrison Ford in 1977 HTTP Error 429: Too Many Requests
+  FAIL subcat Harrison Ford in 2015 HTTP Error 429: Too Many Requests
+  FAIL subcat Harrison Ford holding objects HTTP Error 429: Too Many Requests
+    127 plików; 21 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 0, '60+': 11}
+== Hillary Clinton@1947 -> Q6294 Hillary Clinton | American politician and diplomat (born 1947) | 1947-None | cat=Hillary Rodham Clinton
+  FAIL Hillary Rodham Clinton by activity HTTP Error 429: Too Many Requests
+  FAIL Black and white images of Hillary Rodham Clinton HTTP Error 429: Too Many Requests
+  FAIL Awards and honors received by Hillary Clinton HTTP Error 429: Too Many Requests
+  FAIL subcat Hillary Rodham Clinton hands HTTP Error 429: Too Many Requests
+  FAIL subcat Texts from Hillary HTTP Error 429: Too Many Requests
+  FAIL Hillary Rodham Clinton with the national flag of the United States HTTP Error 429: Too Many Requests
+  FAIL Hillary Rodham Clinton wearing coats HTTP Error 429: Too Many Requests
+  FAIL subcat Hillary Rodham Clinton wearing hats HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q6294 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    703 plików; 465 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 99, '60+': 286}
+RESOLVE FAIL Margaret Thatcher@1925 HTTP Error 429: Too Many Requests
+== Emmanuel Macron@1977 -> Q3052772 Emmanuel Macron | President of France and Co-Prince of Andorra since 2017 | 1977-None | cat=Emmanuel Macron
+  FAIL Maps related to Emmanuel Macron HTTP Error 429: Too Many Requests
+  FAIL Portrait photographs of Emmanuel Macron HTTP Error 429: Too Many Requests
+  FAIL Emmanuel Macron shaking hands HTTP Error 429: Too Many Requests
+  FAIL Emmanuel Macron at the Palais de l'Élysée HTTP Error 429: Too Many Requests
+  FAIL National flag of France (1974–2020) HTTP Error 429: Too Many Requests
+  FAIL subcat Emmanuel Macron in 2019 HTTP Error 429: Too Many Requests
+  FAIL Jean-Claude Juncker with foreign politicians HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    732 plików; 605 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 26, '40-59': 545, '60+': 0}
+== Carl Sagan@1934 -> Q410 Carl Sagan | American astrophysicist, cosmologist and author (1934–1996) | 1934-1996 | cat=Carl Sagan
+  FAIL Donald Kennedy HTTP Error 429: Too Many Requests
+    137 plików; 11 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 2, '40-59': 3, '60+': 0}
+== Mick Jagger@1943 -> Q128121 Mick Jagger | British singer and songwriter; vocalist of The Rolling Stones | 1943-None | cat=Mick Jagger
+  FAIL Stargroves HTTP Error 429: Too Many Requests
+  FAIL Mick Jagger in 1974 HTTP Error 429: Too Many Requests
+  FAIL Mick Jagger in 2014 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q128121 HTTP Error 429: Too Many Requests
+    368 plików; 139 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 31, '40-59': 0, '60+': 95}
+== Ariana Grande@1993 -> Q151892 Ariana Grande | American singer-songwriter and actress (born 1993) | 1993-None | cat=Ariana Grande
+  FAIL Ariana Grande HTTP Error 429: Too Many Requests
+  FAIL subcat Ariana Grande in 2024 HTTP Error 429: Too Many Requests
+  FAIL search "Ariana Grande" filetype:bitmap HTTP Error 429: Too Many Requests
+    170 plików; 86 użytecznych; {'0-12': 0, '13-19': 2, '20-39': 62, '40-59': 0, '60+': 0}
+== Lionel Richie@1949 -> Q26695 Lionel Richie | American singer, songwriter and actor | 1949-None | cat=Lionel Richie
+  FAIL Lionel Richie in 2008 HTTP Error 429: Too Many Requests
+  FAIL search "Lionel Richie" filetype:bitmap HTTP Error 429: Too Many Requests
+    159 plików; 60 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 3, '40-59': 0, '60+': 55}
+== Alfred Hitchcock@1899 -> Q7374 Alfred Hitchcock | British filmmaker (1899–1980) | 1899-1980 | cat=Alfred Hitchcock
