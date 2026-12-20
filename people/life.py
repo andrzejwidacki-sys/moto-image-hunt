@@ -29,8 +29,16 @@ def claim_year(c, pid):
     try: return int(c["claims"][pid][0]["mainsnak"]["datavalue"]["value"]["time"][1:5])
     except Exception: return None
 def resolve(nm):
-    q = None
+    q = None; hint = None
+    if "@" in nm: nm, hint = nm.split("@", 1); hint = int(hint)
     if "|" in nm: nm, q = nm.split("|", 1)
+    if not q and hint:
+        r = wapi(action="wbsearchentities", search=nm, language="en", type="item", limit=12)
+        ids = [e["id"] for e in r.get("search", [])]
+        if ids:
+            ents = wapi(action="wbgetentities", ids="|".join(ids), props="claims", languages="en")["entities"]
+            for i in ids:
+                if claim_year(ents[i], "P569") == hint and "P373" in ents[i].get("claims", {}): q = i; break
     if not q:
         r = wapi(action="wbsearchentities", search=nm, language="en", type="item", limit=7)
         for e in r.get("search", []):
