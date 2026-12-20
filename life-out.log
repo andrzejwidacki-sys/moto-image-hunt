@@ -1,0 +1,60 @@
+RESOLVE FAIL Krystyna Janda|Q272433 HTTP Error 429: Too Many Requests
+== Rita Hayworth|Q42745 -> Q42745 Rita Hayworth | American actress (1918–1987) | 1918-1987 | cat=Rita Hayworth
+  FAIL subcat Rita Hayworth in 1931 HTTP Error 429: Too Many Requests
+  FAIL Rita Hayworth in 1943 HTTP Error 429: Too Many Requests
+  FAIL Rita Hayworth in 1954 HTTP Error 429: Too Many Requests
+  FAIL subcat Rita Hayworth in 1954 HTTP Error 429: Too Many Requests
+  FAIL Rita Hayworth in 1956 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    188 plików; 96 użytecznych; {'0-12': 0, '13-19': 4, '20-39': 47, '40-59': 11, '60+': 0}
+== Gregory Peck|Q108366 -> Q108366 Gregory Peck | American actor (1916–2003) | 1916-2003 | cat=Gregory Peck
+  FAIL subcat Gregory Peck in the 1960s HTTP Error 429: Too Many Requests
+  FAIL Gregory Peck in 1946 HTTP Error 429: Too Many Requests
+  FAIL Gregory Peck in 1957 HTTP Error 429: Too Many Requests
+  FAIL subcat Gregory Peck in 1973 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q108366 HTTP Error 429: Too Many Requests
+    280 plików; 93 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 29, '40-59': 22, '60+': 6}
+== Donald Trump@1946 -> Q22686 Donald Trump | President of the United States (2017–2021; since 2025) | 1946-None | cat=Donald Trump
+  FAIL Donald Trump by activity HTTP Error 429: Too Many Requests
+  FAIL subcat Anti-Trump signage HTTP Error 429: Too Many Requests
+  FAIL Documents related to Donald Trump HTTP Error 429: Too Many Requests
+  FAIL Donald Trump hands HTTP Error 429: Too Many Requests
+  FAIL Donald Trump with people HTTP Error 429: Too Many Requests
+  FAIL subcat Scarecrows of Donald Trump HTTP Error 429: Too Many Requests
+  FAIL Donald Trump supporters HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q22686 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    714 plików; 235 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 4, '40-59': 0, '60+': 186}
+== Lech Wałęsa@1943 -> Q444 Lech Wałęsa | President of Poland from 1990 to 1995 (born 1943) | 1943-None | cat=Lech Wałęsa
+  FAIL Lech Wałęsa HTTP Error 429: Too Many Requests
+  FAIL subcat Polish presidents avenue in Łeba HTTP Error 429: Too Many Requests
+  FAIL subcat Lech Wałęsa in 1985 HTTP Error 429: Too Many Requests
+  FAIL Lech Wałęsa in 2002 HTTP Error 429: Too Many Requests
+  FAIL Lech Wałęsa in 2013 HTTP Error 429: Too Many Requests
+  FAIL Gdańsk Lech Wałęsa Airport HTTP Error 429: Too Many Requests
+  FAIL Lech Wałęsa at European People's Party Congress in 2009 HTTP Error 429: Too Many Requests
+  FAIL Gdańsk-Rębiechowo border crossing HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    545 plików; 138 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 1, '60+': 122}
+== Colin Powell@1937 -> Q150851 Colin Powell | American general and diplomat (1937–2021) | 1937-2021 | cat=Colin Powell
+  FAIL subcat Colin Powell with microphones HTTP Error 429: Too Many Requests
+  FAIL subcat George W. Bush and Colin Powell HTTP Error 429: Too Many Requests
+  FAIL subcat Colin Powell in 1987 HTTP Error 429: Too Many Requests
+  FAIL subcat Colin Powell in 2001 HTTP Error 429: Too Many Requests
+  FAIL subcat Colin Powell in 2009 HTTP Error 429: Too Many Requests
+  FAIL subcat Colin Powell in 2018 HTTP Error 429: Too Many Requests
+  FAIL 2.7.13 Colin Powell Elementary School opening ceremony HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    449 plików; 200 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 38, '60+': 147}
+== David Attenborough@1926 -> Q183337 David Attenborough | British broadcaster and naturalist (born 1926) | 1926-None | cat=David Attenborough
+  FAIL subcat David Attenborough HTTP Error 429: Too Many Requests
+    12 plików; 7 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 3, '40-59': 0, '60+': 3}
+== Kurt Cobain@1967 -> Q8446 Kurt Cobain | American rock musician, singer and songwriter (1967–1994) | 1967-1994 | cat=Kurt Cobain
+  FAIL Kurt Cobain in 1981 HTTP Error 429: Too Many Requests
+    116 plików; 24 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 2, '40-59': 0, '60+': 0}
+== Eminem@1972 -> Q5608 Eminem | American rapper, record producer and actor | 1972-None | cat=Eminem
+  FAIL Eminem HTTP Error 429: Too Many Requests
+  FAIL Eminem in 2014 HTTP Error 429: Too Many Requests
+    63 plików; 26 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 6, '40-59': 17, '60+': 0}
+RESOLVE FAIL Dean Martin@1917 HTTP Error 429: Too Many Requests
+== John Wayne@1907 -> Q40531 John Wayne | American actor (1907–1979) | 1907-1979 | cat=John Wayne
