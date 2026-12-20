@@ -70,12 +70,12 @@ def files_of(cat, cap):
                     if not SKIP.search(n): todo.append((n, d + 1))
             except Exception as ex: print("  FAIL subcat", c, ex)
     return list(seen.values()), sorted(visited)
-def search_files(label, cap):
+def search_files(q, cap):
     seen = {}; cont = {}
     while len(seen) < cap:
-        try: r = capi(action="query", generator="search", gsrsearch='"%s" filetype:bitmap' % label, gsrnamespace=6, gsrlimit=50, prop="imageinfo", iiprop="url|size|mime|extmetadata",
+        try: r = capi(action="query", generator="search", gsrsearch=q, gsrnamespace=6, gsrlimit=50, prop="imageinfo", iiprop="url|size|mime|extmetadata",
                       iiextmetadatafilter="LicenseShortName|LicenseUrl|Artist|ImageDescription|DateTimeOriginal|DateTime|Restrictions", **cont)
-        except Exception as ex: print("  FAIL search", label, ex); break
+        except Exception as ex: print("  FAIL search", q, ex); break
         for pg in r.get("query", {}).get("pages", []) or []:
             ii = (pg.get("imageinfo") or [{}])[0]; md = ii.get("extmetadata", {})
             if ii.get("mime", "") not in ("image/jpeg", "image/png", "image/tiff", "image/webp"): continue
@@ -109,7 +109,10 @@ for nm in PEOPLE:
     fs, vis = files_of(p["cat"], CAP); p["files_total"] = len(fs); p["cats_visited"] = len(vis)
     for f in fs: f["src"] = "cat"
     if SEARCH:
-        have = {f["title"] for f in fs}; ex = [f for f in search_files(p["label"], 300) if f["title"] not in have]
+        have = {f["title"] for f in fs}; s1 = search_files("haswbstatement:P180=%s" % p["qid"], 600); s2 = search_files('"%s" filetype:bitmap' % p["label"], 300)
+        p["search_depicts_n"] = len(s1); p["search_text_n"] = len(s2); ex = []
+        for f in s1 + s2:
+            if f["title"] not in have: have.add(f["title"]); ex.append(f)
         for f in ex: f["src"] = "search"
         p["search_extra_files"] = len(ex); fs = fs + ex
     end = p["death"] or 2026; ok = [f for f in fs if f["k"] in ("CC0", "PD", "BY") and not f["restr"] and f["w"] >= MINW_LOW]
