@@ -1,0 +1,28 @@
+RESOLVE FAIL Elvis Presley|Q303 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Leonardo DiCaprio|Q38111 HTTP Error 429: Too Many Requests
+== John Paul II|Q989 -> Q989 John Paul II | pope, cardinal, bishop, priest, author | 1920-2005 | cat=Ioannes Paulus II
+  FAIL Ioannes Paulus II HTTP Error 429: Too Many Requests
+  FAIL Coats of arms of Ioannes Paulus II HTTP Error 429: Too Many Requests
+  FAIL subcat Bishops appointed by Ioannes Paulus II HTTP Error 429: Too Many Requests
+  FAIL subcat Good Friday Cross of Ioannes Paulus II HTTP Error 429: Too Many Requests
+  FAIL Relics of Ioannes Paulus II HTTP Error 429: Too Many Requests
+  FAIL Ioannes Paulus II in Burkina Faso HTTP Error 429: Too Many Requests
+  FAIL subcat Ioannes Paulus II in Ecuador HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q989 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    709 plików; 173 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 2, '40-59': 4, '60+': 73}
+== Macaulay Culkin|Q103578 -> Q103578 Macaulay Culkin | American actor and singer (born 1980) | 1980-None | cat=Macaulay Culkin
+    20 plików; 10 użytecznych; {'0-12': 4, '13-19': 0, '20-39': 1, '40-59': 2, '60+': 0}
+== Harry S. Truman@1884 -> Q11613 Harry S. Truman | politician and president of the United States from 1945 to 1953; (born 1884–1972) | 1884-1972 | cat=Harry S. Truman
+  FAIL Harry S. Truman at Democratic National Conventions HTTP Error 429: Too Many Requests
+  FAIL Documents related to Harry S. Truman HTTP Error 429: Too Many Requests
+  FAIL Harry S. Truman National Historic Site HTTP Error 429: Too Many Requests
+  FAIL Harry S. Truman in 1908 HTTP Error 429: Too Many Requests
+  FAIL subcat Harry S. Truman in 1944 HTTP Error 429: Too Many Requests
+  FAIL Harry S. Truman in 1946 HTTP Error 429: Too Many Requests
+  FAIL Harry S. Truman in 1947 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q11613 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    704 plików; 556 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 8, '40-59': 37, '60+': 224}
+== Queen Elizabeth The Queen Mother@1900 -> Q10633 Queen Elizabeth the Queen Mother | Queen consort of the United Kingdom from 1936 to 1952 (1900–2002) | 1900-2002 | cat=Queen Elizabeth, The Queen Mother
