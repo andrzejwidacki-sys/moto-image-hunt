@@ -1,0 +1,19 @@
+RESOLVE FAIL Betty White|Q373895 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Cary Grant|Q83410 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Taylor Swift|Q26876 HTTP Error 429: Too Many Requests
+RESOLVE FAIL George W. Bush@1946 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Pope Francis@1936 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Michelle Obama@1964 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Henry Ford@1863 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Jimi Hendrix@1942 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Céline Dion@1968 HTTP Error 429: Too Many Requests
+== Luciano Pavarotti@1935 -> Q37615 None | Italian operatic tenor (1935–2006) | 1935-2007 | cat=Luciano Pavarotti
+  FAIL search haswbstatement:P180=Q37615 HTTP Error 429: Too Many Requests
+Traceback (most recent call last):
+  File "/home/runner/work/moto-image-hunt/moto-image-hunt/people/life.py", line 129, in <module>
+    toks = [t.lower() for t in re.split(r"[\s,]+", p["label"]) if len(t) > 2]; sur = (p["label"].split(",")[0].split()[-1] if "," not in p["label"] else p["label"].split(",")[0]).lower()
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/re/__init__.py", line 267, in split
+    return _compile(pattern, flags).split(string, maxsplit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
