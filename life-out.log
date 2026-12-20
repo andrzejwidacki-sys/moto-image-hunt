@@ -1,0 +1,57 @@
+== Elizabeth Taylor|Q34851 -> Q34851 Elizabeth Taylor | British-American actress (1932–2011) | 1932-2011 | cat=Elizabeth Taylor
+  FAIL Elizabeth Taylor in 1960 HTTP Error 429: Too Many Requests
+  FAIL subcat Elizabeth Taylor in 1987 HTTP Error 429: Too Many Requests
+  FAIL John Warner in 1969 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q34851 HTTP Error 429: Too Many Requests
+  FAIL search "Elizabeth Taylor" filetype:bitmap HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    420 plików; 152 użytecznych; {'0-12': 4, '13-19': 10, '20-39': 50, '40-59': 23, '60+': 7}
+== Sophia Loren|Q43252 -> Q43252 Sophia Loren | Italian actress (born 1934) | 1934-None | cat=Sophia Loren
+  FAIL subcat 1965 Ferrari 275 GTS s/n 07287 HTTP Error 429: Too Many Requests
+  FAIL subcat Sophia Loren in the 2010s HTTP Error 429: Too Many Requests
+  FAIL Sophia Loren in 1963 HTTP Error 429: Too Many Requests
+  FAIL subcat Sophia Loren in 1985 HTTP Error 429: Too Many Requests
+  FAIL Sophia Loren in 2016 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    266 plików; 65 użytecznych; {'0-12': 0, '13-19': 3, '20-39': 32, '40-59': 2, '60+': 12}
+== Audrey Hepburn|Q42786 -> Q42786 Audrey Hepburn | British actress (1929–1993) | 1929-1993 | cat=Audrey Hepburn
+  FAIL PH-KCE (aircraft) HTTP Error 429: Too Many Requests
+  FAIL Audrey Hepburn in 1956 HTTP Error 429: Too Many Requests
+  FAIL Audrey Hepburn in 1991 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    401 plików; 134 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 98, '40-59': 1, '60+': 4}
+== Johnny Depp|Q37175 -> Q37175 Johnny Depp | American actor (born 1963) | 1963-None | cat=Johnny Depp
+  FAIL subcat Johnny Depp in 1995 HTTP Error 429: Too Many Requests
+  FAIL Johnny Depp in 2019 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    217 plików; 15 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 8, '60+': 1}
+== Mahatma Gandhi@1869 -> Q1001 Mahatma Gandhi | Indian independence activist (1869–1948) | 1869-1948 | cat=Mohandas K. Gandhi
+  FAIL Mohandas K. Gandhi HTTP Error 429: Too Many Requests
+  FAIL Mohandas K. Gandhi in art HTTP Error 429: Too Many Requests
+  FAIL subcat Literary works by Mohandas K. Gandhi HTTP Error 429: Too Many Requests
+  FAIL Mohandas K. Gandhi in India HTTP Error 429: Too Many Requests
+  FAIL subcat Mohandas K. Gandhi in the 1930s HTTP Error 429: Too Many Requests
+  FAIL Mohandas K. Gandhi in 1914 HTTP Error 429: Too Many Requests
+  FAIL Mohandas K. Gandhi in 1928 HTTP Error 429: Too Many Requests
+  FAIL subcat Mohandas K. Gandhi in 1939 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q1001 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    701 plików; 295 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 6, '40-59': 40, '60+': 130}
+== Indira Gandhi@1917 -> Q1149 Indira Gandhi | Prime Minister of India (1966-1977; 1980-1984) | 1917-1984 | cat=Indira Gandhi
+  FAIL subcat Quotations by Indira Gandhi HTTP Error 429: Too Many Requests
+  FAIL Indira Gandhi in 1961 HTTP Error 429: Too Many Requests
+  FAIL subcat Indira Gandhi in 1976 HTTP Error 429: Too Many Requests
+  FAIL subcat Indira Gandhi and Jawaharlal Nehru HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    315 plików; 105 użytecznych; {'0-12': 2, '13-19': 0, '20-39': 1, '40-59': 32, '60+': 14}
+== Bill Gates@1955 -> Q5284 Bill Gates | American businessman, investor, and philanthropist (born 1955) | 1955-None | cat=Bill Gates
+  FAIL Traf-O-Data HTTP Error 429: Too Many Requests
+  FAIL Bill Gates in 2004 HTTP Error 429: Too Many Requests
+  FAIL Bill Gates in 2013 HTTP Error 429: Too Many Requests
+  FAIL subcat Bill Gates in 2021 HTTP Error 429: Too Many Requests
+  FAIL Jennifer Gates HTTP Error 429: Too Many Requests
+  FAIL subcat Bill & Melinda Gates Hall (Cornell) HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    705 plików; 270 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 3, '40-59': 94, '60+': 147}
+== Paul McCartney@1942 -> Q2599 Paul McCartney | English musician and member of the Beatles (born 1942) | 1942-None | cat=Paul McCartney
