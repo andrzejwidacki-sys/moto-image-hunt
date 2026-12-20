@@ -1,0 +1,58 @@
+RESOLVE FAIL Ingrid Bergman|Q43247 HTTP Error 429: Too Many Requests
+== Lauren Bacall|Q104000 -> Q104000 Lauren Bacall | American actress (1924–2014) | 1924-2014 | cat=Lauren Bacall
+  FAIL subcat Lauren Bacall in 1946 HTTP Error 429: Too Many Requests
+  FAIL Lauren Bacall in 1978 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    100 plików; 50 użytecznych; {'0-12': 0, '13-19': 2, '20-39': 19, '40-59': 13, '60+': 2}
+== Bette Davis|Q71206 -> Q71206 Bette Davis | American actress (1908–1989) | 1908-1989 | cat=Bette Davis
+  FAIL subcat Bette Davis in 1939 HTTP Error 429: Too Many Requests
+  FAIL subcat Bette Davis in 1950 HTTP Error 429: Too Many Requests
+  FAIL Bette Davis in 1966 HTTP Error 429: Too Many Requests
+  FAIL search "Bette Davis" filetype:bitmap HTTP Error 429: Too Many Requests
+    215 plików; 92 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 33, '40-59': 14, '60+': 13}
+== Joe Biden@1942 -> Q6279 Joe Biden | 46th President of the United States (2021–2025) | 1942-None | cat=Joe Biden
+  FAIL Joe Biden HTTP Error 429: Too Many Requests
+  FAIL subcat Joe Biden in art HTTP Error 429: Too Many Requests
+  FAIL subcat Documents related to Joe Biden HTTP Error 429: Too Many Requests
+  FAIL subcat Joe Biden wearing sunglasses HTTP Error 429: Too Many Requests
+  FAIL Joe Biden in the 1950s HTTP Error 429: Too Many Requests
+  FAIL Joe Biden in 1968 HTTP Error 429: Too Many Requests
+  FAIL subcat Joe Biden in 1980 HTTP Error 429: Too Many Requests
+  FAIL Joe Biden in 1998 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q6279 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    383 plików; 222 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 16, '40-59': 22, '60+': 139}
+== Pope Benedict XVI@1927 -> Q2494 Benedict XVI | 265 th pope of the Catholic Church (2005–2013) | 1927-2022 | cat=Benedictus XVI
+  FAIL subcat Coins of Benedictus XVI HTTP Error 429: Too Many Requests
+  FAIL subcat Benedikt XVI. (Tübingen) HTTP Error 429: Too Many Requests
+  FAIL Benedictus XVI in Popemobile HTTP Error 429: Too Many Requests
+  FAIL Benedictus XVI in Brazil HTTP Error 429: Too Many Requests
+  FAIL subcat Benedictus XVI in Germany HTTP Error 429: Too Many Requests
+  FAIL Benedictus XVI in 2006 HTTP Error 429: Too Many Requests
+  FAIL Benedictus XVI in 2008 HTTP Error 429: Too Many Requests
+  FAIL subcat Benedictus XVI in 2012 HTTP Error 429: Too Many Requests
+  FAIL Coats of arms of Benedictus XVI, Pope HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q2494 HTTP Error 429: Too Many Requests
+    703 plików; 171 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 0, '60+': 127}
+RESOLVE FAIL Ruth Bader Ginsburg@1933 HTTP Error 429: Too Many Requests
+== Jane Goodall@1934 -> Q184746 Jane Goodall | English primatologist and anthropologist (1934–2025) | 1934-2025 | cat=Jane Goodall
+  FAIL subcat Jane Goodall in 1973 HTTP Error 429: Too Many Requests
+  FAIL subcat Jane Goodall in 2018 HTTP Error 429: Too Many Requests
+  FAIL search "Jane Goodall" filetype:bitmap HTTP Error 429: Too Many Requests
+    193 plików; 65 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 0, '60+': 45}
+== Janis Joplin@1943 -> Q1514 Janis Joplin | American singer (1943–1970) | 1943-1970 | cat=Janis Joplin
+  FAIL subcat Jardin Janis-Joplin HTTP Error 429: Too Many Requests
+    68 plików; 18 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 5, '40-59': 0, '60+': 0}
+== Shakira@1977 -> Q34424 Shakira | Colombian singer-songwriter (born 1977) | 1977-None | cat=Shakira
+  FAIL subcat Shakira's raqs sharqi HTTP Error 429: Too Many Requests
+  FAIL Shakira in 2009 HTTP Error 429: Too Many Requests
+  FAIL The Sun Comes Out World Tour HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q34424 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    373 plików; 251 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 47, '40-59': 187, '60+': 0}
+== Andrea Bocelli@1958 -> Q42402 Andrea Bocelli | Italian tenor and singer-songwriter (born 1958) | 1958-None | cat=Andrea Bocelli
+  FAIL subcat Andrea Bocelli in 2007 HTTP Error 429: Too Many Requests
+  FAIL subcat Andrea Bocelli in 2018 HTTP Error 429: Too Many Requests
+  FAIL search "Andrea Bocelli" filetype:bitmap HTTP Error 429: Too Many Requests
+    146 plików; 50 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 6, '60+': 43}
+== Mary Pickford@1892 -> Q104109 Mary Pickford | Canadian actress and producer (1892–1979) | 1892-1979 | cat=Mary Pickford
