@@ -1,0 +1,49 @@
+== Clint Eastwood|Q43203 -> Q43203 Clint Eastwood | American actor and film director (born 1930) | 1930-None | cat=Clint Eastwood
+  FAIL Clint Eastwood in 1973 HTTP Error 429: Too Many Requests
+  FAIL subcat Clint Eastwood in 1994 HTTP Error 429: Too Many Requests
+  FAIL Clint Eastwood in 2008 HTTP Error 429: Too Many Requests
+  FAIL subcat Clint Eastwood in unidentified year HTTP Error 429: Too Many Requests
+    151 plików; 46 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 3, '40-59': 11, '60+': 16}
+== Marilyn Monroe|Q4616 -> Q4616 Marilyn Monroe | American actress and model (1926–1962) | 1926-1962 | cat=Marilyn Monroe
+  FAIL Joe DiMaggio with Marilyn Monroe HTTP Error 429: Too Many Requests
+  FAIL Things named after Marilyn Monroe HTTP Error 429: Too Many Requests
+  FAIL subcat Marilyn Monroe in 1952 HTTP Error 429: Too Many Requests
+  FAIL Marilyn Monroe in 1957 HTTP Error 429: Too Many Requests
+  FAIL Marilyn Monroe costumes HTTP Error 429: Too Many Requests
+  FAIL subcat Plays by Arthur Miller HTTP Error 429: Too Many Requests
+  FAIL The Seven Year Itch subway scene HTTP Error 429: Too Many Requests
+  FAIL search "Marilyn Monroe" filetype:bitmap HTTP Error 429: Too Many Requests
+    568 plików; 168 użytecznych; {'0-12': 1, '13-19': 1, '20-39': 68, '40-59': 0, '60+': 0}
+RESOLVE FAIL Morgan Freeman|Q48337 HTTP Error 429: Too Many Requests
+== Albert Einstein|Q937 -> Q937 Albert Einstein | German-born theoretical physicist (1879–1955) | 1879-1955 | cat=Albert Einstein
+  FAIL Documents related to Albert Einstein HTTP Error 429: Too Many Requests
+  FAIL subcat Albert Einstein's works HTTP Error 429: Too Many Requests
+  FAIL Albert Einstein in 1898 HTTP Error 429: Too Many Requests
+  FAIL subcat Albert Einstein in 1915 HTTP Error 429: Too Many Requests
+  FAIL subcat Albert Einstein in 1925 HTTP Error 429: Too Many Requests
+  FAIL subcat Albert Einstein in 1934 HTTP Error 429: Too Many Requests
+  FAIL Albert Einstein in 1946 HTTP Error 429: Too Many Requests
+  FAIL Einstein field equations in art HTTP Error 429: Too Many Requests
+  FAIL subcat Warum Krieg? HTTP Error 429: Too Many Requests
+  FAIL subcat Albert Einstein Science Park HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q937 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    702 plików; 277 użytecznych; {'0-12': 6, '13-19': 5, '20-39': 22, '40-59': 112, '60+': 19}
+RESOLVE FAIL Lyndon B. Johnson@1908 HTTP Error 429: Too Many Requests
+== Prince William@1982 -> Q36812 William, Prince of Wales | heir apparent to the throne of the United Kingdom and 14 Commonwealth Realms | 1982-None | cat=William, Prince of Wales
+  FAIL subcat William, Prince of Wales by activity HTTP Error 429: Too Many Requests
+  FAIL subcat William, Prince of Wales in the 2010s HTTP Error 429: Too Many Requests
+  FAIL Prince William of Wales in 2010 HTTP Error 429: Too Many Requests
+  FAIL subcat Prince William, Duke of Cambridge in 2018 HTTP Error 429: Too Many Requests
+  FAIL subcat William, Prince of Wales in 2022 HTTP Error 429: Too Many Requests
+  FAIL subcat William, Prince of Wales in 2026 HTTP Error 429: Too Many Requests
+  FAIL William, Prince of Wales shaking hands HTTP Error 429: Too Many Requests
+  FAIL subcat 2018 Royal Tour of Sweden by the Duke and Duchess of Cambridge HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q36812 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    703 plików; 185 użytecznych; {'0-12': 2, '13-19': 0, '20-39': 104, '40-59': 46, '60+': 0}
+RESOLVE FAIL Stephen Hawking@1942 HTTP Error 429: Too Many Requests
+== Larry Page@1973 -> Q4934 Larry Page | American computer scientist and Internet entrepreneur (born 1973) | 1973-None | cat=Larry Page
+  FAIL search "Larry Page" filetype:bitmap HTTP Error 429: Too Many Requests
+    24 plików; 12 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 7, '40-59': 2, '60+': 0}
+== Louis Armstrong@1901 -> Q1779 Louis Armstrong | American jazz musician, trumpeter and singer (1901–1971) | 1901-1971 | cat=Louis Armstrong
