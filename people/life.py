@@ -1,16 +1,22 @@
 """Pokrycie zdjęciami z Wikimedia Commons (CC0 / PD / CC BY) na etapach życia osoby.
 Env: PEOPLE = JSON lista nazw (lub "Nazwa|QID"), OUT, MINW (domyślnie 1200), CAP (max plików na osobę)."""
-import json, os, re, time, urllib.parse, urllib.request
+import json, os, re, time, urllib.error, urllib.parse, urllib.request
 OUT = os.environ.get("OUT", "life-out"); os.makedirs(OUT, exist_ok=True)
 UA = "life-coverage/1.0 (https://github.com/andrzejwidacki-sys/moto-image-hunt; licence-checked commentary video project)"
 PEOPLE = json.loads(os.environ["PEOPLE"]); MINW = int(os.environ.get("MINW", "1200")); CAP = int(os.environ.get("CAP", "700"))
 DEPTH = int(os.environ.get("DEPTH", "2")); VISCAP = int(os.environ.get("VISCAP", "40")); SEARCH = int(os.environ.get("SEARCH", "0")); MINW_LOW = int(os.environ.get("MINW_LOW", "0")) or MINW
+ERRS = [0]; THROTTLE = float(os.environ.get("THROTTLE", "0"))
 def get(url):
     err = None
-    for i in range(4):
+    for i in range(7):
         try:
+            if THROTTLE: time.sleep(THROTTLE)
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=90) as r: return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            err = e; ra = e.headers.get("Retry-After") if e.headers else None
+            time.sleep(min(90, float(ra)) if ra and ra.replace(".", "").isdigit() else (15 * (i + 1) if e.code in (429, 503) else 3 + 4 * i))
         except Exception as e: err = e; time.sleep(3 + 4 * i)
+    ERRS[0] += 1
     raise err
 def capi(**p): p.update(format="json", formatversion="2"); return get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(p))
 def wapi(**p): p.update(format="json"); return get("https://www.wikidata.org/w/api.php?" + urllib.parse.urlencode(p))
@@ -109,15 +115,18 @@ def depicts(pids, qid):
 BK = [("0-12", 0, 12), ("13-19", 13, 19), ("20-39", 20, 39), ("40-59", 40, 59), ("60+", 60, 200)]
 out = []
 for nm in PEOPLE:
+  try:
+    ERRS[0] = 0
     try: p = resolve(nm)
     except Exception as ex: print("RESOLVE FAIL", nm, ex); continue
     if not p: print("NOT FOUND", nm); continue
+    if not p.get("label"): p["label"] = nm.split("@")[0].split("|")[0]; p["note_label"] = "etykieta z listy (błąd Wikidata)"
     print(f"== {nm} -> {p['qid']} {p['label']} | {p['desc']} | {p['birth']}-{p['death']} | cat={p['cat']}", flush=True)
     if not p["cat"] or not p["birth"]: p["note"] = "brak kategorii lub daty urodzenia"; out.append(p); continue
     fs, vis = files_of(p["cat"], CAP); p["files_total"] = len(fs); p["cats_visited"] = len(vis)
     for f in fs: f["src"] = "cat"
     if SEARCH:
-        have = {f["title"] for f in fs}; s1 = search_files("haswbstatement:P180=%s" % p["qid"], 600); s2 = search_files('"%s" filetype:bitmap' % p["label"], 300)
+        have = {f["title"] for f in fs}; s1 = search_files("haswbstatement:P180=%s" % p["qid"], 600); s2 = search_files('"%s" filetype:bitmap' % p["label"], 300) if SEARCH == 1 else []
         p["search_depicts_n"] = len(s1); p["search_text_n"] = len(s2); ex = []
         for f in s1 + s2:
             if f["title"] not in have: have.add(f["title"]); ex.append(f)
@@ -144,5 +153,8 @@ for nm in PEOPLE:
     p["buckets"] = {k: dict(n=sum(1 for x in v if x["w"] >= MINW), n_low=len(v), n_cat=sum(1 for x in v if x["w"] >= MINW and x.get("src") == "cat"), n_date=sum(1 for x in v if x["ysrc"] == "date"), n_photo=sum(1 for x in v if not x["poster"]), sample=[dict(ev=x["ev"], ysrc=x["ysrc"], poster=x["poster"], k=x["k"], title=x["title"], year=x["year"], age=x["age"], lic=x["lic"], artist=x["artist"], w=x["w"], h=x["h"], page=x["page"]) for x in sorted(v, key=lambda x: (x["w"] < MINW, x["poster"], x["ysrc"] != "date", x["ev"] != "depicts", -x["w"]))[:int(os.environ.get("NS", "5"))]]) for k, v in b.items()}
     p["all"] = [[f["title"], f.get("year"), f.get("age"), f["k"], f["w"], f["h"], f["ev"], int(f["poster"]), f.get("src", "cat"), f["ysrc"]] for f in ok if f.get("year")]
     print("   ", p["files_total"], "plików;", len(ok), "użytecznych;", {k: v["n"] for k, v in p["buckets"].items()}, flush=True)
+    p["errors"] = ERRS[0]
     out.append(p); json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)
+  except Exception as ex:
+    print("PERSON FAIL", nm, repr(ex), flush=True); out.append(dict(query=nm.split("@")[0].split("|")[0], note="błąd: %r" % ex, errors=ERRS[0]))
 json.dump(out, open(f"{OUT}/life.json", "w"), ensure_ascii=False, indent=1)

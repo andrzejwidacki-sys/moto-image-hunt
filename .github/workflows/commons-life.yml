@@ -17,6 +17,8 @@ on:
         default: "40"
       search:
         default: "0"
+      throttle:
+        default: "0"
       minw_low:
         default: "0"
 permissions:
@@ -35,6 +37,7 @@ jobs:
           VISCAP: ${{ inputs.viscap }}
           SEARCH: ${{ inputs.search }}
           MINW_LOW: ${{ inputs.minw_low }}
+          THROTTLE: ${{ inputs.throttle }}
           OUT: life-out
         run: python3 people/life.py 2>&1 | tee life-out.log || true
       - name: Publish
