@@ -1,0 +1,26 @@
+== Keanu Reeves|Q43416 -> Q43416 Keanu Reeves | Canadian actor and musician (born 1964) | 1964-None | cat=Keanu Reeves
+  FAIL Keanu Reeves in 2014 HTTP Error 429: Too Many Requests
+    202 plików; 99 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 89, '60+': 0}
+== Jackie Coogan|Q313279 -> Q313279 Jackie Coogan | American actor (1914–1984) | 1914-1984 | cat=Jackie Coogan
+  FAIL subcat Jackie Coogan in 1931 HTTP Error 429: Too Many Requests
+    203 plików; 63 użytecznych; {'0-12': 34, '13-19': 5, '20-39': 1, '40-59': 1, '60+': 0}
+== Brooke Shields|Q189400 -> Q189400 Brooke Shields | U.S. model and actress | 1965-None | cat=Brooke Shields
+  FAIL Brooke Shields in 2025 HTTP Error 429: Too Many Requests
+    45 plików; 27 użytecznych; {'0-12': 2, '13-19': 6, '20-39': 8, '40-59': 6, '60+': 2}
+== Theodore Roosevelt@1858 -> Q33866 Theodore Roosevelt | 26th President of the United States from 1901 to 1909 (1858–1919) | 1858-1919 | cat=Theodore Roosevelt
+  FAIL subcat Theodore Roosevelt shaking hands HTTP Error 429: Too Many Requests
+    702 plików; 318 użytecznych; {'0-12': 2, '13-19': 1, '20-39': 6, '40-59': 151, '60+': 6}
+== Prince Philip@1921 -> Q80976 Prince Philip, Duke of Edinburgh | consort of Elizabeth II from 1952 to 2021 (1921-2021) | 1921-2021 | cat=Prince Philip, Duke of Edinburgh
+  FAIL subcat Philip, Duke of Edinburgh in 1955 HTTP Error 429: Too Many Requests
+  FAIL Prince Philip, Duke of Edinburgh in military uniform HTTP Error 429: Too Many Requests
+    706 plików; 354 użytecznych; {'0-12': 2, '13-19': 0, '20-39': 71, '40-59': 23, '60+': 180}
+== Marie Curie@1867 -> Q7186 None | Polish-born French physicist and chemist (1867–1934) | 1867-1934 | cat=Marie Curie
+  FAIL Medal Marii Skłodowskiej-Curie HTTP Error 429: Too Many Requests
+Traceback (most recent call last):
+  File "/home/runner/work/moto-image-hunt/moto-image-hunt/people/life.py", line 129, in <module>
+    toks = [t.lower() for t in re.split(r"[\s,]+", p["label"]) if len(t) > 2]; sur = (p["label"].split(",")[0].split()[-1] if "," not in p["label"] else p["label"].split(",")[0]).lower()
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/re/__init__.py", line 267, in split
+    return _compile(pattern, flags).split(string, maxsplit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
