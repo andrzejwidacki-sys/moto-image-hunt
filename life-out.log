@@ -1,0 +1,32 @@
+RESOLVE FAIL Arnold Schwarzenegger|Q2685 HTTP Error 429: Too Many Requests
+RESOLVE FAIL Michael Jackson|Q2831 HTTP Error 429: Too Many Requests
+== Brad Pitt|Q35332 -> Q35332 Brad Pitt | American actor (born 1963) | 1963-None | cat=Brad Pitt
+    169 plików; 64 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 3, '40-59': 55, '60+': 0}
+== Jackie Chan|Q36970 -> Q36970 Jackie Chan | Hong Kong actor and martial artist (born 1954) | 1954-None | cat=Jackie Chan
+  FAIL subcat Jackie Chan star (Hollywood Walk of Fame stars) HTTP Error 429: Too Many Requests
+  FAIL Jackie Chan in 2014 HTTP Error 429: Too Many Requests
+  FAIL Jackie Chan press conference 2013 06 13 HTTP Error 429: Too Many Requests
+  FAIL search "Jackie Chan" filetype:bitmap HTTP Error 429: Too Many Requests
+    280 plików; 20 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 11, '60+': 3}
+== Abraham Lincoln@1809 -> Q91 Abraham Lincoln | president of the United States from 1861 to 1865 (born 1809–1865) | 1809-1865 | cat=Abraham Lincoln
+  FAIL Abraham Lincoln HTTP Error 429: Too Many Requests
+  FAIL Abraham Lincoln in art HTTP Error 429: Too Many Requests
+  FAIL Abraham Lincoln items HTTP Error 429: Too Many Requests
+  FAIL Portraits of Abraham Lincoln HTTP Error 429: Too Many Requests
+  FAIL Abraham Lincoln sites HTTP Error 429: Too Many Requests
+  FAIL subcat Abraham Lincoln on money HTTP Error 429: Too Many Requests
+  FAIL subcat The heroic life of Abraham Lincoln the great emancipator (1902) HTTP Error 429: Too Many Requests
+  FAIL subcat Abraham Lincoln in 1858 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q91 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    702 plików; 358 użytecznych; {'0-12': 2, '13-19': 0, '20-39': 8, '40-59': 159, '60+': 0}
+== Catherine Princess of Wales@1982 -> Q10479 Catherine, Princess of Wales | member of the British Royal Family and princess of Wales since 2022 | 1982-None | cat=Catherine, Princess of Wales
+  FAIL subcat Catherine, Princess of Wales by clothing HTTP Error 429: Too Many Requests
+  FAIL subcat Catherine, Duchess of Cambridge in 2012 HTTP Error 429: Too Many Requests
+  FAIL subcat Catherine, Duchess of Cambridge in 2022 HTTP Error 429: Too Many Requests
+  FAIL Catherine, Princess of Wales smiling HTTP Error 429: Too Many Requests
+  FAIL subcat 2015 royal visit to Japan by Prince William, Duke of Cambridge HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q10479 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    731 plików; 280 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 133, '40-59': 105, '60+': 0}
+== Steve Jobs@1955 -> Q19837 Steve Jobs | American entrepreneur; co-founder of Apple Inc. (1955–2011) | 1955-2011 | cat=Steve Jobs
