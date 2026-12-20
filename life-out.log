@@ -1,0 +1,44 @@
+== Tom Cruise|Q37079 -> Q37079 Tom Cruise | American actor and film producer (born 1962) | 1962-None | cat=Tom Cruise
+  FAIL Tom Cruise in 2010 HTTP Error 429: Too Many Requests
+  FAIL subcat Tom Cruise in 2022 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q37079 HTTP Error 429: Too Many Requests
+    324 plików; 127 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 15, '40-59': 84, '60+': 9}
+== Bruce Lee|Q16397 -> Q16397 Bruce Lee | Hong Kong–American martial artist and actor (1940–1973) | 1940-1973 | cat=Bruce Lee
+  FAIL Bruce Lee in 2022 HTTP Error 429: Too Many Requests
+  FAIL subcat Bruce Lee in 2022 HTTP Error 429: Too Many Requests
+  FAIL Bruce Lee in 2023 HTTP Error 429: Too Many Requests
+  FAIL subcat Graffiti of Bruce Lee HTTP Error 429: Too Many Requests
+  FAIL subcat Winslow Wong (Marlowe) HTTP Error 429: Too Many Requests
+  FAIL Bruce Lee Club HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    301 plików; 53 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 10, '40-59': 0, '60+': 0}
+== Charlie Chaplin|Q882 -> Q882 Charlie Chaplin | English actor and filmmaker (1889–1977) | 1889-1977 | cat=Charlie Chaplin
+  FAIL Charlie Chaplin in art HTTP Error 429: Too Many Requests
+  FAIL subcat Charlie Chaplin in the 1890s HTTP Error 429: Too Many Requests
+  FAIL subcat Charlie Chaplin in 1915 HTTP Error 429: Too Many Requests
+  FAIL Charlie Chaplin in 1924 HTTP Error 429: Too Many Requests
+  FAIL subcat Charlie Chaplin in 1940 HTTP Error 429: Too Many Requests
+  FAIL subcat Charlie Chaplin in 1964 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    701 plików; 232 użytecznych; {'0-12': 3, '13-19': 0, '20-39': 115, '40-59': 20, '60+': 12}
+== John F. Kennedy@1917 -> Q9696 John F. Kennedy | president of the United States from 1961 to 1963 (1917–1963) | 1917-1963 | cat=John F. Kennedy
+  FAIL John F. Kennedy HTTP Error 429: Too Many Requests
+  FAIL Documents related to John F. Kennedy HTTP Error 429: Too Many Requests
+  FAIL subcat SS-100-X (presidential automobile) HTTP Error 429: Too Many Requests
+  FAIL John F. Kennedy in 1962 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q9696 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    730 plików; 530 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 4, '40-59': 205, '60+': 0}
+== Malcolm X@1925 -> Q43303 None | American Black rights activist (1925–1965) | 1925-1965 | cat=Malcolm X
+  FAIL subcat Quotations by Malcolm X HTTP Error 429: Too Many Requests
+  FAIL Malcolm Shabazz Mosque HTTP Error 429: Too Many Requests
+  FAIL search "None" filetype:bitmap HTTP Error 429: Too Many Requests
+Traceback (most recent call last):
+  File "/home/runner/work/moto-image-hunt/moto-image-hunt/people/life.py", line 129, in <module>
+    toks = [t.lower() for t in re.split(r"[\s,]+", p["label"]) if len(t) > 2]; sur = (p["label"].split(",")[0].split()[-1] if "," not in p["label"] else p["label"].split(",")[0]).lower()
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/re/__init__.py", line 267, in split
+    return _compile(pattern, flags).split(string, maxsplit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
