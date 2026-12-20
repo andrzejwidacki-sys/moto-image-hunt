@@ -1,0 +1,39 @@
+== Liza Minnelli|Q14441 -> Q14441 Liza Minnelli | American actress and singer (born 1946) | 1946-None | cat=Liza Minnelli
+  FAIL Liza Minnelli in 2007 HTTP Error 429: Too Many Requests
+    73 plików; 28 użytecznych; {'0-12': 1, '13-19': 5, '20-39': 6, '40-59': 5, '60+': 4}
+== Roman Polański|Q51552 -> Q51552 Roman Polanski | French-Polish filmmaker (born 1933) | 1933-None | cat=Roman Polanski
+    104 plików; 20 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 11, '40-59': 1, '60+': 2}
+== Grace Kelly|Q3925 -> Q3925 Grace Kelly | American actress and Princess consort of Monaco (1929–1982) | 1929-1982 | cat=Grace Kelly
+  FAIL Grace Kelly in 1955 HTTP Error 429: Too Many Requests
+  FAIL subcat Wedding of Prince Rainier III, Prince of Monaco and Grace Kelly HTTP Error 429: Too Many Requests
+    163 plików; 67 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 29, '40-59': 18, '60+': 0}
+== Dwight D. Eisenhower@1890 -> Q9916 Dwight D. Eisenhower | president of the United States from 1953 to 1961 (1890–1969) | 1890-1969 | cat=Dwight Eisenhower
+  FAIL US National Archives series: Dwight D. Eisenhower Diary, compiled 1953 - 1961 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    706 plików; 810 użytecznych; {'0-12': 2, '13-19': 1, '20-39': 8, '40-59': 237, '60+': 351}
+== Józef Piłsudski@1867 -> Q885 Józef Piłsudski | Polish politician, First Marshall, and Prime Minister (1867–1935) | 1867-1935 | cat=Józef Piłsudski
+  FAIL Józef Piłsudski in art HTTP Error 429: Too Many Requests
+    703 plików; 458 użytecznych; {'0-12': 1, '13-19': 1, '20-39': 16, '40-59': 226, '60+': 76}
+== Bernie Sanders@1941 -> Q359442 Bernie Sanders | United States Senator from Vermont | 1941-None | cat=Bernie Sanders
+  depicts FAIL HTTP Error 429: Too Many Requests
+    708 plików; 356 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 3, '40-59': 6, '60+': 301}
+== John Glenn@1921 -> Q182642 John Glenn | American astronaut and politician (1921–2016) | 1921-2016 | cat=John Glenn
+    731 plików; 346 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 11, '40-59': 174, '60+': 90}
+== Tina Turner@1939 -> Q131814 Tina Turner | American-born Swiss singer and songwriter (1939–2023) | 1939-2023 | cat=Tina Turner
+    95 plików; 26 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 12, '40-59': 5, '60+': 5}
+== Jon Bon Jovi@1962 -> Q150916 Jon Bon Jovi | American musician (born 1962) | 1962-None | cat=Jon Bon Jovi
+    84 plików; 33 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 28, '60+': 2}
+== Sammy Davis Jr.@1925 -> Q297816 Sammy Davis Jr. | American entertainer (1925–1990) | 1925-1990 | cat=Sammy Davis, Jr.
+    272 plików; 223 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 53, '40-59': 158, '60+': 1}
+== James Stewart@1908 -> Q102462 James Stewart | American actor and military officer (1908–1997) | 1908-1997 | cat=James Stewart
+    272 plików; 78 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 18, '40-59': 15, '60+': 6}
+== Denzel Washington@1954 -> Q42101 None | American actor (born 1954) | 1954-None | cat=Denzel Washington
+Traceback (most recent call last):
+  File "/home/runner/work/moto-image-hunt/moto-image-hunt/people/life.py", line 129, in <module>
+    toks = [t.lower() for t in re.split(r"[\s,]+", p["label"]) if len(t) > 2]; sur = (p["label"].split(",")[0].split()[-1] if "," not in p["label"] else p["label"].split(",")[0]).lower()
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.14/re/__init__.py", line 267, in split
+    return _compile(pattern, flags).split(string, maxsplit)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'NoneType'
