@@ -1,0 +1,55 @@
+RESOLVE FAIL Hayley Mills|Q237805 HTTP Error 429: Too Many Requests
+== Natalie Wood|Q180919 -> Q180919 Natalie Wood | American actress (1938–1981) | 1938-1981 | cat=Natalie Wood
+  FAIL subcat Natalie Wood in 1956 HTTP Error 429: Too Many Requests
+  FAIL Natalie Wood in 1963 HTTP Error 429: Too Many Requests
+  FAIL search "Natalie Wood" filetype:bitmap HTTP Error 429: Too Many Requests
+    81 plików; 33 użytecznych; {'0-12': 1, '13-19': 4, '20-39': 13, '40-59': 1, '60+': 0}
+== Daniel Olbrychski|Q704388 -> Q704388 Daniel Olbrychski | Polish actor (born 1945) | 1945-None | cat=Daniel Olbrychski
+    50 plików; 20 użytecznych; {'0-12': 10, '13-19': 0, '20-39': 1, '40-59': 0, '60+': 3}
+== Franklin D. Roosevelt@1882 -> Q8007 Franklin Delano Roosevelt | president of the United States from 1933 to 1945 (1882–1945) | 1882-1945 | cat=Franklin Delano Roosevelt
+  FAIL Franklin Delano Roosevelt HTTP Error 429: Too Many Requests
+  FAIL Franklin Delano Roosevelt in art HTTP Error 429: Too Many Requests
+  FAIL subcat Franklin Delano Roosevelt at Democratic National Conventions HTTP Error 429: Too Many Requests
+  FAIL subcat Documents related to Franklin Delano Roosevelt HTTP Error 429: Too Many Requests
+  FAIL Pet dogs of Franklin Delano Roosevelt HTTP Error 429: Too Many Requests
+  FAIL subcat Quotations by Franklin Delano Roosevelt HTTP Error 429: Too Many Requests
+  FAIL Franklin D. Roosevelt on Campobello Island HTTP Error 429: Too Many Requests
+  FAIL Franklin Delano Roosevelt at the Casablanca Conference HTTP Error 429: Too Many Requests
+  FAIL subcat Franklin Delano Roosevelt in 1885 HTTP Error 429: Too Many Requests
+  FAIL Franklin Delano Roosevelt in 1892 HTTP Error 429: Too Many Requests
+  FAIL subcat Franklin Delano Roosevelt in 1897 HTTP Error 429: Too Many Requests
+  FAIL subcat Franklin Delano Roosevelt in 1900 HTTP Error 429: Too Many Requests
+  FAIL subcat Franklin Delano Roosevelt in 1902 HTTP Error 429: Too Many Requests
+  FAIL subcat Franklin Delano Roosevelt in 1906 HTTP Error 429: Too Many Requests
+  FAIL Franklin Delano Roosevelt in 1910 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q8007 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    710 plików; 611 użytecznych; {'0-12': 40, '13-19': 95, '20-39': 200, '40-59': 64, '60+': 53}
+RESOLVE FAIL Charles III@1948 HTTP Error 429: Too Many Requests
+== John McCain@1936 -> Q10390 John McCain | American politician (1936–2018) | 1936-2018 | cat=John McCain
+  FAIL subcat John McCain by year HTTP Error 429: Too Many Requests
+  FAIL John and Cindy McCain HTTP Error 429: Too Many Requests
+  FAIL subcat International Republican Institute HTTP Error 429: Too Many Requests
+  FAIL subcat John McCain presidential campaign, 2008 HTTP Error 429: Too Many Requests
+  FAIL John McCain supporters HTTP Error 429: Too Many Requests
+  FAIL Demonstrations and protests against the John McCain presidential campaign, 2008 HTTP Error 429: Too Many Requests
+  FAIL subcat George H. W. Bush and John McCain HTTP Error 429: Too Many Requests
+  FAIL CODEL McCain visit to Ukraine (December 30-31, 2016) HTTP Error 429: Too Many Requests
+  FAIL subcat 2019 McCain Conference HTTP Error 429: Too Many Requests
+  FAIL 2023 McCain Conference HTTP Error 429: Too Many Requests
+  FAIL subcat Joe the Plumber HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q10390 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    724 plików; 453 użytecznych; {'0-12': 0, '13-19': 2, '20-39': 32, '40-59': 10, '60+': 228}
+RESOLVE FAIL Sally Ride@1951 HTTP Error 429: Too Many Requests
+== Aretha Franklin@1942 -> Q125121 Aretha Franklin | American singer, songwriter, and pianist (1942–2018) | 1942-2018 | cat=Aretha Franklin
+  FAIL Aretha Franklin birthplace HTTP Error 429: Too Many Requests
+  FAIL search "Aretha Franklin" filetype:bitmap HTTP Error 429: Too Many Requests
+    63 plików; 19 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 0, '40-59': 0, '60+': 13}
+== Ozzy Osbourne@1948 -> Q133151 Ozzy Osbourne | English musician and television personality (1948–2025) | 1948-2025 | cat=Ozzy Osbourne
+  FAIL subcat Ozzy Osbourne HTTP Error 429: Too Many Requests
+    16 plików; 21 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 1, '60+': 14}
