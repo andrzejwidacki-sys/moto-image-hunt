@@ -1,0 +1,59 @@
+RESOLVE FAIL Kirk Douglas|Q104027 HTTP Error 429: Too Many Requests
+== Britney Spears|Q11975 -> Q11975 Britney Spears | American singer, songwriter, actress and model (born 1981) | 1981-None | cat=Britney Spears
+  FAIL subcat Britney Spears in art HTTP Error 429: Too Many Requests
+  FAIL subcat Britney Spears in 1999 HTTP Error 429: Too Many Requests
+  FAIL Britney Spears in 2013 HTTP Error 429: Too Many Requests
+  FAIL subcat Britney Spears in 2013 HTTP Error 429: Too Many Requests
+  FAIL Britney Spears in 2014 HTTP Error 429: Too Many Requests
+  FAIL Britney: Piece of Me HTTP Error 429: Too Many Requests
+  FAIL Femme Fatale Tour HTTP Error 429: Too Many Requests
+  FAIL Femme Fatale Tour in Tacoma, June 2011 HTTP Error 429: Too Many Requests
+  FAIL Femme Fatale Tour in Toronto, August 2011 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q11975 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    704 plików; 551 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 438, '40-59': 2, '60+': 0}
+RESOLVE FAIL Judy Garland|Q11637 HTTP Error 429: Too Many Requests
+== Gerald Ford@1913 -> Q9582 Gerald Ford | president of the United States from 1974 to 1977 (1913–2006) | 1913-2006 | cat=Gerald Ford
+  FAIL Gerald Ford HTTP Error 429: Too Many Requests
+  FAIL subcat Gerald Ford HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q9582 HTTP Error 429: Too Many Requests
+    99 plików; 26 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 0, '60+': 23}
+== Mikhail Gorbachev@1931 -> Q30487 Mikhail Gorbachev | leader of the Soviet Union from 1985 to 1991 (1931–2022) | 1931-2022 | cat=Mikhail Gorbachev
+  FAIL Mikhail Gorbachev in 1945 HTTP Error 429: Too Many Requests
+  FAIL Mikhail Gorbachev in 1987 HTTP Error 429: Too Many Requests
+  FAIL Mikhail Gorbachev in 2005 HTTP Error 429: Too Many Requests
+  FAIL subcat Pavel Palazhchenko HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q30487 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    458 plików; 95 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 3, '40-59': 45, '60+': 34}
+== Nancy Reagan@1921 -> Q193426 Nancy Reagan | First Lady of the United States from 1981 to 1989 | 1921-2016 | cat=Nancy Reagan
+  FAIL Nancy Reagan with people HTTP Error 429: Too Many Requests
+  FAIL Nancy and Ronald Reagan HTTP Error 429: Too Many Requests
+  FAIL subcat Nancy Reagan in 1967 HTTP Error 429: Too Many Requests
+  FAIL Nancy Reagan in 1986 HTTP Error 429: Too Many Requests
+  FAIL Nancy Reagan in 1996 HTTP Error 429: Too Many Requests
+  FAIL subcat Nancy Reagan in 2007 HTTP Error 429: Too Many Requests
+  FAIL subcat Official portrait photographs of Nancy Reagan HTTP Error 429: Too Many Requests
+  FAIL Nancy and Ronald Reagan in 1981 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q193426 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    715 plików; 678 użytecznych; {'0-12': 2, '13-19': 0, '20-39': 3, '40-59': 28, '60+': 612}
+== Thomas Edison@1847 -> Q8743 Thomas Edison | American inventor and businessman (1847–1931) | 1847-1931 | cat=Thomas Edison
+  FAIL Thomas Alva Edison in art HTTP Error 429: Too Many Requests
+  FAIL Edison Day HTTP Error 429: Too Many Requests
+  FAIL General Electric Research Laboratory HTTP Error 429: Too Many Requests
+  FAIL Thomas Edison National Historical Park HTTP Error 429: Too Many Requests
+  FAIL Photographs of Thomas Alva Edison HTTP Error 429: Too Many Requests
+  FAIL subcat Toledo Edison Company HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    711 plików; 419 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 36, '40-59': 28, '60+': 258}
+== Paul Simon@1941 -> Q4028 Paul Simon | American singer-songwriter (born 1941) | 1941-None | cat=Paul Simon
+  FAIL Paul Simon at British Summer Time Hyde Park 2018 HTTP Error 429: Too Many Requests
+    118 plików; 84 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 4, '60+': 73}
+RESOLVE FAIL Cher@1946 HTTP Error 429: Too Many Requests
+== Anna Jantar@1950 -> Q455443 Anna Jantar | Polish singer (1950-1980) | 1950-1980 | cat=Anna Jantar
+    35 plików; 13 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 2, '40-59': 0, '60+': 0}
+== Oliver Hardy@1892 -> Q72911 Oliver Hardy | American comic actor famous as one half of Laurel and Hardy (1892–1957) | 1892-1957 | cat=Oliver Hardy
