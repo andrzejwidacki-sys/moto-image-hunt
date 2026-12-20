@@ -1,0 +1,56 @@
+RESOLVE FAIL James Dean|Q83359 HTTP Error 429: Too Many Requests
+== Paul Newman|Q41871 -> Q41871 Paul Newman | American actor (1925–2008) | 1925-2008 | cat=Paul Newman
+  FAIL subcat Paul Newman HTTP Error 429: Too Many Requests
+    10 plików; 23 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 9, '60+': 0}
+RESOLVE FAIL Brigitte Bardot|Q36268 HTTP Error 429: Too Many Requests
+== Winston Churchill|Q2916076 -> Q2916076 Winston Churchill | English soldier, historian, and politician (1620–1688) | 1620-1688 | cat=None
+== Martin Luther King Jr.@1929 -> Q8027 Martin Luther King Jr. | American Baptist minister and civil rights leader (1929–1968) | 1929-1968 | cat=Martin Luther King, Jr.
+  FAIL Martin Luther King, Jr. HTTP Error 429: Too Many Requests
+  FAIL Martin Luther King, Jr. Day HTTP Error 429: Too Many Requests
+  FAIL subcat Samuel Billy Kyles HTTP Error 429: Too Many Requests
+  FAIL Quotations by Martin Luther King, Jr. HTTP Error 429: Too Many Requests
+  FAIL subcat Martin Luther King, Jr. in 1956 HTTP Error 429: Too Many Requests
+  FAIL Martin Luther King, Jr. in 1962 HTTP Error 429: Too Many Requests
+  FAIL subcat Martin Luther King, Jr. in 1964 HTTP Error 429: Too Many Requests
+  FAIL Martin Luther King, Jr. in unidentified year HTTP Error 429: Too Many Requests
+  FAIL subcat Martin Luther King, Jr. Day 2007 HTTP Error 429: Too Many Requests
+  FAIL subcat Martin Luther King, Jr. Day 2010 HTTP Error 429: Too Many Requests
+  FAIL Martin Luther King, Jr. Day 2012 HTTP Error 429: Too Many Requests
+  FAIL subcat Martin Luther King, Jr. Day 2013 HTTP Error 429: Too Many Requests
+  FAIL subcat Martin Luther King, Jr. Day 2014 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q8027 HTTP Error 429: Too Many Requests
+  FAIL search "Martin Luther King Jr." filetype:bitmap HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    728 plików; 387 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 89, '40-59': 0, '60+': 0}
+RESOLVE FAIL Dalai Lama@1935 HTTP Error 429: Too Many Requests
+== Mark Zuckerberg@1984 -> Q36215 Mark Zuckerberg | American Internet entrepreneur | 1984-None | cat=Mark Zuckerberg
+  FAIL Priscilla Chan (philanthropist) HTTP Error 429: Too Many Requests
+  FAIL Mark Zuckerberg in 2008 HTTP Error 429: Too Many Requests
+  FAIL subcat Mark Zuckerberg in 2012 HTTP Error 429: Too Many Requests
+  FAIL Mark Zuckerberg in 2017 HTTP Error 429: Too Many Requests
+  FAIL Mark Zuckerberg in Startup School, 2010 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q36215 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    460 plików; 314 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 279, '40-59': 1, '60+': 0}
+RESOLVE FAIL Ringo Starr@1940 HTTP Error 429: Too Many Requests
+== Rihanna@1988 -> Q36844 Rihanna | Barbadian singer and businesswoman | 1988-None | cat=Rihanna
+  FAIL subcat Diamonds (Rihanna) HTTP Error 429: Too Many Requests
+  FAIL Rihanna in 2012 HTTP Error 429: Too Many Requests
+  FAIL subcat Rihanna in 2021 HTTP Error 429: Too Many Requests
+  FAIL The Loud Tour HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    366 plików; 132 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 99, '40-59': 0, '60+': 0}
+== Diana Ross@1944 -> Q36290 Diana Ross | American singer and actress (born 1944) | 1944-None | cat=Diana Ross
+  FAIL Diana Ross by decade HTTP Error 429: Too Many Requests
+  FAIL subcat Diana Ross in the 2000s HTTP Error 429: Too Many Requests
+  FAIL Diana Ross in 1971 HTTP Error 429: Too Many Requests
+  FAIL Diana Ross in 2007 HTTP Error 429: Too Many Requests
+  FAIL Evan Ross HTTP Error 429: Too Many Requests
+    154 plików; 85 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 19, '40-59': 0, '60+': 56}
+RESOLVE FAIL Marlene Dietrich@1901 HTTP Error 429: Too Many Requests
+== Julia Roberts@1967 -> Q40523 Julia Roberts | American actress (born 1967) | 1967-None | cat=Julia Roberts
+  FAIL subcat Julia Roberts in 1990 HTTP Error 429: Too Many Requests
+  FAIL Julia Roberts in 2013 HTTP Error 429: Too Many Requests
+  FAIL subcat Julia Roberts in 2025 HTTP Error 429: Too Many Requests
+    116 plików; 9 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 1, '40-59': 5, '60+': 0}
