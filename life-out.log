@@ -1,0 +1,56 @@
+RESOLVE FAIL Shirley Temple|Q182580 HTTP Error 429: Too Many Requests
+== Ronald Reagan|Q9960 -> Q9960 Ronald Reagan | president of the United States from 1981 to 1989 and actor (1911–2004) | 1911-2004 | cat=Ronald Reagan
+  FAIL Ronald Reagan HTTP Error 429: Too Many Requests
+  FAIL subcat Speeches by Ronald Reagan HTTP Error 429: Too Many Requests
+  FAIL subcat El Alamein (horse) HTTP Error 429: Too Many Requests
+  FAIL Electoral history of Ronald Reagan HTTP Error 429: Too Many Requests
+  FAIL subcat Electoral history of Ronald Reagan HTTP Error 429: Too Many Requests
+  FAIL Presidency of Ronald Reagan HTTP Error 429: Too Many Requests
+  FAIL Ronald Reagan with cowboy hats HTTP Error 429: Too Many Requests
+  FAIL Ronald Reagan in 1927 HTTP Error 429: Too Many Requests
+  FAIL Ronald Reagan in 1945 HTTP Error 429: Too Many Requests
+  FAIL subcat Ronald Reagan in 1956 HTTP Error 429: Too Many Requests
+  FAIL Ronald Reagan in 1971 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q9960 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    580 plików; 319 użytecznych; {'0-12': 0, '13-19': 1, '20-39': 14, '40-59': 30, '60+': 220}
+== Freddie Mercury|Q15869 -> Q15869 Freddie Mercury | British singer, songwriter and musician, frontman of the rock band Queen (1946–1991) | 1946-1991 | cat=Freddie Mercury
+  FAIL subcat Freddie Mercury HTTP Error 429: Too Many Requests
+  FAIL search "Freddie Mercury" filetype:bitmap HTTP Error 429: Too Many Requests
+    46 plików; 29 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 4, '40-59': 1, '60+': 0}
+== Jimmy Carter@1924 -> Q23685 Jimmy Carter | president of the United States from 1977 to 1981 (1924–2024) | 1924-2024 | cat=Jimmy Carter
+  FAIL subcat Jimmy Carter with people HTTP Error 429: Too Many Requests
+  FAIL subcat Jimmy Carter at Democratic National Conventions HTTP Error 429: Too Many Requests
+  FAIL subcat Speeches by Jimmy Carter HTTP Error 429: Too Many Requests
+  FAIL Jimmy Carter in 1977 HTTP Error 429: Too Many Requests
+  FAIL Jimmy Carter in 1980 HTTP Error 429: Too Many Requests
+  FAIL subcat Jimmy Carter in 1983 HTTP Error 429: Too Many Requests
+  FAIL Jimmy Carter in 1984 HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q23685 HTTP Error 429: Too Many Requests
+  FAIL search "Jimmy Carter" filetype:bitmap HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    709 plików; 601 użytecznych; {'0-12': 1, '13-19': 0, '20-39': 7, '40-59': 379, '60+': 140}
+== Angela Merkel@1954 -> Q567 Angela Merkel | German stateswoman and retired politician (born 1954) | 1954-None | cat=Angela Merkel
+  FAIL subcat Portraits of Angela Merkel HTTP Error 429: Too Many Requests
+  FAIL subcat Angela Merkel in 1998 HTTP Error 429: Too Many Requests
+  FAIL subcat Angela Merkel in 2008 HTTP Error 429: Too Many Requests
+  FAIL subcat Angela Merkel in 2019 HTTP Error 429: Too Many Requests
+  FAIL Cabinet Merkel I HTTP Error 429: Too Many Requests
+  FAIL subcat Angela Merkel "Merkel-Raute" HTTP Error 429: Too Many Requests
+  FAIL search haswbstatement:P180=Q567 HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    747 plików; 368 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 0, '40-59': 142, '60+': 170}
+RESOLVE FAIL Justin Trudeau@1971 HTTP Error 429: Too Many Requests
+== Richard Feynman@1918 -> Q39246 Richard Feynman | American theoretical physicist (1918–1988) | 1918-1988 | cat=Richard Feynman
+  FAIL subcat Feynman Prize in Nanotechnology HTTP Error 429: Too Many Requests
+  FAIL SVG Feynman diagrams with 4 legs HTTP Error 429: Too Many Requests
+    219 plików; 21 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 2, '40-59': 2, '60+': 2}
+== Keith Richards@1943 -> Q189599 Keith Richards | British musician, guitarist of the Rolling Stones | 1943-None | cat=Keith Richards
+  FAIL The New Barbarians (band) HTTP Error 429: Too Many Requests
+  FAIL Keith Richards in 2006 HTTP Error 429: Too Many Requests
+  FAIL subcat Keith Richards in 2021 HTTP Error 429: Too Many Requests
+  FAIL Journeyman World Tour HTTP Error 429: Too Many Requests
+  depicts FAIL HTTP Error 429: Too Many Requests
+    484 plików; 91 użytecznych; {'0-12': 0, '13-19': 0, '20-39': 8, '40-59': 1, '60+': 71}
