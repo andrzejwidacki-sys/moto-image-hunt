@@ -1,0 +1,61 @@
+[
+ {
+  "id": "q00",
+  "title": "File:Picasso a Pompei.jpg",
+  "width": 2400,
+  "orig_w": 704,
+  "orig_h": 960,
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Jean Cocteau",
+  "credit": "https://www.facebook.com/photo.php?fbid=420252864978863&amp;set=a.161169380887214.1073741827.100009824598867&amp;type=3&amp;theater",
+  "description": "Pablo Picasso e Leonide Massine a Pompei, nel giardino della Casa di Marco Lucrezio. Foto di Jean Cocteau.",
+  "date": "1917-03",
+  "attribution_required": "false",
+  "restrictions": "",
+  "usage_terms": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Picasso_a_Pompei.jpg",
+  "sha1": "4a8c0829798b7d7ca8cbc177083cdcfeed1eb779",
+  "categories": [
+   "Category:Fountain of the Casa di Marco Lucrezio (Pompeii)",
+   "Category:Historical images of House of Marco Lucrezio (Pompeii)",
+   "Category:Léonide Massine",
+   "Category:PD Italy (20 years after creation)",
+   "Category:Photographs by Jean Cocteau",
+   "Category:Portrait photographs of Pablo Picasso"
+  ],
+  "file": "q00.jpg",
+  "bytes": 70625,
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Picasso_a_Pompei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": "q01",
+  "title": "File:Pablo Picasso in his Montmartre studio, 1908.jpg",
+  "width": 2400,
+  "orig_w": 753,
+  "orig_h": 1003,
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Gelett Burgess",
+  "credit": "https://static.guim.co.uk/sys-images/Guardian/Pix/pictures/2014/8/11/1407768475042/in-montmartre-review-roe-001.jpg",
+  "description": "Pablo Picasso in Montmartre studio with his African sculpture collection, 1908",
+  "date": "1908",
+  "attribution_required": "false",
+  "restrictions": "",
+  "usage_terms": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pablo_Picasso_in_his_Montmartre_studio,_1908.jpg",
+  "sha1": "5c0bd7b60fae79b8883824c680622300484ccdef",
+  "categories": [
+   "Category:1908 black and white portrait photographs of men",
+   "Category:CC-PD-Mark",
+   "Category:Cubist painters",
+   "Category:PD-old-70-expired",
+   "Category:PD-old missing SDC copyright status",
+   "Category:Portrait photographs of Pablo Picasso",
+   "Category:Portraits of Pablo Picasso"
+  ],
+  "file": "q01.jpg",
+  "bytes": 385745,
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pablo_Picasso_in_his_Montmartre_studio%2C_1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ }
+]
