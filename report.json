@@ -1,0 +1,42 @@
+{
+ "model": "piper",
+ "python": "3.11.18",
+ "cpus": 4,
+ "notes": {},
+ "items": [
+  {
+   "model": "piper",
+   "text": "v20c4",
+   "lang": "pl",
+   "voice": "pl_PL-gosia-medium",
+   "ok": true,
+   "file": "piper_v20c4_pl_pl_PL-gosia-medium.wav",
+   "audio_s": 69.03,
+   "compute_s": 2.09,
+   "rtf": 0.03,
+   "transcript": "Z lat między 1923 a 1946 nie znaleziono nadających się wolnych zdjęć. W 1937 roku namalował Gernikę. W 1944 roku, po wyzwoleniu Paryża, wstąpił do francuskiej Partii Komunistycznej. Na zdjęciu z 10 grudnia 1946 r. jest wśród delegacji hiszpańskich republikanów przy Organizacji Narodów Zjednoczonych. Miał 65 lat. W 1949 r. jego gołąb znał się na plakacie Światowego Kongresu Pokoju w Paryżu. Na zdjęciu z 11 listopada 1950 r. przyjeżdża do Londynu w drodzie na Kongres Pokoju w Sheffield. Brytyjskie władzie nie dały wiz wielu delegatom, więc komwres przeniesiono do Warszawy. Miał 69 lat. W 1954 roku przychodzi do niego japoński Cerami Crozandzi. Picasso ma tu 72 lub 73 lata.",
+   "wer": 0.213,
+   "probes": {},
+   "probes_pass": 0,
+   "probes_total": 0
+  },
+  {
+   "model": "piper",
+   "text": "v20c4",
+   "lang": "pl",
+   "voice": "pl_PL-darkman-medium",
+   "ok": true,
+   "file": "piper_v20c4_pl_pl_PL-darkman-medium.wav",
+   "audio_s": 67.06,
+   "compute_s": 2.06,
+   "rtf": 0.03,
+   "transcript": "Z lat między 1923 a 1946 nie znaleziono nadających się wolnych zdjęć. W 1937 roku namalował Gernikę. W 1944 roku po wyzwoleniu Paryża wstąpił do francuskiej partii komunistycznej. Na zdjęciu z 10 grudnia 1946 roku jest wśród delegacji hiszpańskich republikanów przy organizacji Narodów Zjednoczonych. Miał 65 lat. W 1949 roku jego gołum znalazł się na plakacie Światowego Kongresu Pokoju w Paryżu. Na zdjęciu z 11 listopada 1950 roku przyjeżdża do Londynu w drodze na Kongres Pokoju w Sheffield. Brytyjskie władzy nie dały wiz wielu deletatom, więc Kongres przeniesiono do Warszawy. Miał 69 lat. W 1954 roku przychodzi do niego japoński Cerami Crozandi. Picasso ma tu 72 lub 73 lata.",
+   "wer": 0.191,
+   "probes": {},
+   "probes_pass": 0,
+   "probes_total": 0
+  }
+ ],
+ "elapsed_s": 5.8,
+ "whisper_model": "medium"
+}
