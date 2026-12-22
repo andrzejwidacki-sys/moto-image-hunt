@@ -1,0 +1,46 @@
+{
+ "model": "kokoro",
+ "python": "3.11.18",
+ "cpus": 4,
+ "notes": {
+  "unsupported": [
+   "pl"
+  ]
+ },
+ "items": [
+  {
+   "model": "kokoro",
+   "text": "v20h",
+   "lang": "en",
+   "voice": "af_heart",
+   "ok": true,
+   "file": "kokoro_v20h_en_af_heart.wav",
+   "audio_s": 20.73,
+   "compute_s": 13.65,
+   "rtf": 0.66,
+   "transcript": "This boy in Barcelona is 14 or 15. This man in front of his own painting is 30. And this one arriving in London is 69. Here, in his studio in Vallori, he is already 72 or 73. Here is Pablo Picasso in ten photographs and two portraits.",
+   "wer": 0.109,
+   "probes": {},
+   "probes_pass": 0,
+   "probes_total": 0
+  },
+  {
+   "model": "kokoro",
+   "text": "v20c4",
+   "lang": "en",
+   "voice": "af_heart",
+   "ok": true,
+   "file": "kokoro_v20c4_en_af_heart.wav",
+   "audio_s": 59.77,
+   "compute_s": 25.7,
+   "rtf": 0.43,
+   "transcript": "From the years between 1923 and 1946, no suitable free photos were found. In 1937, he painted Guernica. In 1944, after the liberation of Paris, he joined the French Communist Party. In the photo from the 10th of December 1946, he is among a delegation of Spanish Republicans at the UN. He was 65. In 1949, his dove appeared on the poster of the World Peace Congress in Paris. In the photo from the 11th of November 1950, he arrives in London, on his way to a peace congress in Sheffield. The British authorities refused visas to many delegates, so the congress was moved to Warsaw. He was 69. In 1954, the Japanese potter Rozanjin visits him in his studio in Val Ory. Picasso is 72 or 73.",
+   "wer": 0.346,
+   "probes": {},
+   "probes_pass": 0,
+   "probes_total": 0
+  }
+ ],
+ "elapsed_s": 43.5,
+ "whisper_model": "medium"
+}
