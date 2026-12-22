@@ -38,7 +38,7 @@ HOOK = [
     ("Ten chłopiec w Barcelonie ma czternaście lub piętnaście lat.", "This boy in Barcelona is fourteen or fifteen."),
     ("Ten mężczyzna przed własnym obrazem ma trzydzieści.", "This man in front of his own painting is thirty."),
     ("A ten, który przyjeżdża do Londynu, ma sześćdziesiąt dziewięć.", "And this one, arriving in London, is sixty-nine."),
-    ("Tu w pracowni w [[Vallauris||Walori]] ma już siedemdziesiąt dwa lub trzy lata.", "Here, in his studio in [[Vallauris||Valorees]], he is already seventy-two or seventy-three."),
+    ("Tu w pracowni w [[Vallauris||Walori]] ma już siedemdziesiąt dwa lub trzy lata.", "Here, in his studio in [[Vallauris||Vah-low-ree]], he is already seventy-two or seventy-three."),
     ("Oto [[Pablo Picasso||Pablo Pikasso]] na dziesięciu fotografiach i dwóch portretach.", "Here is [[Pablo Picasso||Pablo Pee-kah-so]] in ten photographs and two portraits."),
 ]
 HOOK_SHOTS = [("s00", [0], "in"), ("s04", [1], "in"), ("s10", [2], "in"), ("s11", [3], "tin"), ("s03", [4], "out")]
@@ -83,16 +83,16 @@ CH = [
  ], shots=[("s05", [0, 1], "in"), ("s06", [2, 3], "in"), ("s07", [4, 5, 6], "in"), ("s07#2", [7, 8], "out"), ("s08", [9, 10], "in")]),
  dict(id="c4", n=4, name=("65–73 lata", "Ages 65–73"), pairs=[
     ("Z lat między [[1923||tysiąc dziewięćset dwudziestym trzecim]] a [[1946||tysiąc dziewięćset czterdziestym szóstym]] nie znaleziono nadających się wolnych zdjęć.", "From the years between [[1923||nineteen twenty-three]] and [[1946||nineteen forty-six]] no suitable free photos were found."),
-    ("W [[1937||tysiąc dziewięćset trzydziestym siódmym]] roku namalował „[[Guernikę||Gernikę]]”.", "In [[1937||nineteen thirty-seven]] he painted [[Guernica||Gerneeka]]."),
+    ("W [[1937||tysiąc dziewięćset trzydziestym siódmym]] roku namalował „[[Guernikę||Gernikę]]”.", "In [[1937||nineteen thirty-seven]] he painted [[Guernica||Gair-nee-kah]]."),
     ("W [[1944||tysiąc dziewięćset czterdziestym czwartym]] roku, po wyzwoleniu Paryża, wstąpił do Francuskiej Partii Komunistycznej.", "In [[1944||nineteen forty-four]], after the liberation of Paris, he joined the French Communist Party."),
     ("Na zdjęciu z dziesiątego grudnia [[1946||tysiąc dziewięćset czterdziestego szóstego]] roku jest wśród delegacji hiszpańskich republikanów przy [[ONZ||Organizacji Narodów Zjednoczonych]].", "In the photo from the tenth of December [[1946||nineteen forty-six]] he is among a delegation of Spanish Republicans at the UN."),
     ("Miał sześćdziesiąt pięć lat.", "He was sixty-five."),
     ("W [[1949||tysiąc dziewięćset czterdziestym dziewiątym]] roku jego gołąb znalazł się na plakacie Światowego Kongresu Pokoju w Paryżu.", "In [[1949||nineteen forty-nine]] his dove appeared on the poster of the World Peace Congress in Paris."),
     ("Na zdjęciu z jedenastego listopada [[1950||tysiąc dziewięćset pięćdziesiątego]] roku przyjeżdża do Londynu, w drodze na kongres pokoju w [[Sheffield||Szeffild]].", "In the photo from the eleventh of November [[1950||nineteen fifty]] he arrives in London, on his way to a peace congress in [[Sheffield||Sheffield]]."),
-    ("Brytyjskie władze odmówiły wiz wielu delegatom, więc kongres przeniesiono do Warszawy.", "The British authorities refused visas to many delegates, so the congress was moved to Warsaw."),
+    ("Brytyjskie władze nie dały wiz wielu delegatom, więc kongres przeniesiono do Warszawy.", "The British authorities refused visas to many delegates, so the congress was moved to Warsaw."),
     ("Miał sześćdziesiąt dziewięć lat.", "He was sixty-nine."),
-    ("W [[1954||tysiąc dziewięćset pięćdziesiątym czwartym]] roku odwiedza go japoński garncarz [[Rosanjin||Rozandzin]].", "In [[1954||nineteen fifty-four]] the Japanese potter [[Rosanjin||Rozahnjin]] visits him in his studio in [[Vallauris||Valorees]]."),
-    ("[[Picasso||Pikasso]] ma tu siedemdziesiąt dwa lub siedemdziesiąt trzy lata.", "Here Picasso is seventy-two or seventy-three."),
+    ("W [[1954||tysiąc dziewięćset pięćdziesiątym czwartym]] roku przychodzi do niego japoński ceramik [[Rosanjin||Rozandzin]].", "In [[1954||nineteen fifty-four]] the Japanese potter [[Rosanjin||Roh-zahn-jin]] visits him in his studio in [[Vallauris||Vah-low-ree]]."),
+    ("[[Picasso||Pikaso]] ma tu siedemdziesiąt dwa lub siedemdziesiąt trzy lata.", "Here Picasso is seventy-two or seventy-three."),
  ], shots=[("s08#2", [0, 1, 2], "out"), ("s09", [3, 4], "in"), ("s10", [5, 6], "in"), ("s10#2", [7, 8], "out"), ("s11", [9, 10], "in")]),
 ]
 OUTRO = [
