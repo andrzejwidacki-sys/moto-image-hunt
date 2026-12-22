@@ -428,3 +428,6 @@ Ciąg 5 (pełne życie bez dziury): ≥1200 px — 7 osób, ≥800 px — 11 os�
 ## Bez danych (brak kategorii Commons, daty urodzenia lub nie znaleziono)
 
 - Yuri Gagarin: brak kategorii lub daty urodzenia
+
+
+*Dopisek 22.12.2026: film #22 (Picasso) powstał; liczby dla Picassa w tabeli są zawyżone przez obrazy i rzeźby, realnie ok. 10 fotografii (1896–1954) + 2 portrety — patrz PABLO_PICASSO_zdjecia.md.*
