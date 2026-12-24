@@ -1,0 +1,8 @@
+== tts8  (odtworzenie: cat tts8.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 33
+== tts8n  (odtworzenie: cat tts8n.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 21
+== tts9  (odtworzenie: cat tts9.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 151
+== tts10  (odtworzenie: cat tts10.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 344
