@@ -1,0 +1,10 @@
+out12/winston_churchill_en_720p.mp4 -> out12_winston_churchill_en_720p.mp4
+out12/winston_churchill_pl_720p.mp4 -> out12_winston_churchill_pl_720p.mp4
+out13/bruce_lee_en_720p.mp4 -> out13_bruce_lee_en_720p.mp4
+out13/bruce_lee_pl_720p.mp4 -> out13_bruce_lee_pl_720p.mp4
+out13v/bruce_lee_v1_en_720p.mp4 -> out13v_bruce_lee_v1_en_720p.mp4
+out13v/bruce_lee_v1_pl_720p.mp4 -> out13v_bruce_lee_v1_pl_720p.mp4
+out13v/bruce_lee_v3_en_720p.mp4 -> out13v_bruce_lee_v3_en_720p.mp4
+out13v/bruce_lee_v3_pl_720p.mp4 -> out13v_bruce_lee_v3_pl_720p.mp4
+out13v/bruce_lee_v4_en_720p.mp4 -> out13v_bruce_lee_v4_en_720p.mp4
+out13v/bruce_lee_v4_pl_720p.mp4 -> out13v_bruce_lee_v4_pl_720p.mp4
