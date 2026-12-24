@@ -1,0 +1,32 @@
+== sp13/ph  (odtworzenie: cat sp13_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 10
+== sp13/phsrc  (odtworzenie: cat sp13_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 11
+== sp14/ph  (odtworzenie: cat sp14_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 19
+== sp14/phsrc  (odtworzenie: cat sp14_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 19
+== sp14/cand  (odtworzenie: cat sp14_cand.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 30
+== sp15/ph  (odtworzenie: cat sp15_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 16
+== sp15/phsrc  (odtworzenie: cat sp15_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 16
+== sp15/cand  (odtworzenie: cat sp15_cand.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 28
+== sp18/ph  (odtworzenie: cat sp18_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 16
+== sp18/phsrc  (odtworzenie: cat sp18_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 16
+== sp19/ph  (odtworzenie: cat sp19_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 19
+== sp19/phsrc  (odtworzenie: cat sp19_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 19
+== sp20/orig  (odtworzenie: cat sp20_orig.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 13
+== sp20/ph  (odtworzenie: cat sp20_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 14
+== sp20/phsrc  (odtworzenie: cat sp20_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 14
+== music8  (odtworzenie: cat music8.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 4
