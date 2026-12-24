@@ -1,0 +1,4 @@
+out8/shirley_temple_en_720p.mp4 -> out8_shirley_temple_en_720p.mp4
+out8/shirley_temple_pl_720p.mp4 -> out8_shirley_temple_pl_720p.mp4
+out9/elizabeth_ii_en_720p.mp4 -> out9_elizabeth_ii_en_720p.mp4
+out9/elizabeth_ii_pl_720p.mp4 -> out9_elizabeth_ii_pl_720p.mp4
