@@ -1,0 +1,30 @@
+== tts14  (odtworzenie: cat tts14.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 103
+== tts15  (odtworzenie: cat tts15.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 94
+== tts17  (odtworzenie: cat tts17.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 17
+== tts17en  (odtworzenie: cat tts17en.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 4
+== tts17en2  (odtworzenie: cat tts17en2.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 18
+== tts17pl  (odtworzenie: cat tts17pl.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 21
+== tts17pl2  (odtworzenie: cat tts17pl2.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 17
+== tts18_en  (odtworzenie: cat tts18_en.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 8
+== tts18_pl  (odtworzenie: cat tts18_pl.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 8
+== tts19_en  (odtworzenie: cat tts19_en.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 8
+== tts19_pl  (odtworzenie: cat tts19_pl.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 8
+== tts20_en  (odtworzenie: cat tts20_en.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 7
+== tts20_pl  (odtworzenie: cat tts20_pl.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 7
+== tts_en  (odtworzenie: cat tts_en.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 15
+== tts_pl  (odtworzenie: cat tts_pl.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 15
