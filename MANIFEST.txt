@@ -1,0 +1,24 @@
+== sp/ph  (odtworzenie: cat sp_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 17
+== sp/phsrc  (odtworzenie: cat sp_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 18
+== sp8/ph  (odtworzenie: cat sp8_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 22
+== sp8/phsrc  (odtworzenie: cat sp8_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 1
+== sp9/ph  (odtworzenie: cat sp9_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 23
+== sp9/phsrc  (odtworzenie: cat sp9_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 40
+== sp10/ph  (odtworzenie: cat sp10_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 21
+== sp10/phsrc  (odtworzenie: cat sp10_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 26
+== sp11/ph  (odtworzenie: cat sp11_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 18
+== sp11/phsrc  (odtworzenie: cat sp11_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 18
+== sp12/ph  (odtworzenie: cat sp12_ph.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 18
+== sp12/phsrc  (odtworzenie: cat sp12_phsrc.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 19
