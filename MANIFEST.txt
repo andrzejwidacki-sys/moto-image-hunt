@@ -1,0 +1,14 @@
+== tts11  (odtworzenie: cat tts11.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 117
+== tts12  (odtworzenie: cat tts12.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 19
+== tts12keep  (odtworzenie: cat tts12keep.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 75
+== tts12new  (odtworzenie: cat tts12new.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 48
+== tts12raw  (odtworzenie: cat tts12raw.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 75
+== tts13  (odtworzenie: cat tts13.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 16
+== tts13raw  (odtworzenie: cat tts13raw.tar.gz.part* | tar -xzf - -C <cel>)
+   plikow: 127
