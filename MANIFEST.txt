@@ -1,0 +1,10 @@
+out/barcelona_en_720p.mp4 -> out_barcelona_en_720p.mp4
+out/barcelona_pl_720p.mp4 -> out_barcelona_pl_720p.mp4
+out10/albert_einstein_en_720p.mp4 -> out10_albert_einstein_en_720p.mp4
+out10/albert_einstein_pl_720p.mp4 -> out10_albert_einstein_pl_720p.mp4
+out10v/albert_einstein_v1_en_720p.mp4 -> out10v_albert_einstein_v1_en_720p.mp4
+out10v/albert_einstein_v1_pl_720p.mp4 -> out10v_albert_einstein_v1_pl_720p.mp4
+out10v/albert_einstein_v2_en_720p.mp4 -> out10v_albert_einstein_v2_en_720p.mp4
+out10v/albert_einstein_v2_pl_720p.mp4 -> out10v_albert_einstein_v2_pl_720p.mp4
+out11/taylor_swift_en_720p.mp4 -> out11_taylor_swift_en_720p.mp4
+out11/taylor_swift_pl_720p.mp4 -> out11_taylor_swift_pl_720p.mp4
