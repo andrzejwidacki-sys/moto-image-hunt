@@ -1,0 +1,4 @@
+out19/elizabeth_taylor_en_720p.mp4 -> out19_elizabeth_taylor_en_720p.mp4
+out19/elizabeth_taylor_pl_720p.mp4 -> out19_elizabeth_taylor_pl_720p.mp4
+out20/pablo_picasso_en_720p.mp4 -> out20_pablo_picasso_en_720p.mp4
+out20/pablo_picasso_pl_720p.mp4 -> out20_pablo_picasso_pl_720p.mp4
