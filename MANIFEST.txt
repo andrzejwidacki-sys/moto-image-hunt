@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp10/cm10 / PL (Einstein)
+Zawartosc: sp10/cm10/pl, sp10/cm10/description_pl.txt, sp10/cm10/description_en.txt, sp10/cm10/CREDITS_v10.md, sp10/cm10/v1, sp10/cm10/v2
+Odtworzenie: cat cm10_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
