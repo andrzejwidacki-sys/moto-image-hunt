@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp18/cm18 / PL (Michael Jackson)
+Zawartosc: sp18/cm18/pl, sp18/cm18/description_pl.txt, sp18/cm18/CREDITS_v18.md, sp18/cm18/description_en.txt
+Odtworzenie: cat cm18_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
