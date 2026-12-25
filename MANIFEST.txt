@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp9/cm9 / EN (Elzbieta II)
+Zawartosc: sp9/cm9/en
+Odtworzenie: cat cm9_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
