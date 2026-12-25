@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp14/cm14 / PL (Muhammad Ali)
+Zawartosc: sp14/cm14/pl, sp14/cm14/CREDITS_v14.md, sp14/cm14/description_pl.txt, sp14/cm14/description_en.txt
+Odtworzenie: cat cm14_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
