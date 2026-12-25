@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp11/cm11 / PL (Taylor Swift)
+Zawartosc: sp11/cm11/pl, sp11/cm11/description_pl.txt, sp11/cm11/description_en.txt, sp11/cm11/CREDITS_v11.md
+Odtworzenie: cat cm11_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
