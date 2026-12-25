@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp15/cm15 / PL (Elvis)
+Zawartosc: sp15/cm15/pl, sp15/cm15/description_pl.txt, sp15/cm15/description_en.txt, sp15/cm15/CREDITS_v15.md
+Odtworzenie: cat cm15_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
