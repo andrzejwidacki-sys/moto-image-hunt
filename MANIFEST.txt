@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp12/cm12 / EN (Churchill)
+Zawartosc: sp12/cm12/en
+Odtworzenie: cat cm12_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
