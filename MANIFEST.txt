@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp13/cm13 / PL (Bruce Lee)
+Zawartosc: sp13/cm13/pl, sp13/cm13/CREDITS_v13.md, sp13/cm13/description_pl.txt, sp13/cm13/description_en.txt
+Odtworzenie: cat cm13_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
