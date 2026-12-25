@@ -1,0 +1,4 @@
+Backup grupy A (pliki posrednie renderu): sp/cm7 / EN (Barcelona)
+Zawartosc: sp/cm7/en
+Odtworzenie: cat cm7_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Stan z 25.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
