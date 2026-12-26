@@ -97,7 +97,7 @@ CH = [
     ("Pod koniec listopada [[1943||tysiąc dziewięćset czterdziestego trzeciego]] roku spotkał w Teheranie Stalina i [[Churchilla||Czerczila]].", "In late November [[1943||nineteen forty-three]] he met Stalin and Churchill in [[Tehran||Teh-ran]]."),
     ("Po raz pierwszy cała trójka była razem w jednym miejscu.", "It was the first time all three were in one place."),
     ("Na zdjęciu siedzi obok Stalina.", "In the photo he sits next to Stalin."),
-    ("Ten kolorowy portret do kampanii wykonał fotograf [[Leon Perskie||Leon Perski]], dwudziestego drugiego sierpnia [[1944||tysiąc dziewięćset czterdziestego czwartego]] roku.", "[[Leon Perskie||Leon Per-skee]] made this colour campaign portrait on the twenty-second of August, [[1944||nineteen forty-four]]."),
+    ("Ten kolorowy portret do kampanii wykonał fotograf [[Leon Perskie||Leon Pierski]], dwudziestego drugiego sierpnia [[1944||tysiąc dziewięćset czterdziestego czwartego]] roku.", "[[Leon Perskie||Leon Per-skee]] made this colour campaign portrait on the twenty-second of August, [[1944||nineteen forty-four]]."),
     ("W listopadzie został wybrany po raz czwarty, jako jedyny w historii Stanów Zjednoczonych.", "In November he was elected for the fourth time, the only president in American history to be."),
     ("Wiosną [[1945||tysiąc dziewięćset czterdziestego piątego]] roku pojechał odpocząć do Warm Springs w stanie [[Georgia||Dżordżia]].", "In the spring of [[1945||nineteen forty-five]] he went to rest in Warm Springs, Georgia."),
     ("To zdjęcie zrobiła mu przyjaciółka, [[Margaret Suckley||Margaret Sakli]], kilka dni przed jego zgonem.", "His friend [[Margaret Suckley||Margaret Suck-lee]] took this photo a few days before his death."),
