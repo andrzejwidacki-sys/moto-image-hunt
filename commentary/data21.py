@@ -63,7 +63,7 @@ CH = [
     ("[[Roosevelt||Ruzwelt]] ma czternaście lub piętnaście lat.", "[[Roosevelt||Roh-zuh-velt]] is fourteen or fifteen."),
  ], shots=[("s00", [0, 1, 2], "in"), ("s01", [3, 4], "out"), ("s02", [5, 6], "in"), ("s03", [7, 8], "in"), ("s04", [9, 10, 11], "out")]),
  dict(id="c2", n=2, name=("24–42 lata", "Ages 24–42"), pairs=[
-    ("W [[1905||tysiąc dziewięćset piątym]] roku ożenił się z Eleonorą.", "In [[1905||nineteen oh-five]] he married Eleanor."),
+    ("W [[1905||tysiąc dziewięćset piątym]] roku ożenił się z Eleonorą.", "In [[1905||nineteen oh-five]] he married [[Eleanor||El-uh-nor]]."),
     ("To zdjęcie z [[1907||tysiąc dziewięćset siódmego]] roku pokazuje go z żoną, córką Anną i psem w [[Campobello||Kampobelo]].", "This photo from [[1907||nineteen oh-seven]] shows him with his wife, their daughter Anna and a dog in [[Campobello||Kam-poh-bell-oh]]."),
     ("Ma dwadzieścia cztery lub dwadzieścia pięć lat.", "He is twenty-four or twenty-five."),
     ("Od [[1913||tysiąc dziewięćset trzynastego]] roku był zastępcą sekretarza marynarki.", "From [[1913||nineteen thirteen]] he was Assistant Secretary of the Navy."),
