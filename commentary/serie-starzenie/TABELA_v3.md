@@ -431,3 +431,6 @@ Ciąg 5 (pełne życie bez dziury): ≥1200 px — 7 osób, ≥800 px — 11 os�
 
 
 *Dopisek 22.12.2026: film #22 (Picasso) powstał; liczby dla Picassa w tabeli są zawyżone przez obrazy i rzeźby, realnie ok. 10 fotografii (1896–1954) + 2 portrety — patrz PABLO_PICASSO_zdjecia.md.*
+
+## Addendum (26.12.2026): film #23 Franklin D. Roosevelt
+Wykonany: 17 zdjęć (ok. 3–63 lata), release film23-roosevelt-v1, notatki: FRANKLIN_ROOSEVELT_zdjecia.md. Z 31 pobranych kandydatów użyto 17; luka 1934–1942 (powiedziana w filmie).
