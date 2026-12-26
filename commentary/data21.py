@@ -61,7 +61,7 @@ CH = [
     ("W [[1896||tysiąc osiemset dziewięćdziesiątym szóstym]] roku wyjechał do szkoły [[Groton||Grotn]] w stanie [[Massachusetts||Masaczusets]].", "In [[1896||eighteen ninety-six]] he left for the [[Groton||Graw-ton]] School in Massachusetts."),
     ("To formalny portret z [[1897||tysiąc osiemset dziewięćdziesiątego siódmego]] roku.", "This is a formal portrait from [[1897||eighteen ninety-seven]]."),
     ("[[Roosevelt||Ruzwelt]] ma czternaście lub piętnaście lat.", "[[Roosevelt||Roh-zuh-velt]] is fourteen or fifteen."),
- ], shots=[("s00", [0, 1, 2], "in"), ("s01", [3, 4], "out"), ("s02", [5, 6], "in"), ("s03", [7, 8], "in"), ("s04", [9, 10, 11], "out")]),
+ ], shots=[("s00", [0, 1], "in"), ("s00#2", [2], "out"), ("s01", [3, 4], "in"), ("s02", [5, 6], "in"), ("s03", [7, 8], "in"), ("s04", [9, 10, 11], "out")]),
  dict(id="c2", n=2, name=("24–42 lata", "Ages 24–42"), pairs=[
     ("W [[1905||tysiąc dziewięćset piątym]] roku ożenił się z Eleonorą.", "In [[1905||nineteen oh-five]] he married [[Eleanor||El-uh-nor]]."),
     ("To zdjęcie z [[1907||tysiąc dziewięćset siódmego]] roku pokazuje go z żoną, córką Anną i psem w [[Campobello||Kampobelo]].", "This photo from [[1907||nineteen oh-seven]] shows him with his wife, their daughter Anna and a dog in [[Campobello||Kam-poh-bell-oh]]."),
@@ -77,7 +77,7 @@ CH = [
     ("Miał trzydzieści dziewięć lat i nigdy nie odzyskał władzy w nogach.", "He was thirty-nine and never regained the use of his legs."),
     ("Na konwencji demokratów w Nowym Jorku w [[1924||tysiąc dziewięćset dwudziestym czwartym]] roku stanął na kulach i zgłosił kandydaturę [[Ala Smitha||Ala Smita]].", "At the Democratic convention in New York in [[1924||nineteen twenty-four]] he stood on crutches and put forward Al Smith."),
     ("To było jego pierwsze duże wystąpienie publiczne po chorobie.", "It was his first major public appearance since the illness."),
- ], shots=[("s05", [0, 1, 2], "in"), ("s06", [3, 4], "in"), ("s07", [5, 6], "out"), ("s08", [7, 8, 9], "in"), ("s09", [10, 11], "tin"), ("s09#2", [12, 13], "tout")]),
+ ], shots=[("s05", [0, 1, 2], "in"), ("s06", [3, 4], "in"), ("s07", [5, 6], "out"), ("s08", [7, 8, 9], "in"), ("s09", [10, 11], "in"), ("s09#2", [12, 13], "tin")]),
  dict(id="c3", n=3, name=("47–51 lat", "Ages 47–51"), pairs=[
     ("W [[1928||tysiąc dziewięćset dwudziestym ósmym]] roku został gubernatorem stanu Nowy Jork.", "In [[1928||nineteen twenty-eight]] he became governor of New York."),
     ("To zdjęcie z [[1930||tysiąc dziewięćset trzydziestego]] roku pokazuje go przy biurku w [[Albany||Olbani]].", "This photo from [[1930||nineteen thirty]] shows him at his desk in Albany."),
@@ -89,7 +89,7 @@ CH = [
     ("Do [[1944||tysiąc dziewięćset czterdziestego czwartego]] roku wygłosił ich trzydzieści.", "By [[1944||nineteen forty-four]] he had given thirty of them."),
     ("Ten portret pochodzi z [[1933||tysiąc dziewięćset trzydziestego trzeciego]] roku.", "This portrait comes from [[1933||nineteen thirty-three]]."),
     ("[[Roosevelt||Ruzwelt]] ma pięćdziesiąt jeden lat.", "[[Roosevelt||Roh-zuh-velt]] is fifty-one."),
- ], shots=[("s10", [0, 1, 2], "in"), ("s11", [3, 4, 5, 6], "in"), ("s12", [7, 8, 9], "out")]),
+ ], shots=[("s10", [0, 1, 2], "in"), ("s11", [3, 4], "in"), ("s11#2", [5, 6], "out"), ("s12", [7, 8, 9], "out")]),
  dict(id="c4", n=4, name=("60–63 lata", "Ages 60–63"), pairs=[
     ("W styczniu [[1943||tysiąc dziewięćset czterdziestego trzeciego]] roku poleciał do [[Casablanki||Kazablanki]] na konferencję z [[Churchillem||Czerczilem]].", "In January [[1943||nineteen forty-three]] he flew to Casablanca for a conference with Churchill."),
     ("Był pierwszym prezydentem, który w trakcie kadencji poleciał samolotem.", "He was the first president to fly in an aeroplane while in office."),
