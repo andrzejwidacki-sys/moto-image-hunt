@@ -59,7 +59,7 @@ CH = [
     ("W [[1914||tysiąc dziewięćset czternastym]] roku zadebiutował przed kamerą w studiu [[Keystone||Kiston]].", "In [[1914||nineteen fourteen]] he made his screen debut at the Keystone studio."),
     ("Wtedy też pojawił się po raz pierwszy jako Włóczęga.", "That was also when he first appeared as the Tramp."),
     ("Ten Włóczęga z [[1915||tysiąc dziewięćset piętnastego]] roku ma dwadzieścia pięć lub dwadzieścia sześć lat.", "This Tramp from [[1915||nineteen fifteen]] is twenty-five or twenty-six."),
-    ("W [[1915||tysiąc dziewięćset piętnastym]] roku kręcił już dla studia [[Essanay||Esanaj]], za tysiąc dwieście pięćdziesiąt dolarów tygodniowo.", "In [[1915||nineteen fifteen]] he was already shooting for the [[Essanay||Ess-uh-nay]] studio, for one thousand two hundred and fifty dollars a week."),
+    ("W [[1915||tysiąc dziewięćset piętnastym]] roku kręcił już dla studia [[Essanay||Esanaj]], za tysiąc dwieście pięćdziesiąt dolarów tygodniowo.", "In [[1915||nineteen fifteen]] he was already shooting for the [[Essanay||Es-an-ay]] studio, for one thousand two hundred and fifty dollars a week."),
     ("Na zdjęciu agencji [[Bain||Bejn]] siedzi przy biurku.", "In the Bain agency photo he sits at a desk."),
     ("W [[1916||tysiąc dziewięćset szesnastym]] roku zarabiał w studiu [[Mutual||Mjutuał]] sześćset siedemdziesiąt tysięcy dolarów rocznie.", "In [[1916||nineteen sixteen]] he earned six hundred and seventy thousand dollars a year at the Mutual studio."),
     ("Należał do najlepiej opłacanych ludzi na świecie.", "He was among the best-paid people in the world."),
