@@ -120,7 +120,7 @@ OUTRO = [
     ("Stwierdzono jego zgon w Boże Narodzenie [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku, w Szwajcarii.", "He died on Christmas Day, [[1977||nineteen seventy-seven]], in Switzerland."),
     ("Miał osiemdziesiąt osiem lat.", "He was eighty-eight."),
     ("Brakuje tu zdjęć z lat od [[1934||tysiąc dziewięćset trzydziestego czwartego]] do [[1940||tysiąc dziewięćset czterdziestego]], od [[1946||tysiąc dziewięćset czterdziestego szóstego]] do [[1964||tysiąc dziewięćset sześćdziesiątego czwartego]] i od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1971||tysiąc dziewięćset siedemdziesiątego pierwszego]].", "There are no photos here from [[1934||nineteen thirty-four]] to [[1940||nineteen forty]], from [[1946||nineteen forty-six]] to [[1964||nineteen sixty-four]], and from [[1966||nineteen sixty-six]] to [[1971||nineteen seventy-one]]."),
-    ("Które zdjęcie pokazuje według ciebie prawdziwego [[Chaplina||Czaplina]]: człowieka czy [[Włóczęgę||Włuczęgę]]?", "Which photo shows the real Chaplin, in your view: the man or the Tramp?"),
+    ("Które zdjęcie pokazuje według ciebie prawdziwego [[Chaplina||Czaplina]]: Włóczęgę czy człowieka?", "Which photo shows the real Chaplin, in your view: the Tramp or the man?"),
 ]
 OUTRO_SHOTS = [("s16", [0, 1], "out"), ("s00", [2, 3], "in")]
 LANGS = ("pl", "en")
