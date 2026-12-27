@@ -99,7 +99,7 @@ CH = [
     ("[[Chaplin||Czaplin]] ma pięćdziesiąt dwa lata.", "Chaplin is fifty-two."),
     ("Szóstego stycznia [[1945||tysiąc dziewięćset czterdziestego piątego]] roku siedzi na sali sądowej w Los Angeles.", "On the sixth of January, [[1945||nineteen forty-five]], he sits in a [[Los Angeles||Loss An-juh-liss]] courtroom."),
     ("Aktorka [[Joan Barry||Dżoun Bari]] twierdzi, że jest ojcem jej córki.", "The actress Joan Barry claims that he is the father of her daughter."),
-    ("Badania krwi wykluczały jego ojcostwo, ale sąd ich nie dopuścił.", "Tests of his blood ruled out his fatherhood, but the court would not admit them."),
+    ("Badania krwi wykluczyły jego ojcostwo, ale sąd ich nie dopuścił.", "Tests of his blood ruled out his fatherhood, but the court would not admit them."),
     ("W kwietniu ława przysięgłych uznała go za ojca.", "In April a jury declared him the father."),
     ("Musiał płacić na dziecko do jego dwudziestych pierwszych urodzin.", "He had to pay child support until she turned twenty-one."),
     ("[[Chaplin||Czaplin]] ma pięćdziesiąt pięć lat.", "Chaplin is fifty-five."),
