@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Film #23 „Franklin D. Roosevelt: od dziecka do 63 lat” (PL/EN) — własny montaż zdjęć z Wikimedia Commons, lektor, muzyka. Środowisko: SP, TTS15_PL, TTS15_EN, MUSIC.
+"""Film #24 „Charlie Chaplin: od 20 do 82 lat” (PL/EN) — własny montaż zdjęć z Wikimedia Commons, lektor, muzyka. Środowisko: SP, TTS15_PL, TTS15_EN, MUSIC.
 Zdjęcia: $SP/ph (prep8.py).   build8.py plan|render|concat|mix|master LANG  |  docs"""
 import json, math, os, subprocess, sys, wave
 from multiprocessing import Pool
@@ -23,20 +23,19 @@ ACCENT = b.ACCENT
 LI = {"pl": 0, "en": 1}
 NCH = len(d.CH)
 
-NAMES = {"s00": "nieznany fotograf / unknown photographer", "s01": "autor niepodany / not credited", "s02": "nieznany fotograf / unknown photographer",
-         "s03": "nieznany fotograf / unknown photographer", "s04": "nieznany fotograf / unknown photographer", "s05": "nieznany fotograf / unknown photographer",
-         "s06": "Library of Congress", "s07": "nieznany fotograf / unknown photographer", "s08": "nieznany fotograf / unknown photographer",
-         "s09": "FDR Presidential Library", "s10": "nieznany fotograf / unknown photographer", "s11": "nieznany fotograf / unknown photographer",
-         "s12": "Pharaoh Hound", "s13": "U.S. Army Signal Corps", "s14": "12th Army Air Force Signal Corps", "s15": "Leon Perskie",
-         "s16": "FDR Presidential Library & Museum"}
+NAMES = {"s00": "Studio Fred", "s01": "Apeda", "s02": "P.D. Jankens", "s03": "Bain News Service", "s04": "nieznany fotograf / unknown photographer",
+         "s05": "Library of Congress", "s06": "Harry Borochow", "s07": "Strauss-Peyton studio", "s08": "Charles Chaplin Productions",
+         "s09": "T. Garrett", "s10": "Photoplay Publishing", "s11": "nieznany autor / unknown author", "s12": "Los Angeles Daily News",
+         "s13": "Esquire Features", "s14": "Red Humphreys, Los Angeles Times", "s15": "Joost Evers / Anefo", "s16": "Bill Varie, Los Angeles Times"}
 b.ARTIST.clear(); b.ARTIST.update(NAMES); b.ARTIST_NOTE.clear()
 b.LIC_URL["Public domain"] = ""
 
 # ruch kamery: tryby in/out (szeroko), tin/tout (zbliżenie na twarz; punkt w układzie zdjęcia, zoom start→koniec), klucze z '#' = wariant tego samego zdjęcia
-WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
+WIDE = {"s13": ((0.62, 0.45, 1.15), (0.50, 0.50, 1.00))}   # nadpisania szerokiego ruchu per zdjęcie
 TIGHT = {   # klucz: (px, py, z0, z1)
-    "s09#2": (0.62, 0.30, 3.0, 3.3),
-    "s16": (0.40, 0.47, 1.25, 1.5),
+    "s14#2": (0.50, 0.24, 2.6, 2.9),
+    "s15#2": (0.56, 0.38, 1.35, 1.5),
+    "s16#2": (0.50, 0.19, 2.9, 3.1),
 }
 
 def conv(pid, px, py):
@@ -377,17 +376,17 @@ def fmt_t(x):
 def cmd_docs():
     m = b.manifest()
     used = used_photos()
-    L = ["# Źródła i licencje / Credits and licences (film #24, Franklin D. Roosevelt)", "", "## Zdjęcia / Photos (Wikimedia Commons)", ""]
+    L = ["# Źródła i licencje / Credits and licences (film #24, Charlie Chaplin)", "", "## Zdjęcia / Photos (Wikimedia Commons)", ""]
     for pid in used:
         x = m[pid]
         lu = b.LIC_URL.get(x["license"], "") or x.get("license_url", "")
         L.append(f"- **{x['title'].replace('File:', '')}** — {b.artist(pid, 'en')} — {x['license']}" + (f" ({lu})" if lu else "") + f" — {x['page']} — {d.chip_text(pid, 'en')}")
-    L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 26.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
-          "Licences are the per-file labels on Commons (checked 26 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
+    L += ["", "Licencje to etykiety z poszczególnych stron plików na Commons (sprawdzone 27.12.2026); to nie jest porada prawna. Zdjęcia osoby mogą podlegać prawom osobistym niezależnie od licencji. / "
+          "Licences are the per-file labels on Commons (checked 27 Dec 2026); this is not legal advice. Personality rights may apply regardless of the copyright licence.", "",
           "## Uwagi / Notes",
-          "- Wszystkie 17 obrazów to fotografie. Licencja każdego pliku to etykieta z Commons; większość starych zdjęć ma nieznanego autora (oznaczone na Commons jako domena publiczna), a trzy mają licencję CC BY (autor wymieniony w podpisie). Przy większości zdjęć znany jest tylko rok, dlatego wiek podano jako dwa możliwe. / All 17 images are photographs. Each file's licence is the Commons label; most old photos have an unknown author (marked public domain on Commons), and three are CC BY (the author is named in the tag). For most photos only the year is known, so his age is given as two possible values.",
-          "- Zdjęcie z kwietnia 1945 (Warm Springs) wykonała Margaret Suckley; Commons podaje jako autora FDR Presidential Library & Museum (CC BY 2.0). Zdjęcie z 1933 (Pharaoh Hound) to obróbka zdjęcia z Library of Congress (CC BY 2.5). / The April 1945 photo (Warm Springs) was taken by Margaret Suckley; Commons names the FDR Presidential Library & Museum as author (CC BY 2.0). The 1933 photo (Pharaoh Hound) is an edit of a Library of Congress photo (CC BY 2.5).",
-          "- Przycięto czarne ramki skanów i odręczne podpisy na dolnych krawędziach kilku zdjęć NARA. W filmie nie ma zdjęć z lat 1934–1942. / Black scan borders and handwritten captions on the bottom edges of a few NARA photos were cropped. The film has no photos from 1934–1942.", "",
+          "- Wszystkie 17 obrazów to fotografie. Licencja każdego pliku to etykieta z Commons: większość to domena publiczna, jedno zdjęcie z 1965 to CC0 (Anefo), trzy to CC BY 4.0 (Los Angeles Daily News 1935, Red Humphreys / Los Angeles Times 1945, Bill Varie / Los Angeles Times 1972; autor wymieniony w podpisie). Przy większości zdjęć znany jest tylko rok, dlatego wiek podano jako dwa możliwe. / All 17 images are photographs. Each file's licence is the label on Commons: most are public domain, one 1965 photo is CC0 (Anefo), three are CC BY 4.0 (Los Angeles Daily News 1935, Red Humphreys / Los Angeles Times 1945, Bill Varie / Los Angeles Times 1972; author credited in the tag). For most photos only the year is known, so two possible ages are given.",
+          "- Zdjęcie z 1935 (Korda, Goldwyn, Pickford, Chaplin, Fairbanks): Chaplin jest czwarty od lewej według opisu na Commons. Zdjęcie z 1919 przedstawia podpisanie umowy United Artists (Griffith, Pickford, Chaplin siedzący, Fairbanks; obok nich inne osoby). / 1935 photo: Chaplin is fourth from the left according to the Commons description. The 1919 photo shows the signing of the United Artists contract (Griffith, Pickford, Chaplin seated, Fairbanks; other people beside them).",
+          "- Przycięto czarne i białe ramki skanów, oprawę owalną portretu ze studia Fred, podpisy studiów (Apeda, Hartsook) i pasek z napisem na zdjęciu Bain. W filmie nie ma zdjęć z lat 1934–1940, 1946–1964 i 1966–1971. / Black and white scan borders, the oval mount of the Studio Fred portrait, studio signatures (Apeda, Hartsook) and the caption strip on the Bain photo were cropped. The film has no photos from 1934–1940, 1946–1964 and 1966–1971.", "",
           "## Źródła faktów / Fact sources", ""]
     L += [f"- {s}" for s in d.SOURCES]
     L += ["", "## Zmiany / Changes", "- Kadrowanie 16:9 (zdjęcia o innych proporcjach: całe zdjęcie na rozmytym tle), ruch kamery, nakładki z datą i wiekiem; bez korekty kolorów. / 16:9 crop (other aspect ratios: whole photo on a blurred background), camera move, date and age overlays; no colour grading.", "",
