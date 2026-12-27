@@ -61,7 +61,7 @@ CH = [
     ("Ten Włóczęga z [[1915||tysiąc dziewięćset piętnastego]] roku ma dwadzieścia pięć lub dwadzieścia sześć lat.", "This Tramp from [[1915||nineteen fifteen]] is twenty-five or twenty-six."),
     ("W [[1915||tysiąc dziewięćset piętnastym]] roku kręcił już dla studia [[Essanay||Esanaj]], za tysiąc dwieście pięćdziesiąt dolarów tygodniowo.", "In [[1915||nineteen fifteen]] he was already shooting for the [[Essanay||Ess-uh-nay]] studio, for one thousand two hundred and fifty dollars a week."),
     ("Na zdjęciu agencji [[Bain||Bejn]] siedzi przy biurku.", "In the Bain agency photo he sits at a desk."),
-    ("W [[1916||tysiąc dziewięćset szesnastym]] roku zarabiał w studiu [[Mutual||Mjuczuel]] sześćset siedemdziesiąt tysięcy dolarów rocznie.", "In [[1916||nineteen sixteen]] he earned six hundred and seventy thousand dollars a year at the Mutual studio."),
+    ("W [[1916||tysiąc dziewięćset szesnastym]] roku zarabiał w studiu [[Mutual||Mjutuał]] sześćset siedemdziesiąt tysięcy dolarów rocznie.", "In [[1916||nineteen sixteen]] he earned six hundred and seventy thousand dollars a year at the Mutual studio."),
     ("Należał do najlepiej opłacanych ludzi na świecie.", "He was among the best-paid people in the world."),
     ("Na portrecie z około [[1916||tysiąc dziewięćset szesnastego]] roku ma dwadzieścia sześć lub dwadzieścia siedem lat.", "In this portrait from around [[1916||nineteen sixteen]] he is twenty-six or twenty-seven."),
  ], shots=[("s00", [0, 1, 2], "in"), ("s00#2", [3, 4], "out"), ("s01", [5, 6, 7, 8], "in"), ("s02", [9, 10, 11], "in"), ("s03", [12, 13], "in"), ("s04", [14, 15, 16], "out")]),
@@ -110,7 +110,7 @@ CH = [
     ("Na zdjęciu macha, a obok uśmiecha się jego żona, [[Oona||Una]].", "In the photo he waves, and next to him his wife, [[Oona||Oo-nuh]], smiles."),
     ("Ma siedemdziesiąt sześć lat.", "He is seventy-six."),
     ("Do Stanów Zjednoczonych wrócił po dwudziestu latach, w kwietniu [[1972||tysiąc dziewięćset siedemdziesiątego drugiego]] roku.", "He returned to the United States after twenty years, in April [[1972||nineteen seventy-two]]."),
-    ("Na zdjęciu z przylotu do Los Angeles pozdrawia tłum, razem z [[Ooną||Uną]].", "In the photo from his arrival in [[Los Angeles||Loss An-juh-liss]] he waves to the crowd, together with [[Oona||Oo-nuh]]."),
+    ("Na zdjęciu z przylotu do Los Angeles pozdrawia tłum, razem z żoną.", "In the photo from his arrival in [[Los Angeles||Loss An-juh-liss]] he waves to the crowd, together with [[Oona||Oo-nuh]]."),
     ("Dwa dni później dostał honorowego Oscara.", "Two days later he received an honorary Oscar."),
     ("Publiczność biła mu brawo na stojąco przez dwanaście minut.", "The audience gave him a standing ovation lasting twelve minutes."),
     ("Ma osiemdziesiąt dwa lata.", "He is eighty-two."),
@@ -120,7 +120,7 @@ OUTRO = [
     ("Stwierdzono jego zgon w Boże Narodzenie [[1977||tysiąc dziewięćset siedemdziesiątego siódmego]] roku, w Szwajcarii.", "He died on Christmas Day, [[1977||nineteen seventy-seven]], in Switzerland."),
     ("Miał osiemdziesiąt osiem lat.", "He was eighty-eight."),
     ("Brakuje tu zdjęć z lat od [[1934||tysiąc dziewięćset trzydziestego czwartego]] do [[1940||tysiąc dziewięćset czterdziestego]], od [[1946||tysiąc dziewięćset czterdziestego szóstego]] do [[1964||tysiąc dziewięćset sześćdziesiątego czwartego]] i od [[1966||tysiąc dziewięćset sześćdziesiątego szóstego]] do [[1971||tysiąc dziewięćset siedemdziesiątego pierwszego]].", "There are no photos here from [[1934||nineteen thirty-four]] to [[1940||nineteen forty]], from [[1946||nineteen forty-six]] to [[1964||nineteen sixty-four]], and from [[1966||nineteen sixty-six]] to [[1971||nineteen seventy-one]]."),
-    ("Które zdjęcie pokazuje według ciebie prawdziwego [[Chaplina||Czaplina]]: człowieka czy Włóczęgę?", "Which photo shows the real Chaplin, in your view: the man or the Tramp?"),
+    ("Które zdjęcie pokazuje według ciebie prawdziwego [[Chaplina||Czaplina]]: człowieka czy [[Włóczęgę||Włuczęgę]]?", "Which photo shows the real Chaplin, in your view: the man or the Tramp?"),
 ]
 OUTRO_SHOTS = [("s16", [0, 1], "out"), ("s00", [2, 3], "in")]
 LANGS = ("pl", "en")
