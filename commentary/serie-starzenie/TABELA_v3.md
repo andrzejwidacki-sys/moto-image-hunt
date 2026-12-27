@@ -434,3 +434,6 @@ Ciąg 5 (pełne życie bez dziury): ≥1200 px — 7 osób, ≥800 px — 11 os�
 
 ## Addendum (26.12.2026): film #23 Franklin D. Roosevelt
 Wykonany: 17 zdjęć (ok. 3–63 lata), release film23-roosevelt-v1, notatki: FRANKLIN_ROOSEVELT_zdjecia.md. Z 31 pobranych kandydatów użyto 17; luka 1934–1942 (powiedziana w filmie).
+
+## Addendum (27.12.2026): film #24 Charlie Chaplin
+Wykonany: 17 zdjęć (ok. 20–82 lata), release film24-chaplin-v1, notatki: CHARLIE_CHAPLIN_zdjecia.md. Z 35 pobranych kandydatów (Q882) użyto 17; luki 1934–1940, 1946–1964, 1966–1971 (powiedziane w filmie).
