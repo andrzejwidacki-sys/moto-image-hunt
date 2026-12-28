@@ -42,3 +42,6 @@ c00 (data „ok. 1900” na Commons nie pasuje do wieku mężczyzny na zdjęciu)
 - brak zdjęć z lat 1934–1940, 1946–1964 i 1966–1971 (outro); okres wygnania w Szwajcarii (od 1952) pokazuje tylko jedno zdjęcie z 1965.
 - Fakty o sprawie Joan Barry (1943–1945) oparte na EBSCO, Mental Floss, Papers Past i Wikipedii; zdjęcie s14 jest z 6.01.1945 (dwa dni po braku werdyktu w pierwszym procesie, 4.01.1945), a werdykt drugiego procesu zapadł w kwietniu 1945.
 - Kwoty zarobków (Essanay 1250 USD/tydz., Mutual 670 000 USD/rok) pochodzą z wyników wyszukiwania (m.in. Biography.com/Wikipedia); nie otwarto osobno stron źródłowych każdej kwoty.
+
+## Wersje tytułowe (28.12.2026)
+Sześć wersji różniących się tylko tytułem (karta końcowa + opis), PL i EN, 1080p; release `film24-chaplin-tytuly-v1` (26 plików). Lista: film24/TYTULY.md. Audio skopiowane z wersji głównej (−14,8/−14,9 LUFS, szczyt −3,1/−3,2 dBFS). Skrypt: /tmp/bcn/titlevar22.py (wzór titlevar17.py).
