@@ -41,9 +41,14 @@ def add(r, src):
 def search(q, src, cap=3000):
     off = 0; titles = []
     while off < cap:
-        try: r = capi(action="query", list="search", srsearch=q, srnamespace=6, srlimit=50, sroffset=off)
-        except Exception as ex: print("FAIL search", q, ex); break
-        hits = r.get("query", {}).get("search", []) or []
+        hits = []
+        for attempt in range(5):
+            time.sleep(2)
+            try: r = capi(action="query", list="search", srsearch=q, srnamespace=6, srlimit=50, sroffset=off)
+            except Exception as ex: print("FAIL search", q, ex); r = {}
+            hits = r.get("query", {}).get("search", []) or []
+            if hits or off > 0 or "error" in r or attempt >= 2 and r.get("query", {}).get("searchinfo", {}).get("totalhits", 1) == 0: break
+            time.sleep(8)
         titles += [h["title"] for h in hits]
         if "continue" in r and hits: off = r["continue"]["sroffset"]
         else: break
