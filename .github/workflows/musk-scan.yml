@@ -6,6 +6,8 @@ on:
         default: "musk-scan"
       depth:
         default: "5"
+      mode:
+        default: "all"
 permissions:
   contents: write
 jobs:
@@ -17,6 +19,7 @@ jobs:
       - env:
           OUT: musk-out
           DEPTH: ${{ inputs.depth }}
+          MODE: ${{ inputs.mode }}
         run: python3 people/musk.py 2>&1 | tee musk.log || true
       - name: Publish
         if: always()

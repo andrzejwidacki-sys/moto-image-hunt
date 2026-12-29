@@ -39,14 +39,19 @@ def add(r, src):
         elif src not in ALL[t]["src"]: ALL[t]["src"].append(src)
     return n
 def search(q, src, cap=3000):
-    cont = {}; tot = 0
-    while tot < cap:
-        try: r = capi(action="query", generator="search", gsrsearch=q, gsrnamespace=6, gsrlimit=50, **IIP, **cont)
+    off = 0; titles = []
+    while off < cap:
+        try: r = capi(action="query", list="search", srsearch=q, srnamespace=6, srlimit=50, sroffset=off)
         except Exception as ex: print("FAIL search", q, ex); break
-        tot += len(r.get("query", {}).get("pages", []) or []); add(r, src)
-        if "continue" in r: cont = r["continue"]
+        hits = r.get("query", {}).get("search", []) or []
+        titles += [h["title"] for h in hits]
+        if "continue" in r and hits: off = r["continue"]["sroffset"]
         else: break
-    print(f"search {q!r}: {tot} wyników, razem {len(ALL)}", flush=True)
+    n = 0
+    for i in range(0, len(titles), 50):
+        try: n += add(capi(action="query", titles="|".join(titles[i:i + 50]), **IIP), src)
+        except Exception as ex: print("FAIL info", ex)
+    print(f"search {q!r}: {len(titles)} trafień, nowych {n}, razem {len(ALL)}", flush=True)
 def tree(root, maxdepth, maxcats):
     todo = [(root, 0)]; vis = set(); log = []
     while todo and len(vis) < maxcats:
@@ -68,9 +73,12 @@ def tree(root, maxdepth, maxcats):
     print("tree", root, len(vis), "kategorii,", len(ALL), "plików razem", flush=True)
     return log
 mode = os.environ.get("MODE", "all")
-clog = tree("Elon Musk", int(os.environ.get("DEPTH", "5")), int(os.environ.get("MAXCATS", "700")))
-json.dump(dict(cats=clog), open(f"{OUT}/cats.json", "w"), ensure_ascii=False, indent=1)
+if mode != "search":
+    clog = tree("Elon Musk", int(os.environ.get("DEPTH", "5")), int(os.environ.get("MAXCATS", "700")))
+    json.dump(dict(cats=clog), open(f"{OUT}/cats.json", "w"), ensure_ascii=False, indent=1)
 search("haswbstatement:P180=" + QID, "depicts")
+search("Musk", "text:Musk", 5000)
+search("Elon", "text:Elon", 3000)
 for q in ['"Elon Musk"', '"Elon Reeve Musk"', 'Musk SpaceX', 'Musk Tesla', 'Musk PayPal', 'Musk Zip2', 'Musk Neuralink', 'Musk "X Corp" OR Twitter', 'Musk Boring Company', 'Musk "Falcon 9" OR Starship', '"Errol Musk"', '"Maye Musk"', '"Kimbal Musk"', '"Tosca Musk"', 'Musk "Queen\'s University"', 'Musk Pretoria', 'Musk "University of Pennsylvania"', 'Musk "Stanford" 1995', 'Musk "DOGE"', 'Musk Trump']:
     search(q, "text:" + q, 1500)
 for y in range(1984, 2027):
