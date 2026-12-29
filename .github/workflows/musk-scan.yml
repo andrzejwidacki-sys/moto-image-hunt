@@ -1,0 +1,31 @@
+name: Musk scan
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        default: "musk-scan"
+      depth:
+        default: "5"
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          OUT: musk-out
+          DEPTH: ${{ inputs.depth }}
+        run: python3 people/musk.py 2>&1 | tee musk.log || true
+      - name: Publish
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BR: ${{ inputs.branch }}
+        run: |
+          mkdir -p musk-out && cp musk.log musk-out/ 2>/dev/null || true
+          cd musk-out && git init -q -b "$BR"
+          git config user.name "github-actions[bot]" && git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -q -m "musk ${GITHUB_RUN_ID}"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BR"
