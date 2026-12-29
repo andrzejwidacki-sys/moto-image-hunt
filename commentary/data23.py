@@ -81,7 +81,7 @@ CH = [
     ("Wciąż ma czterdzieści dwa lata.", "He is still forty-two."),
     ("Dwudziestego dziewiątego września [[2015||dwa tysiące piętnastego]] roku przedstawia model [[X||Eks]], pierwszego [[SUV-a||es-ju-wa]] [[Tesli||Tesli]].", "On the twenty-ninth of September, [[2015||twenty fifteen]], he presents the Model X, Tesla's first SUV."),
     ("Pierwsze egzemplarze trafiają do klientów w fabryce we [[Fremont||Frimont]].", "The first cars are handed to customers at the factory in Fremont."),
-    ("Premiera była przekładana kilka razy: początkowo planowano ją na [[2013||dwa tysiące trzynasty]] rok.", "The launch had been postponed several times: it was originally planned for [[2013||twenty thirteen]]."),
+    ("Premiera była przekładana kilka razy: początkowo planowano ją na [[2013||dwa tysiące trzynasty]] rok.", "Its debut had been delayed several times: it was originally planned for [[2013||twenty thirteen]]."),
     ("Ma czterdzieści cztery lata.", "He is forty-four."),
  ], shots=[("s05", [0, 1, 2], "in"), ("s06", [3, 4, 5], "in"), ("s07", [6, 7, 8], "out"), ("s08", [9, 10, 11, 12], "in")]),
  dict(id="c3", n=3, name=("45–49 lat", "Ages 45–49"), pairs=[
@@ -97,7 +97,7 @@ CH = [
     ("To pierwszy załogowy lot na orbitę, który wykonała prywatna firma.", "It is the first crewed flight to orbit carried out by a private company."),
     ("Na zdjęciu stoi w hali montażowej na Florydzie, a wiceprezydent [[Mike Pence||Majk Pens]] dziękuje jego zespołowi.", "In the photo he stands in the assembly building in Florida, while Vice President [[Mike Pence||Mike Pence]] thanks his team."),
     ("Ma czterdzieści osiem lat.", "He is forty-eight."),
-    ("Dwudziestego ósmego sierpnia tego samego roku jego firma [[Neuralink||Nejralink]] pokazuje na żywo wszczep mózgowy.", "On the twenty-eighth of August that year his company [[Neuralink||Nyoor-uh-link]] shows a brain implant live."),
+    ("Dwudziestego ósmego sierpnia tego samego roku jego firma [[Neuralink||Nejralink]] pokazuje na żywo wszczep mózgowy.", "On the twenty-eighth of August that year his company Neuralink shows a brain implant live."),
     ("Prezentacja obejmuje świnię o imieniu [[Gertrude||Gertruda]], która od dwóch miesięcy ma implant w głowie.", "The presentation includes a pig named [[Gertrude||Gur-trood]] that has had an implant in her head for two months."),
     ("Wszczep wielkości monety porównuje do opaski fitness w czaszce.", "He compares the coin-sized implant to a fitness tracker in the skull."),
     ("Ma czterdzieści dziewięć lat.", "He is forty-nine."),
