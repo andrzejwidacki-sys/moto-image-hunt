@@ -19,3 +19,9 @@ Zlecenie J: „Zapisz sobie kolejny film: wszystkie teorie spiskowe o śmierci E
 ## Elvis: wersja z kolorowanymi zdjęciami (zapisane 15.12.2026)
 Zlecenie J: druga wersja filmu #17 (Elvis Presley: od 19 do 42 lat) z kolorowanymi zdjęciami, jako kolejny, osobny film (nie zamiast pierwszego). Status: tylko zapisane, nie rozpoczęte (czeka na polecenie J).
 Uwagi do realizacji: najpierw test na 2–3 zdjęciach i porównanie z oryginałami; sprawdzić licencję narzędzia/modelu do kolorowania (użycie komercyjne); w kredytach i opisie dopisać „kolorowane" (CC BY wymaga zaznaczenia zmian: 2 zdjęcia LA Times); znaczek „kolorowane komputerowo" na ekranie; status PD zdjęć prasowych/agencyjnych niezmieniony (kolorowanie go nie naprawia); wizerunek zmarłego (prawo do wizerunku, USA) — to nie jest porada prawna.
+
+## Filmy tematyczne o Donaldzie Trumpie (zapisane 31.12.2026, na prośbę J; nie zaczynać, dopóki J nie poprosi)
+1. Wszystkie upadłości Donalda Trumpa
+2. Wszystkie firmy Donalda Trumpa
+3. Wszystkie kontrowersje Donalda Trumpa
+Uwagi do wykonania: fakty tylko ze źródeł otwartych w danej sesji (sądy, dokumenty, renomowane media), każda sprawa oznaczona jako ustalona / sporna / w toku, ton neutralny, zdjęcia tylko wolne licencje.
