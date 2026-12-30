@@ -68,7 +68,7 @@ CH = [
     ("Po lewej stoi prezydent, w środku pułkownik Sił Powietrznych, [[Lee Rosen||Li Rouzen]], po prawej [[Musk||Mask]].", "On the left stands the president, in the middle Air Force Colonel Lee [[Rosen||Roh-zen]], on the right Musk."),
     ("W czerwcu tego roku [[Tesla||Tesla]] wchodzi na giełdę [[Nasdaq||Nasdak]], po siedemnaście dolarów za akcję.", "In June that year Tesla goes public on the Nasdaq, at seventeen dollars a share."),
     ("Na zdjęciu ma trzydzieści osiem lat.", "In the photo he is thirty-eight."),
- ], shots=[("s00", [0, 1, 2, 3], "in"), ("s01", [4, 5, 6], "in"), ("s02", [7, 8], "out"), ("s03", [9, 10, 11, 12, 13], "in"), ("s04", [14, 15, 16, 17], "in")]),
+ ], shots=[("s00", [0, 1], "in"), ("s00#2", [2, 3], "tin"), ("s01", [4, 5, 6], "in"), ("s02", [7, 8], "out"), ("s03", [9, 10, 11], "in"), ("s03#2", [12, 13], "tin"), ("s04", [14, 15], "in"), ("s04#2", [16, 17], "tin")]),
  dict(id="c2", n=2, name=("40–44 lata", "Ages 40–44"), pairs=[
     ("Na zdjęciu z [[2011||dwa tysiące jedenastego]] roku stoi przy białym sedanie [[Tesli||Tesli]], w fabryce we [[Fremont||Frimont]].", "In this photo from [[2011||twenty eleven]] he stands next to a white Tesla sedan at the factory in Fremont."),
     ("[[Tesla||Tesla]] jest wtedy spółką giełdową od ponad roku.", "Tesla has then been a listed company for over a year."),

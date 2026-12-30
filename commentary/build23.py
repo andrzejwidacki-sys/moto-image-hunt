@@ -33,6 +33,9 @@ b.LIC_URL["Public domain"] = ""
 # ruch kamery: tryby in/out (szeroko), tin/tout (zbliżenie na twarz; punkt w układzie zdjęcia, zoom start→koniec), klucze z '#' = wariant tego samego zdjęcia
 WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
 TIGHT = {   # klucz: (px, py, z0, z1)
+    "s00#2": (0.78, 0.26, 1.4, 1.55),
+    "s03#2": (0.48, 0.30, 1.2, 1.4),
+    "s04#2": (0.72, 0.38, 1.25, 1.4),
     "s14#2": (0.63, 0.22, 1.6, 1.9),
     "s16#2": (0.52, 0.30, 1.6, 1.9),
 }

@@ -437,3 +437,6 @@ Wykonany: 17 zdjęć (ok. 3–63 lata), release film23-roosevelt-v1, notatki: FR
 
 ## Addendum (27.12.2026): film #24 Charlie Chaplin
 Wykonany: 17 zdjęć (ok. 20–82 lata), release film24-chaplin-v1, notatki: CHARLIE_CHAPLIN_zdjecia.md. Z 35 pobranych kandydatów (Q882) użyto 17; luki 1934–1940, 1946–1964, 1966–1971 (powiedziane w filmie).
+
+## Addendum 30.12.2026 – film #25
+- Elon Musk: zrobiony (od 33 do 54 lat, 18 zdjęć, PL+EN). Wolnych zdjęć dopiero od 2005. Tag release: film25-musk-v1. Notatki: ELON_MUSK_zdjecia.md.
