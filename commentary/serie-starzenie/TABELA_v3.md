@@ -440,3 +440,6 @@ Wykonany: 17 zdjęć (ok. 20–82 lata), release film24-chaplin-v1, notatki: CHA
 
 ## Addendum 30.12.2026 – film #25
 - Elon Musk: zrobiony (od 33 do 54 lat, 18 zdjęć, PL+EN). Wolnych zdjęć dopiero od 2005. Tag release: film25-musk-v1. Notatki: ELON_MUSK_zdjecia.md.
+
+## Addendum 31.12.2026 – film #26
+- Donald Trump: zrobiony (od 38 do 80 lat, 19 zdjęć, PL+EN). Luki: dzieciństwo, młodość, 1986–2007, 2010–2014, 2023–2024. Tag release: film26-trump-v1. Notatki: TRUMP_zdjecia.md.
