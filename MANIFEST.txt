@@ -1,0 +1,14 @@
+Kopia zapasowa glosow (TTS) filmow 21-24: tts21..tts24 (z wariantami _r1/_r2)
+Stan z 31.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
+Archiwum tts21_en: tts21_en (z /tmp/bcn). Odtworzenie: cat tts21_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts21_pl: tts21_pl (z /tmp/bcn). Odtworzenie: cat tts21_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts22_en: tts22_en (z /tmp/bcn). Odtworzenie: cat tts22_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts22_en_r2: tts22_en_r2 (z /tmp/bcn). Odtworzenie: cat tts22_en_r2.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts22_pl: tts22_pl (z /tmp/bcn). Odtworzenie: cat tts22_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts22_pl_r2: tts22_pl_r2 (z /tmp/bcn). Odtworzenie: cat tts22_pl_r2.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts23_en: tts23_en (z /tmp/bcn). Odtworzenie: cat tts23_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts23_pl: tts23_pl (z /tmp/bcn). Odtworzenie: cat tts23_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts24_en: tts24_en (z /tmp/bcn). Odtworzenie: cat tts24_en.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts24_en_r1: tts24_en_r1 (z /tmp/bcn). Odtworzenie: cat tts24_en_r1.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts24_pl: tts24_pl (z /tmp/bcn). Odtworzenie: cat tts24_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum tts24_pl_r1: tts24_pl_r1 (z /tmp/bcn). Odtworzenie: cat tts24_pl_r1.tar.gz.part* | tar -xzf - -C <katalog docelowy>
