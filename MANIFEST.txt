@@ -1,0 +1,3 @@
+Backup grupy A (pliki posrednie renderu): sp21/cm21 / PL (film nr 23 serii)
+Stan z 31.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
+Archiwum cm21_pl: cm21/pl cm21/description_pl.txt cm21/description_en.txt cm21/CREDITS_v21.md (z /tmp/bcn/sp21). Odtworzenie: cat cm21_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
