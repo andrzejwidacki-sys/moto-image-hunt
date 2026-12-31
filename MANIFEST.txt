@@ -1,0 +1,8 @@
+Kopie 720p filmow 21 (Roosevelt), 22 (Chaplin), 24 (Trump) - kopia zapasowa
+Stan z 31.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
+Plik: out21_franklin_roosevelt_en_720p.mp4
+Plik: out21_franklin_roosevelt_pl_720p.mp4
+Plik: out22_charlie_chaplin_en_720p.mp4
+Plik: out22_charlie_chaplin_pl_720p.mp4
+Plik: out24_donald_trump_en_720p.mp4
+Plik: out24_donald_trump_pl_720p.mp4
