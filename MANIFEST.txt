@@ -1,0 +1,3 @@
+Backup grupy A (pliki posrednie renderu): sp24/cm24 / PL (film nr 26 serii)
+Stan z 31.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
+Archiwum cm24_pl: cm24/pl cm24/description_pl.txt cm24/description_en.txt cm24/CREDITS_v24.md (z /tmp/bcn/sp24). Odtworzenie: cat cm24_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
