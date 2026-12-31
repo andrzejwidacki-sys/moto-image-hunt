@@ -1,0 +1,12 @@
+Kopia zapasowa zdjec filmow 21-24 (Roosevelt, Chaplin, Musk/Trump): ph, phsrc, orig
+Stan z 31.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
+Archiwum sp21_ph: ph (z /tmp/bcn/sp21). Odtworzenie: cat sp21_ph.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp21_phsrc: phsrc (z /tmp/bcn/sp21). Odtworzenie: cat sp21_phsrc.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp21_orig: orig (z /tmp/bcn/sp21). Odtworzenie: cat sp21_orig.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp22_ph: ph (z /tmp/bcn/sp22). Odtworzenie: cat sp22_ph.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp22_phsrc: phsrc (z /tmp/bcn/sp22). Odtworzenie: cat sp22_phsrc.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp22_orig: orig (z /tmp/bcn/sp22). Odtworzenie: cat sp22_orig.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp23_ph: ph (z /tmp/bcn/sp23). Odtworzenie: cat sp23_ph.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp23_phsrc: phsrc (z /tmp/bcn/sp23). Odtworzenie: cat sp23_phsrc.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp24_ph: ph (z /tmp/bcn/sp24). Odtworzenie: cat sp24_ph.tar.gz.part* | tar -xzf - -C <katalog docelowy>
+Archiwum sp24_phsrc: phsrc (z /tmp/bcn/sp24). Odtworzenie: cat sp24_phsrc.tar.gz.part* | tar -xzf - -C <katalog docelowy>
