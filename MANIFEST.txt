@@ -1,0 +1,3 @@
+Backup grupy A (pliki posrednie renderu): sp20/cm20 / PL (film nr 22 serii)
+Stan z 31.12.2026. Pliki pochodza z /tmp/bcn (piaskownica).
+Archiwum cm20_pl: cm20/pl cm20/description_pl.txt cm20/description_en.txt cm20/CREDITS_v20.md (z /tmp/bcn/sp20). Odtworzenie: cat cm20_pl.tar.gz.part* | tar -xzf - -C <katalog docelowy>
