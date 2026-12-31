@@ -1,0 +1,50 @@
+[
+ {
+  "model": "kokoro",
+  "text": "v24c1",
+  "lang": "en",
+  "voice": "af_heart",
+  "ok": true,
+  "file": "kokoro_v24c1_en_af_heart.wav",
+  "audio_s": 66.17,
+  "compute_s": 33.03,
+  "rtf": 0.5,
+  "transcript": "He was born on the 14th of June, 1946, in the Queensborough of New York. The oldest free photo comes from February 1985. On the 11th of February, he stands in the receiving line at a state dinner at the White House, with his wife Ivana. He is 30 at years old. In November that year, he poses with a model of a project called Television City. It is a plan for a huge complex on the Hudson River, former rail yards. The plan failed to win the city's approval. Today the Riverside South complex stands there. He is 39. After that I found no free photo until September 2008. In September that year he speaks outdoors. He is 62. On the 21st of May 2009 he tore the flight deck of the ship USS Iwo Jima. It is part of Fleet Week in New York. The caption calls him chairman and CEO of the Trump Organization. He is still 62.",
+  "wer": 0.181,
+  "probes": {},
+  "probes_pass": 0,
+  "probes_total": 0
+ },
+ {
+  "model": "kokoro",
+  "text": "v24c3",
+  "lang": "en",
+  "voice": "af_heart",
+  "ok": true,
+  "file": "kokoro_v24c3_en_af_heart.wav",
+  "audio_s": 67.95,
+  "compute_s": 28.93,
+  "rtf": 0.43,
+  "transcript": "On the 8th of November, 2016, he wins the presidential election. On the 20th of January, 2017, after the swearing-in, he stands on the Capitol steps next to Barack Obama. He is 70. Until then, no older person had taken that office. On the 6th of July, 2017, he speaks in Warsaw at the Warsaw Uprising Monument. He is 71. On the 10th of May, 2018, he greets, at Andrews Air Base, three Americans released from a North Korean prison. He is still 71. On the 6th of June, 2019, he greets Second World War veterans in Normandy. It is the 75th anniversary of the landings. He is 72. On the 25th of February, 2020, he talks in New Delhi with the Prime Minister of India, Narendra Modi. He is 73. In November that year, Joe Biden beats him. In January 20, 21, his first term ends.",
+  "wer": 0.226,
+  "probes": {},
+  "probes_pass": 0,
+  "probes_total": 0
+ },
+ {
+  "model": "kokoro",
+  "text": "v24c4",
+  "lang": "en",
+  "voice": "af_heart",
+  "ok": true,
+  "file": "kokoro_v24c4_en_af_heart.wav",
+  "audio_s": 89.62,
+  "compute_s": 37.01,
+  "rtf": 0.41,
+  "transcript": "On the 1st of May, 2022, he speaks at a rally in Nebraska. On the 15th of November, he announces a third presidential campaign. In the photo, he is 75. From 2023 and 2024, I have no good free photos. In November 2024, he wins the election. On the 20th of January, 2025, he takes office for the second time. He is 78 years and seven months old. No one older has been sworn in. On the 28th of February, he greets the president of Ukraine, Volodymyr Zelensky, at the White House. He is 78. On the 19th of January, 2026, he is at the College Football National Championship Game near Miami. He is 79. On the 9th of March, he speaks at a press conference. He is still 79. On the 14th of June, he turns 80. He is the second president in history to turn 80 while in office. On the 22nd of July, he speaks at a high school in Marietta, Georgia. On the 18th of November, 2026, he is on a state visit in Manila. The president of the Philippines, Ferdinand Marcos, Jr., welcomes him at Mala Kanayang Palace. It is the first stop of his trip to the Philippines and China. He is 80.",
+  "wer": 0.241,
+  "probes": {},
+  "probes_pass": 0,
+  "probes_total": 0
+ }
+]
