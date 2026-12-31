@@ -32,10 +32,14 @@ b.ARTIST.clear(); b.ARTIST.update(NAMES); b.ARTIST_NOTE.clear()
 b.LIC_URL["Public domain"] = ""
 
 # ruch kamery: tryby in/out (szeroko), tin/tout (zbliżenie na twarz; punkt w układzie zdjęcia, zoom start→koniec), klucze z '#' = wariant tego samego zdjęcia
-WIDE = {}   # nadpisania szerokiego ruchu per zdjęcie
+WIDE = {   # nadpisania szerokiego ruchu per zdjęcie
+    "t17": ((0.50, 0.62, 1.0), (0.50, 0.80, 1.40)),
+    "t19": ((0.30, 0.45, 1.0), (0.20, 0.35, 1.15)),
+    "t12": ((0.33, 0.55, 1.2), (0.38, 0.50, 1.45)),
+}
 TIGHT = {   # klucz: (px, py, z0, z1)  [wstępne, do podglądu]
-    "t03#2": (0.90, 0.36, 1.5, 1.7),
-    "t00#2": (0.45, 0.30, 1.2, 1.35),
+    "t03#2": (0.74, 0.38, 2.3, 2.6),
+    "t00#2": (0.47, 0.35, 1.7, 1.9),
 }
 
 def conv(pid, px, py):
